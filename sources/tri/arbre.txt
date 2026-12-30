@@ -1,0 +1,927 @@
+Tout le vivant||4200||Vie
+ Eubactéries|Eubacteria|2990|Organismes unicellulaires sans noyau, présents dans tous les milieux.|Eubacteria
+  Terrabactéries|Terrabacteria|2900|Grande lignée réunissant notamment cyanobactéries et firmicutes.|-
+   Cyanobactéries|Cyanobacteria||Bactéries réalisant la photosynthèse oxygénique, à l'origine de l'oxygène atmosphérique.|Cyanobacteria
+    *Cyanobactérie|Anabaena spp.||fx|Cyanobactéries en filaments. Des cellules spécialisées, les hétérocystes, fixent l'azote de l'air.|Anabaena
+   Firmicutes||1820|Bactéries à paroi le plus souvent épaisse (Gram positif) : lactobacilles, staphylocoques, clostridies. Aussi nommées Bacillota.
+    *Staphylocoque doré|Staphylococcus aureus||mx|Bactérie en grappes, portée sans symptôme par de nombreuses personnes, parfois responsable d'infections graves. Certaines souches résistent à la méticilline.|Staphylococcus aureus
+    *Streptocoque|Streptococcus pyogenes||mx|Bactérie en chaînes, responsable d'angines, de la scarlatine et, plus rarement, d'infections graves.|Streptococcus pyogenes
+  Gracilicutes||2990|Grande lignée de bactéries le plus souvent entourées de deux membranes, comme les spirochètes et les protéobactéries.
+   Spirochètes|Spirochaetes||Bactéries spiralées et mobiles, dont les agents de la syphilis et de la maladie de Lyme.|Spirochaetes
+    *Spirochète|Treponema pallidum||mx|Bactérie spiralée très mobile, agent de la syphilis.|Treponema pallidum
+   Protéobactéries|Proteobacteria|112|Vaste groupe de bactéries à Gram négatif : E. coli, salmonelles, et des rhizobiums fixateurs d'azote. Aussi nommées Pseudomonadota.|Proteobacteria
+    *Bactérie|Escherichia coli|🦠|m|Bactérie du tube digestif des mammifères et des oiseaux, modèle de la biologie moléculaire. Certaines souches sont pathogènes.|Escherichia coli
+    *Salmonelle|Salmonella enterica||fx|Bactérie responsable d'intoxications alimentaires et, pour certaines souches, de la fièvre typhoïde.|Salmonella enterica
+ ~Archées et eucaryotes||4150
+  Archées|Archaea|3920|Micro-organismes sans noyau, distincts des eubactéries. Beaucoup vivent dans les sols et les océans, certains dans des milieux extrêmes.|Archaea
+   Methanobacteriati|Methanobacteriati|2830|Archées comprenant les méthanogènes et les halophiles des milieux très salés. Ce groupe, au rang de règne, s'appelait auparavant Euryarchées (Euryarchaeota).|en:Methanobacteriati
+    *Archée méthanogène|Methanobacterium spp.||fx|Archées des milieux sans oxygène, qui produisent du méthane à partir de dihydrogène et de CO₂.|Methanobacterium
+    *Archée halophile|Halobacterium salinarum||fx|Archée des eaux très salées. Sa bactériorhodopsine, un pigment pourpre, utilise l'énergie de la lumière. Malgré son nom, ce n'est pas une bactérie.|Halobacterium
+   Thermoproteota|Thermoproteota||Archées dont beaucoup vivent dans des sources chaudes et acides. Ce groupe s'appelait auparavant Crénarchées (Crenarchaeota).|en:Thermoproteota
+    *Archée thermophile|Saccharolobus solfataricus||fx|Archée des sources chaudes et acides, qui se développe vers 80 °C.|Sulfolobus|sulfolobus_solfataricus
+  Eucaryotes|Eukaryota|1460|Organismes dont les cellules possèdent un noyau : plantes, champignons, animaux et de nombreux unicellulaires.|Eukaryota
+   Amorphea||1460|Groupe réunissant les amœbozoaires et les opisthocontes (animaux et champignons).|Unikonta
+    Amœbozoaires|Amoebozoa||Amibes et organismes apparentés à pseudopodes lobés. Incluent les amibes libres, les myxomycètes et des parasites comme Entamoeba.|Amoebozoa
+     *Amibe|Amoeba proteus||fx|Grande cellule d'eau douce qui se déplace et se nourrit au moyen de pseudopodes.
+    Opisthocontes|Opisthokonta|1220|Groupe réunissant notamment animaux et champignons, dont les cellules mobiles portent un flagelle postérieur.|Opisthokonta
+     Eumycètes|Fungi|782|Champignons : organismes hétérotrophes à paroi contenant de la chitine. Décomposeurs, symbiotes ou parasites, ils sont plus proches des animaux que des plantes.|Champignon
+      Mucoromycètes|Mucoromycota||Champignons dont les filaments sont le plus souvent sans cloisons : mucors et champignons des mycorhizes à arbuscules.|Mucoromycota
+       *Mucor|Mucor mucedo||mx|Moisissure à croissance rapide, dont les spores se forment dans de petites sphères au bout de filaments dressés.
+      Dicaryomycètes|Dikarya|622|Champignons dont une phase du cycle comporte des cellules à deux noyaux. Ils réunissent ascomycètes et basidiomycètes.|Dikarya
+       Basidiomycètes|Basidiomycota|465|Champignons dont les spores se forment sur des basides : bolets, amanites, rouilles.|Basidiomycète
+        *Rouille du blé|Puccinia graminis||fx|Champignon parasite alternant entre des graminées, dont le blé, et l'épine-vinette.|Puccinia graminis
+        Agaricomycètes|Agaricomycetes|280|Champignons à grandes fructifications : bolets, amanites, chanterelles, polypores…|Agaricomycetes
+         *Chanterelle|Cantharellus cibarius||fx|Champignon jaune à plis, comestible, qui vit en symbiose avec des arbres.|Cantharellus cibarius
+         ~Bolets et agaricales||211
+          *Bolet|Boletus edulis||mx|Cèpe à tubes et non à lames, qui vit en symbiose avec des arbres.|Cèpe de Bordeaux
+          Agaricales||211|Ordre de champignons, le plus souvent à lamelles.
+           *Amanite tue-mouches|Amanita muscaria||fx|Champignon toxique et hallucinogène à chapeau rouge et points blancs. Vit en symbiose avec bouleaux et conifères.
+           Agaricacées|Agaricaceae|46|Famille du champignon de Paris et des vesses-de-loup.|Agaricaceae
+            *Champignon de Paris|Agaricus bisporus|🍄|m|Champignon à lames très cultivé. Les portobellos sont la même espèce, récoltée à maturité.|Agaric bispore
+            *Vesse-de-loup|Lycoperdon perlatum||fx|Champignon en forme de poire, qui libère un nuage de spores à maturité.|Vesse-de-loup perlée
+       Ascomycètes|Ascomycota|590|Champignons dont les spores se forment dans des asques : levures, morilles, truffes et la plupart des lichens.|Ascomycète
+        *Levure de bière|Saccharomyces cerevisiae|🍺|f|Levure du pain, de la bière et du vin. Premier eucaryote dont le génome a été séquencé, en 1996.|Saccharomyces cerevisiae
+        Pézizomycotina|Pezizomycotina|440|Ascomycètes filamenteux, dont presque tous ceux qui forment des fructifications visibles.|Pezizomycotina
+         Pézizales|Pezizales|173|Ordre des morilles, des pézizes et des truffes.|Pezizales
+          *Truffe noire|Tuber melanosporum||fx|Champignon souterrain vivant en symbiose avec des arbres comme le chêne.|Truffe du Périgord
+          *Morille|Morchella esculenta||fx|Champignon de printemps à chapeau alvéolé, toxique s'il est mangé cru.|Morille comestible
+         ~Ergot, lichen et aspergillacées||353
+          *Ergot du seigle|Claviceps purpurea||mx|Champignon parasite des céréales. Ses alcaloïdes causaient l'ergotisme, ou feu de saint Antoine.
+          ~Lichen et aspergillacées||299
+           *Lichen|Cladonia rangiferina||mx|Lichen buissonnant des régions froides, à croissance lente, brouté par les rennes. Un lichen associe un champignon et des algues.|Cladonia rangiferina
+           Aspergillacées|Aspergillaceae|122|Famille des Aspergillus et des Penicillium.|Aspergillaceae
+            *Penicillium|Penicillium chrysogenum||mx|Moisissure utilisée pour produire la pénicilline. La souche étudiée par Fleming en 1928 est aujourd'hui attribuée à P. rubens.|Penicillium chrysogenum
+            *Aspergillus|Aspergillus niger||mx|Moisissure noire très commune, utilisée pour produire de l'acide citrique.|Aspergillus niger
+     Métazoaires|Metazoa|750|Animaux : organismes pluricellulaires hétérotrophes, dont les cellules communiquent et produisent du collagène.|Animal
+      Porifères|Porifera||Éponges : animaux fixés qui filtrent l'eau à travers un réseau de canaux tapissés de choanocytes.|Spongiaire
+       *Éponge de mer|Spongia officinalis|🧽|f|Éponge méditerranéenne au squelette souple de spongine, utilisée comme éponge de toilette depuis l'Antiquité.|Spongia officinalis
+      Eumétazoaires|Eumetazoa|682|Animaux à vrais tissus, dont des cellules nerveuses et musculaires.|Eumetazoa
+       Cnidaires|Cnidaria|569|Animaux dotés de cellules urticantes, les cnidocytes : méduses, coraux, anémones.|Cnidaire
+        Anthozoaires|Anthozoa|546|Cnidaires sans phase méduse : coraux, anémones de mer, gorgones.|Anthozoaire
+         *Corail rouge|Corallium rubrum|🪸|m|Cnidaire colonial à squelette calcaire rouge, utilisé en bijouterie depuis l'Antiquité.
+         *Anémone de mer|Actinia equina||fx|Anémone rouge des rochers littoraux. À marée basse, elle rétracte ses tentacules et forme une boule.|Actinia equina
+        Médusozoaires|Medusozoa|548|Cnidaires dont le cycle comprend le plus souvent une méduse.|Medusozoa
+         Scyphozoaires|Scyphozoa||Cnidaires dont la phase méduse domine le cycle de vie.|Scyphozoa
+          *Méduse lune|Aurelia aurita|🪼|f|Méduse côtière reconnaissable à ses quatre gonades en anneau, visibles par transparence.|Aurelia aurita
+         Hydrozoaires|Hydrozoa|480|Cnidaires souvent coloniaux, alternant dans bien des cas polype et méduse : hydres, physalie.|Hydrozoaire
+          *Hydre d'eau douce|Hydra vulgaris||fx|Petit polype d'eau douce, modèle d'étude de la régénération.|Hydre (zoologie)
+          *Physalie|Physalia physalis||fx|Colonie flottante de polypes spécialisés, aux longs tentacules très urticants. Ce n'est pas une méduse.|Physalia physalis
+       Bilatériens|Bilateria|682|Animaux à symétrie bilatérale, avec un axe tête-queue et un axe dos-ventre. Ils forment l'immense majorité des animaux.|Bilateria
+        Protostomiens|Protostomia|608|Bilatériens dont la bouche dérive classiquement du premier orifice de l'embryon. Leur chaîne nerveuse est généralement ventrale.|Protostomien
+         Spiraliens|Spiralia|588|Protostomiens comprenant mollusques, annélides et plathelminthes. Beaucoup ont un embryon à segmentation spirale.|Spiralia
+          Rotifères|Rotifera||Animaux microscopiques à couronne de cils, surtout d'eau douce. Certains survivent à la dessiccation.|Rotifera
+           *Rotifère|Brachionus spp.||mx|Animaux microscopiques du plancton, à couronne de cils. Utilisés pour nourrir les larves de poissons en élevage.
+          ~Mollusques et annélides||583
+           Mollusques|Mollusca|536|Animaux à corps mou, souvent protégés par une coquille : escargots, huîtres, pieuvres.|Mollusque
+            Polyplacophores|Polyplacophora||Mollusques marins à huit plaques dorsales articulées, qui broutent les rochers.|Polyplacophora
+             *Chiton|Chiton spp.||mx|Mollusque des rochers marins, protégé par huit plaques articulées.|Polyplacophora
+            Conchifères|Conchifera|536|Mollusques à coquille d'une ou deux pièces, parfois réduite ou perdue.|Conchifera
+             Céphalopodes|Cephalopoda|406|Mollusques marins à bras ou tentacules entourant la bouche et à cerveau développé.|Céphalopode
+              Nautiles|Nautiloidea||Céphalopodes à coquille externe cloisonnée.|Nautilidae
+               *Nautile|Nautilus pompilius||mx|Céphalopode à coquille externe cloisonnée. Il règle sa flottabilité avec le gaz contenu dans ses loges.|Nautilus pompilius
+              Coléoïdes|Coleoidea|258|Céphalopodes à coquille interne, réduite ou absente : pieuvres, calmars, seiches.|Coleoidea
+               Décapodiformes|Decapodiformes|224|Céphalopodes à huit bras et deux tentacules : calmars et seiches.|Decabrachia
+                *Calmar|Loligo vulgaris|🦑|m|Nageur rapide à huit bras et deux tentacules. Sa coquille interne, la plume, est très réduite.|Loligo vulgaris
+                *Seiche|Sepia officinalis||fx|Céphalopode à huit bras et deux tentacules, expert en camouflage. L'os de seiche est sa coquille interne.|Seiche commune
+               Octopodes|Octopoda||Céphalopodes à huit bras : les pieuvres.|Octopoda
+                *Pieuvre commune|Octopus vulgaris|🐙|f|Céphalopode à huit bras garnis de ventouses. Change très vite de couleur et de texture.
+             ~Bivalves et gastéropodes||521
+              Bivalves|Bivalvia|383|Mollusques à coquille en deux valves, le plus souvent filtreurs.|Bivalve
+               *Huître creuse|Magallana gigas|🦪|f|Huître originaire du Japon, élevée dans le monde entier. Chaque individu peut changer de sexe au cours de sa vie.|Magallana gigas|crassostrea_gigas
+               *Moule|Mytilus edulis||fx|Bivalve filtreur fixé aux rochers par des filaments, le byssus.|Moule commune
+              Gastéropodes|Gastropoda|410|Mollusques comprenant escargots, limaces et cônes. Leur corps subit une torsion au cours du développement.|Gastéropode
+               *Cône|Conus spp.|🐚|m|Gastéropodes marins prédateurs, qui injectent un venin avec une dent en forme de harpon. Certains sont mortels pour l'humain.|Conidae
+               Stylommatophores|Stylommatophora||Gastéropodes terrestres, escargots et limaces, aux yeux portés par des tentacules.|Stylommatophora
+                *Escargot de Bourgogne|Helix pomatia|🐌|m|Grand escargot terrestre, hermaphrodite. En hiver, il ferme sa coquille par un voile calcaire temporaire, l'épiphragme.|Helix pomatia
+                *Limace|Limax maximus||fx|Grande limace tachetée, hermaphrodite. L'accouplement a lieu suspendu à un fil de mucus.|Limax maximus
+           Annélides|Annelida|273|Vers au corps segmenté : vers de terre, sangsues et de nombreux vers marins.|Annélide
+            *Ver de terre|Lumbricus terrestris|🪱|m|Annélide hermaphrodite qui creuse des galeries verticales. Il aère le sol et y enfouit la matière organique.|Ver de terre commun
+            *Sangsue|Hirudo medicinalis||fx|Annélide se nourrissant de sang. Sa salive contient un anticoagulant, l'hirudine.|Sangsue médicinale
+         Ecdysozoaires|Ecdysozoa|608|Protostomiens qui grandissent par mues : nématodes, arthropodes et groupes voisins.|Ecdysozoa
+          Nématodes|Nematoda|363|Vers ronds non segmentés, libres ou parasites, extrêmement abondants dans les sols et les sédiments.|Nematoda
+           *Nématode|Caenorhabditis elegans||mx|Ver d'environ 1 mm, premier animal dont le génome a été séquencé, en 1998. L'hermaphrodite adulte a 959 cellules somatiques.|Caenorhabditis elegans
+           *Ascaris|Ascaris lumbricoides||mx|Grand ver rond parasite de l'intestin humain, transmis par des œufs présents dans le sol ou les aliments souillés.|Ascaris lumbricoides
+          Panarthropodes|Panarthropoda|608|Groupe réunissant arthropodes, onychophores et tardigrades, au corps segmenté et portant des pattes.|Panarthropoda
+           Tardigrades|Tardigrada||Animaux microscopiques à huit pattes. Beaucoup supportent la dessiccation en suspendant leur activité.|Tardigrada
+            *Tardigrade|Hypsibius dujardini||mx|Animal microscopique à huit pattes. Une espèce voisine, H. exemplaris, sert de modèle en laboratoire.
+           Euarthropodes|Euarthropoda|560|Animaux à squelette externe articulé : arachnides, myriapodes, crustacés, insectes.|Euarthropoda
+            Chélicérates|Chelicerata|482|Arthropodes sans antennes, dont les premiers appendices sont des chélicères : araignées, scorpions, limules.|Chélicérate
+             Arachnides|Arachnida|454|Chélicérates à huit pattes : araignées, scorpions, acariens, opilions.|Arachnide
+              *Tique|Ixodes ricinus||fx|Acarien se nourrissant de sang. Il peut transmettre la maladie de Lyme et l'encéphalite à tiques.|Ixodes ricinus
+              Arachnopulmonés|Arachnopulmonata|454|Arachnides respirant par des poumons en feuillets, au moins à l'origine.|-
+               *Araignée épeire|Araneus diadematus|🕷️|f|Araignée à toile géométrique, reconnaissable à la croix claire sur son abdomen.|Épeire diadème
+               *Scorpion|Centruroides sculpturatus|🦂|m|Scorpion du sud-ouest des États-Unis et du Mexique, au venin dangereux. Comme les autres scorpions, il est fluorescent sous les ultraviolets.|Centruroides sculpturatus
+             Xiphosures|Xiphosura||Arthropodes marins à bouclier, représentés aujourd'hui par quatre espèces de limules.|Xiphosura
+              *Limule|Limulus polyphemus||fx|Arthropode marin de la côte est américaine, plus proche des araignées que des crabes. Son sang sert à détecter des toxines bactériennes.
+            Antennates|Antennata|552|Arthropodes à antennes et à mandibules : myriapodes, crustacés, insectes. On les nomme aussi mandibulates.|Mandibulata
+             Myriapodes|Myriapoda|497|Arthropodes terrestres à nombreuses pattes : scolopendres, lithobies, iules.|Myriapoda
+              *Scolopendre|Scolopendra cingulata||fx|Myriapode prédateur méditerranéen. Sa première paire de pattes, les forcipules, injecte du venin.|Scolopendra cingulata
+              *Iule|Julus spp.||mx|Mille-pattes cylindriques, à deux paires de pattes par anneau. Ils mangent des végétaux morts et s'enroulent en spirale.|Julus
+             Pancrustacés|Pancrustacea|482|Groupe réunissant hexapodes et crustacés : les insectes sont nichés parmi les crustacés.|Pancrustacea
+              Multicrustacés|Multicrustacea|465|Une partie des crustacés : crabes, crevettes, cloportes, balanes, copépodes. L'ensemble des « crustacés » est paraphylétique si l'on en exclut les insectes.|Multicrustacea
+               *Balane|Semibalanus balanoides||fx|Crustacé fixé aux rochers. Il filtre l'eau avec ses pattes plumeuses.|Semibalanus balanoides|balanus_balanoides
+               Malacostracés|Malacostraca|333|Grand groupe de crustacés : crabes, crevettes, cloportes…|Malacostraca
+                *Cloporte|Armadillidium vulgare||mx|Crustacé terrestre qui se roule en boule. Il respire par ses appendices abdominaux.|Armadillidium vulgare
+                Décapodes|Decapoda|317|Crustacés à cinq paires de pattes thoraciques : crabes, homards, crevettes.|Decapoda
+                 *Crevette|Penaeus monodon|🦐|f|Grande crevette de l'Indo-Pacifique, très élevée en aquaculture.|Penaeus monodon
+                 Reptantia||295|Décapodes marcheurs : homards, langoustes, crabes, bernard-l'ermite.|-
+                  Astacidés|Astacidea|267|Homards, langoustines et écrevisses.|Astacidea
+                   *Homard américain|Homarus americanus|🦞|m|Grand crustacé de l'Atlantique nord-ouest. Le record de poids dépasse 20 kg.
+                   *Écrevisse|Astacus astacus||fx|Écrevisse européenne menacée par la peste de l'écrevisse, transmise par des espèces américaines.|Écrevisse à pattes rouges
+                  Meiura||291|Groupe réunissant les bernard-l'ermite et les vrais crabes.|-
+                   *Bernard-l'ermite|Pagurus bernhardus||mx|Crustacé à abdomen mou, qui s'abrite dans des coquilles vides de gastéropodes. Ce n'est pas un vrai crabe.|Pagurus bernhardus
+                   Brachyoures|Brachyura|209|Crabes, à abdomen court replié sous le corps.|Brachyoure
+                    *Tourteau|Cancer pagurus|🦀|m|Grand crabe comestible des côtes européennes, aux pinces à bout noir.|Cancer pagurus
+                    *Crabe araignée japonais|Macrocheira kaempferi||mx|Crabe des eaux profondes du Japon, à la plus grande envergure de tous les arthropodes : jusqu'à environ 3,7 m.|Crabe-araignée géant du Japon
+              Hexapodes|Hexapoda||Arthropodes au corps en trois parties et à trois paires de pattes : insectes, collemboles et groupes proches.|Hexapoda
+               Insectes|Insecta||Hexapodes à pièces buccales externes, à trois paires de pattes et souvent ailés. Environ un million d'espèces décrites.|Insecte
+                Ptérygotes|Pterygota|396|Insectes ailés, y compris ceux qui ont perdu leurs ailes, comme les puces.|Ptérygote
+                 Odonates|Odonata||Libellules et demoiselles, prédatrices en vol. Larves aquatiques.|Odonata
+                  *Libellule|Anax imperator||fx|Grande libellule d'Europe, prédatrice en vol. Sa larve est aquatique et carnivore.|Anax imperator
+                 Néoptères|Neoptera|367|Insectes capables de replier leurs ailes à plat sur l'abdomen.|Neoptera
+                  Polynéoptères|Polyneoptera|320|Grillons, sauterelles, mantes, phasmes, blattes, termites, perce-oreilles…|Polyneoptera
+                   Dermaptères|Dermaptera||Perce-oreilles, à abdomen terminé par une pince.|Dermaptera
+                    *Perce-oreille|Forficula auricularia||mx|Insecte à pinces au bout de l'abdomen, inoffensif pour l'humain. La femelle soigne ses œufs.
+                   ~Orthoptères, phasmes et dictyoptères||303
+                    Orthoptères|Orthoptera|238|Grillons, criquets et sauterelles, à pattes postérieures adaptées au saut.|Orthoptère
+                     *Grillon|Gryllus campestris|🦗|m|Grillon des prairies. Le mâle chante en frottant ses ailes antérieures l'une contre l'autre.|Grillon champêtre
+                     *Sauterelle|Tettigonia viridissima||fx|Sauterelle à longues antennes. Elle mange surtout des insectes. Le mâle chante avec ses ailes antérieures.|Grande sauterelle verte
+                    ~Phasmes et dictyoptères||303
+                     Phasmes|Phasmatodea||Insectes imitant des branches ou des feuilles.|Phasmatodea
+                      *Phasme|Carausius morosus||mx|Insecte imitant une brindille. Dans les élevages, les femelles se reproduisent sans mâle.|Carausius morosus
+                     Dictyoptères|Dictyoptera|218|Mantes, blattes et termites. Les œufs sont pondus dans une oothèque, sauf chez la plupart des termites.|Dictyoptera
+                      Mantes|Mantodea||Mantes : insectes prédateurs à pattes avant ravisseuses.|Mantodea
+                       *Mante religieuse|Mantis religiosa||fx|Insecte prédateur aux pattes avant ravisseuses. La femelle dévore parfois le mâle.
+                      Blattes et termites|Blattodea|169|Blattes et termites. Les termites sont des blattes sociales.|Blattodea
+                       *Cafard|Blatta orientalis|🪳|m|Blatte brun-noir des habitations, active la nuit.|Blatte orientale
+                       *Termite|Reticulitermes flavipes||mx|Insecte social d'Amérique du Nord. Il digère le bois avec l'aide de micro-organismes intestinaux.|Reticulitermes flavipes
+                  ~Hémiptères et holométaboles||367
+                   Hémiptères|Hemiptera|283|Insectes à rostre piqueur-suceur : punaises, cigales, pucerons.|Hemiptera
+                    *Puceron|Aphis fabae||mx|Insecte suceur de sève, alternant reproduction sexuée et reproduction sans mâle. Son miellat attire les fourmis.|Puceron noir de la fève
+                    ~Punaise et cigale||283
+                     *Punaise de lit|Cimex lectularius||fx|Insecte se nourrissant de sang la nuit. Beaucoup de populations résistent aux insecticides.
+                     *Cigale|Cicada orni||fx|Insecte méditerranéen dont le mâle chante avec des cymbales abdominales. La larve vit plusieurs années sous terre.|Cicada orni
+                   Holométaboles|Holometabola|331|Insectes à métamorphose complète, avec larve, nymphe et adulte.|Holometabola
+                    Hyménoptères|Hymenoptera|154|Abeilles, fourmis, guêpes et de nombreuses espèces parasitoïdes. Certaines sont sociales.|Hyménoptère
+                     *Guêpe|Vespula vulgaris||fx|Insecte social. Elle fabrique son nid avec du bois mâché, transformé en papier.|Guêpe commune
+                     ~Fourmis et abeilles||123
+                      *Fourmi rousse|Formica rufa|🐜|f|Fourmi forestière bâtissant de grands dômes d'aiguilles. Projette de l'acide formique pour se défendre.
+                      Apidés|Apidae|74|Famille des abeilles domestiques et des bourdons.|Apidae
+                       *Abeille domestique|Apis mellifera|🐝|f|Insecte social : une reine, des ouvrières et des mâles appelés faux-bourdons. Pollinisatrice et productrice de miel.
+                       *Bourdon|Bombus terrestris||mx|Insecte social et velu, actif par temps frais. Il fait vibrer certaines fleurs pour en libérer le pollen.|Bourdon terrestre
+                    ~Coléoptères et panorpides||311
+                     Coléoptères|Coleoptera|228|Insectes à élytres rigides. C'est l'ordre qui compte le plus d'espèces décrites.|Coléoptère
+                      *Ver luisant|Lampyris noctiluca||mx|Coléoptère lumineux d'Europe. La femelle, sans ailes, attire les mâles par sa lumière.|Lampyre
+                      ~Scarabéoïdes et cucujiformes||228
+                       Scarabéoïdes|Scarabaeoidea|112|Scarabées, hannetons et lucanes, aux antennes terminées en lamelles.|Scarabaeoidea
+                        *Scarabée sacré|Scarabaeus sacer|🪲|m|Bousier méditerranéen qui roule des boules de bouse. Il était associé au dieu Khépri dans l'Égypte antique.
+                        *Lucane cerf-volant|Lucanus cervus||mx|Grand coléoptère d'Europe. Les mandibules géantes du mâle servent aux combats.
+                       Cucujiformes|Cucujiformia|228|Très grand groupe de coléoptères : coccinelles, chrysomèles, charançons, longicornes.|Cucujiformia
+                        *Coccinelle|Coccinella septempunctata|🐞|f|Coléoptère à sept points, prédateur de pucerons. Ses couleurs vives signalent son mauvais goût.|Coccinella septempunctata
+                        *Doryphore|Leptinotarsa decemlineata||mx|Coléoptère rayé originaire d'Amérique du Nord, ravageur de la pomme de terre. Présent en France depuis 1922.
+                     Panorpides|Panorpida|311|Groupe réunissant papillons, phryganes, mouches et puces.|-
+                      Amphiesménoptères|Amphiesmenoptera|257|Groupe réunissant les papillons et les phryganes.|Amphiesmenoptera
+                       Lépidoptères|Lepidoptera|98|Papillons, aux ailes couvertes d'écailles.|Lépidoptère
+                        *Papillon Monarque|Danaus plexippus|🦋|m|Papillon migrateur d'Amérique du Nord. Il est toxique grâce aux cardénolides des asclépiades mangées par sa chenille.|Danaus plexippus
+                        *Bombyx du mûrier|Bombyx mori||mx|Papillon domestiqué en Chine pour la soie de son cocon. Sa chenille mange des feuilles de mûrier et l'adulte ne vole pas.
+                       Trichoptères|Trichoptera||Insectes à ailes velues, groupe frère des papillons. Beaucoup de larves aquatiques se construisent un fourreau.|Trichoptera
+                        *Phrygane (porte-bois)|Limnephilus rhombicus||fx|Insecte dont la larve aquatique se construit un fourreau de débris végétaux.|Trichoptère
+                      Antliophores|Antliophora|311|Groupe réunissant les mouches, les moustiques et les puces.|-
+                       Diptères|Diptera|252|Mouches et moustiques : une seule paire d'ailes, la seconde étant réduite à des balanciers.|Diptère
+                        *Moustique|Anopheles gambiae|🦟|m|Moustique africain, vecteur majeur du paludisme. Seule la femelle pique.|Anopheles gambiae
+                        Schizophores|Schizophora|77|Mouches qui sortent de leur puparium à l'aide d'une vésicule gonflable sur la tête.|Schizophora
+                         *Mouche|Musca domestica|🪰|f|Mouche des habitations. Elle liquéfie sa nourriture avec sa salive avant de l'aspirer.|Mouche domestique
+                         *Drosophile|Drosophila melanogaster||fx|Petite mouche des fruits, modèle en génétique depuis les travaux de Morgan au début du XXe siècle.|Drosophila melanogaster
+                       Siphonaptères|Siphonaptera||Puces : insectes sans ailes, parasites externes, aux pattes postérieures sauteuses.|Siphonaptera
+                        *Puce|Ctenocephalides felis||fx|Insecte sans ailes suceur de sang, commun sur les chats et les chiens. Il peut transmettre un ténia.|Puce du chat
+        Deutérostomiens|Deuterostomia|627|Bilatériens dont l'anus dérive classiquement du premier orifice de l'embryon : échinodermes et chordés.|Deutérostomien
+         Échinodermes|Echinodermata|613|Animaux marins à squelette calcaire interne et à symétrie d'ordre cinq chez l'adulte.|Échinoderme
+          Crinoïdes|Crinoidea||Lis de mer et comatules : échinodermes filtreurs à bras plumeux.|Crinoidea
+           *Crinoïde|Antedon mediterranea||mx|Échinoderme filtreur aux bras plumeux. Fixé quand il est jeune, il devient libre à l'âge adulte.|Antedon mediterranea
+          Éleuthérozoaires|Eleutherozoa|515|Tous les échinodermes actuels sauf les crinoïdes.|Eleutherozoa
+           Astérozoaires|Asterozoa|406|Groupe réunissant étoiles de mer et ophiures.|Asterozoa
+            Astéroïdes|Asteroidea||Étoiles de mer.|Asteroidea
+             *Étoile de mer|Asterias rubens|⭐|f|Étoile de mer de l'Atlantique nord-est. Elle sort son estomac pour digérer les moules dans leur coquille.|Asterias rubens
+            Ophiuroïdes|Ophiuroidea||Échinodermes à bras fins et souples, bien distincts du disque central.|Ophiuroidea
+             *Ophiure|Ophiura ophiura||fx|Échinoderme aux bras fins et souples, bien distincts du disque central.
+           Échinozoaires|Echinozoa|420|Groupe réunissant oursins et holothuries.|Echinozoa
+            Échinoïdes|Echinoidea|343|Oursins, au corps enfermé dans un test couvert de piquants.|Echinoidea
+             *Oursin|Paracentrotus lividus||mx|Oursin comestible de Méditerranée et de l'Atlantique, qui broute des algues.|Paracentrotus lividus
+             *Oursin diadème|Diadema setosum||mx|Oursin tropical à très longs piquants fins et venimeux, qui broute des algues la nuit.|Diadema setosum
+            Holothuroïdes|Holothuroidea||Concombres de mer, au corps mou et allongé.|Holothuroidea
+             *Holothurie (concombre de mer)|Holothuria spp.||fx|Échinoderme au corps mou. Certaines espèces expulsent des filaments collants ou des organes pour se défendre.|Holothurie
+         Chordés|Chordata|610|Animaux possédant une chorde à un stade de leur vie, et un tube nerveux dorsal : urochordés, amphioxus, vertébrés.|Chordata
+          Céphalocordés|Cephalochordata||Amphioxus : petits chordés marins sans vertèbres ni crâne, dont la chorde persiste toute la vie.|Cephalochordata
+           *Amphioxus|Branchiostoma lanceolatum||mx|Petit chordé marin vivant à demi enfoui dans le sable. Il garde sa chorde toute sa vie et n'a pas de vertèbres.
+          Olfactoriens|Olfactores|601|Groupe réunissant les urochordés et les vertébrés.|Olfactores
+           Urochordés|Urochordata||Chordés marins entourés d'une tunique. La chorde est présente dans la queue de la larve.|Tunicata
+            *Ascidie|Ciona intestinalis||fx|Chordé marin filtreur, fixé à l'âge adulte. Sa larve nageuse possède une chorde.|Ciona intestinalis
+           Vertébrés|Vertebrata|563|Chordés à crâne, et le plus souvent à vertèbres.|Vertébré
+            Cyclostomes|Cyclostomata|455|Lamproies et myxines : vertébrés actuels sans mâchoires.|Cyclostome
+             Myxinoïdes|Myxinoidea||Vertébrés marins sans mâchoires, aux yeux très réduits. Ils sécrètent un mucus abondant.|Myxine
+              *Myxine|Myxine glutinosa||fx|Vertébré marin sans mâchoires, surtout charognard. Il produit un mucus abondant pour se défendre.
+             Lamproies|Petromyzontida||Vertébrés sans mâchoires, à bouche en ventouse. Certaines espèces se nourrissent sur d'autres poissons ; la larve est filtreuse.|Lamproie
+              *Lamproie|Petromyzon marinus||fx|Vertébré sans mâchoires, à bouche en ventouse. L'adulte se nourrit du sang et des tissus d'autres poissons.|Lamproie marine
+            Gnathostomes|Gnathostomata|463|Vertébrés à mâchoires : l'immense majorité des vertébrés actuels.|Gnathostome
+             Chondrichthyens|Chondrichthyes|404|Vertébrés à squelette cartilagineux : requins, raies et chimères.|Chondrichthyen
+              Holocéphales|Holocephali||Chimères : leur mâchoire supérieure est soudée au crâne.|Holocephali
+               *Chimère|Chimaera monstrosa||fx|Poisson cartilagineux des profondeurs de l'Atlantique, à grands yeux et à épine dorsale venimeuse.|Chimère commune
+              Élasmobranches|Elasmobranchii|273|Requins et raies, à cinq à sept paires de fentes branchiales.|Elasmobranchii
+               Sélaciens|Selachii|211|Les requins.|Selachii
+                *Grand requin blanc|Carcharodon carcharias|🦈|m|Grand requin prédateur, qui dépasse parfois 5 m. Ses dents se renouvellent toute la vie.
+                *Requin-marteau|Sphyrna mokarran||mx|Le plus grand des requins-marteaux. Sa large tête porte de nombreux récepteurs électriques. En danger critique.|Grand requin-marteau
+               Raies|Batoidea||Les raies, au corps aplati et aux fentes branchiales ventrales.|Batoidea
+                *Raie manta|Mobula birostris||fx|La plus grande des raies, jusqu'à environ 7 m d'envergure. Elle filtre le plancton. En danger selon l'UICN (2019).
+             Ostéichthyens|Osteichthyes|435|Vertébrés à os endochondral et à poumons ou vessie natatoire. Le groupe comprend les tétrapodes.|Ostéichthyen
+              Actinoptérygiens|Actinopterygii|347|Poissons à nageoires soutenues par des rayons : environ la moitié des espèces de vertébrés.|Actinoptérygien
+               *Esturgeon|Acipenser sturio||mx|Poisson migrateur en danger critique, dont la dernière population se reproduit dans le bassin de la Gironde.|Esturgeon européen
+               Téléostéens|Teleostei|250|Plus de 95 % des actinoptérygiens actuels. Leur mâchoire supérieure mobile se projette vers l'avant.|Teleostei
+                *Anguille|Anguilla anguilla||fx|Poisson en danger critique. Il grandit en eau douce et se reproduit dans la mer des Sargasses.|Anguille d'Europe
+                Clupéocéphales|Clupeocephala|220|Immense majorité des téléostéens, sans les anguilles ni quelques lignées anciennes.|-
+                 Ostariophyses|Ostariophysi|144|Poissons surtout d'eau douce : carpes, silures, piranhas. De petits os relient en général la vessie natatoire à l'oreille interne.|Ostariophysi
+                  Cypriniformes||84|Ordre des carpes, des loches et des poissons-zèbres.
+                   *Carpe commune|Cyprinus carpio|🐟|f|Poisson d'eau douce d'Eurasie, élevé depuis longtemps et introduit dans une grande partie du monde.
+                   *Poisson-zèbre|Danio rerio||mx|Petit poisson d'Asie du Sud à embryon transparent, modèle en génétique et en biologie du développement.|Danio rerio
+                  ~Piranha et poisson-chat||115
+                   *Piranha|Pygocentrus nattereri||mx|Poisson d'eau douce d'Amérique du Sud, à dents tranchantes. Les attaques graves sur l'humain sont rares.
+                   *Poisson-chat|Silurus glanis||mx|L'un des plus grands poissons d'eau douce d'Europe : il dépasse parfois 2,5 m.|Silure glane
+                 Eutéléostéens|Euteleostei|200|Grand groupe de téléostéens : saumons, brochets, morues, perches…|-
+                  ~Brochet et salmoniformes||110
+                   *Brochet|Esox lucius||mx|Poisson prédateur d'eau douce, qui chasse à l'affût.
+                   Salmoniformes||10|Saumons, truites et ombles, à petite nageoire adipeuse.
+                    *Truite|Salmo trutta||fx|Poisson d'Europe à populations sédentaires en rivière ou migratrices en mer, au sein de la même espèce.|Truite commune
+                    *Saumon de l'Atlantique|Salmo salar||mx|Poisson qui grandit en mer et remonte les rivières pour se reproduire.|Saumon atlantique
+                  Acanthomorphes|Acanthomorpha|146|Poissons à vraies épines dans les nageoires, et leurs parents comme la morue.|-
+                   *Morue|Gadus morhua||fx|Poisson de l'Atlantique Nord. La surpêche a fait s'effondrer les stocks de Terre-Neuve au début des années 1990.|Morue de l'Atlantique
+                   Acanthoptérygiens|Acanthopterygii|120|Vaste groupe de téléostéens à rayons épineux dans les nageoires : perche, thons, hippocampes.|Acanthoptérygien
+                    ~Hippocampe et thon||94
+                     *Hippocampe|Hippocampus hippocampus||mx|Poisson nageant debout. Le mâle porte les œufs dans une poche ventrale.|Hippocampus hippocampus
+                     *Thon rouge|Thunnus thynnus||mx|Grand poisson migrateur de l'Atlantique et de la Méditerranée. Il garde ses muscles plus chauds que l'eau.
+                    ~Autres percomorphes du jeu||120
+                     ~Poisson-clown, espadon et sole||109
+                      *Poisson-clown|Amphiprion ocellaris||mx|Poisson vivant parmi les tentacules d'anémones. Tous naissent mâles ; le dominant peut devenir femelle.|Amphiprion ocellaris
+                      Carangaires|Carangaria|70|Groupe réunissant notamment carangues, espadons et poissons plats.|-
+                       *Sole|Solea solea||fx|Poisson plat des fonds sableux. Au cours de sa métamorphose, un œil migre de l'autre côté de la tête.|Sole commune
+                       *Espadon|Xiphias gladius||mx|Grand poisson prédateur à long rostre plat. Un organe spécial réchauffe ses yeux et son cerveau.
+                     Eupercaires|Eupercaria|120|Très grand groupe de poissons : perches, poissons-anges, poissons-ballons…|-
+                      *Perche|Perca fluviatilis||fx|Poisson prédateur d'eau douce à bandes sombres et nageoires ventrales rouges.|Perche commune
+                      ~Poisson-ange et tétraodontiformes||89
+                       *Poisson-ange|Pomacanthus spp.|🐠|m|Poissons des récifs coralliens. Les jeunes ont une livrée très différente de celle des adultes.|Pomacanthus|pomacanthus
+                       Tétraodontiformes|Tetraodontiformes|76|Ordre des poissons-ballons, des poissons-porcs-épics et des poissons-lunes.|Tetraodontiformes
+                        *Poisson-porc-épic|Diodon hystrix|🐡|m|Poisson qui se gonfle d'eau et dresse ses épines en cas de danger. Il peut contenir de la tétrodotoxine.|Diodon hystrix
+                        *Poisson-lune|Mola mola||mx|L'un des plus lourds poissons osseux, au corps aplati et sans vraie queue.|Môle (poisson)
+              Sarcoptérygiens|Sarcopterygii|412|Vertébrés à membres charnus, rattachés au corps par un seul os : cœlacanthes, dipneustes, tétrapodes.|Sarcoptérygien
+               *Cœlacanthe|Latimeria chalumnae||mx|Poisson à nageoires charnues, découvert vivant en 1938 alors que son groupe n'était connu que par des fossiles. En danger critique selon l'UICN (2000).|Latimeria chalumnae
+               Rhipidistiens|Rhipidistia|402|Groupe réunissant les dipneustes et les tétrapodes.|Rhipidistia
+                Dipneustes|Dipnoi||Poissons à nageoires charnues, capables de respirer avec un ou deux poumons. Ils vivent en Afrique, en Australie et en Amérique du Sud.|Dipneuste
+                 *Dipneuste|Neoceratodus forsteri||mx|Poisson d'eau douce d'Australie. Il respire avec ses branchies et peut utiliser son unique poumon. En danger selon l'UICN (2019).|Neoceratodus forsteri
+                Tétrapodes|Tetrapoda|352|Vertébrés à quatre membres munis de doigts, ou descendant d'ancêtres qui en avaient, comme les serpents.|Tétrapode
+                 Lissamphibiens|Lissamphibia|317|Amphibiens actuels, à peau nue et perméable : anoures, urodèles et gymnophiones.|Lissamphibia
+                  Gymnophiones|Gymnophiona||Amphibiens sans pattes au corps annelé, le plus souvent fouisseurs et tropicaux.|Gymnophiona
+                   *Cécilie|Ichthyophis glutinosus||fx|Amphibien sans pattes du Sri Lanka, fouisseur. La femelle protège ses œufs.|Gymnophiona
+                  Batraciens|Batrachia|290|Groupe réunissant les anoures et les urodèles.|Batrachia
+                   Anoures|Anura|143|Grenouilles et crapauds : amphibiens sans queue à l'âge adulte.|Anoure
+                    *Grenouille rousse|Rana temporaria|🐸|f|Grenouille commune en Europe, qui se reproduit très tôt au printemps.
+                    Hyloïdes|Hyloidea|74|Grand groupe réunissant crapauds et rainettes.|-
+                     *Crapaud commun|Bufo bufo||mx|Amphibien d'Europe à peau verruqueuse et toxique, qui migre au printemps vers les mares.
+                     *Rainette verte|Hyla arborea||fx|Petite grenouille arboricole aux doigts munis de disques adhésifs.
+                   Urodèles|Urodela|148|Salamandres et tritons : amphibiens à queue.|Urodela
+                    *Axolotl|Ambystoma mexicanum||mx|Salamandre du Mexique qui garde ses branchies externes à l'âge adulte. Elle régénère ses membres. En danger critique à l'état sauvage selon l'UICN (2019).
+                    Salamandridés|Salamandridae|88|Famille des salamandres vraies et des tritons.|Salamandridae
+                     *Salamandre tachetée|Salamandra salamandra||fx|Amphibien noir et jaune à peau toxique. La femelle donne le plus souvent naissance à des larves aquatiques.
+                     *Triton crêté|Triturus cristatus||mx|Grand triton d'Europe. Au printemps, le mâle porte une haute crête dentelée.
+                 Amniotes|Amniota|319|Vertébrés dont l'embryon se développe dans une poche de liquide, l'amnios : mammifères et sauropsidés.|Amniote
+                  Sauropsidés|Sauropsida|281|Groupe réunissant tortues, lézards, serpents, crocodiles et oiseaux.|Sauropsidé
+                   Lépidosaures|Lepidosauria|245|Lézards, serpents et sphénodon.|Lépidosaurien
+                    Rhynchocéphales|Rhynchocephalia||Une seule espèce actuelle, le tuatara. Groupe frère des squamates, il était diversifié au Mésozoïque.|Rhynchocephalia
+                     *Tuatara|Sphenodon punctatus||mx|Reptile de Nouvelle-Zélande, seule espèce actuelle des rhynchocéphales. Malgré son apparence, ce n'est pas un lézard.
+                    Squamates|Squamata|200|Lézards et serpents : plus de 10 000 espèces.|Squamate
+                     Geckos|Gekkota||Geckos et espèces proches, souvent nocturnes et dotés de doigts adhésifs.|Gekkota
+                      *Gecko|Gekko gecko||mx|Grand gecko d'Asie du Sud-Est. Des poils microscopiques sous ses doigts le font adhérer aux murs.|Gecko tokay
+                     ~Lacertoïdes et toxicofères||173
+                      Lacertoïdes|Lacertoidea||Lézards, téjus et amphisbènes.|-
+                       *Lézard des murailles|Podarcis muralis|🦎|m|Petit lézard des murs et des rochers ensoleillés d'Europe.
+                      Toxicofères|Toxicofera|162|Groupe réunissant serpents, iguaniens et anguimorphes, établi par les données moléculaires.|-
+                       Serpents|Serpentes|76|Squamates sans pattes, aux mâchoires très mobiles. Leurs ancêtres avaient quatre membres.|Serpentes
+                        Pythonidés|Pythonidae||Serpents constricteurs sans venin, d'Afrique, d'Asie et d'Australie.|Pythonidae
+                         *Python réticulé|Malayopython reticulatus|🐍|m|Serpent constricteur d'Asie du Sud-Est, le plus long du monde. Certains individus dépassent 6 m.||python_reticulatus
+                        Colubroïdes|Colubroidea|56|Vaste groupe de serpents comprenant vipères, cobras et couleuvres.|Colubroides
+                         Élapidés|Elapidae|26|Serpents venimeux à crochets fixes à l'avant de la mâchoire : cobras, mambas, serpents marins.|Elapidae
+                          *Cobra royal|Ophiophagus hannah||mx|Le plus long serpent venimeux, qui dépasse parfois 5 m. Il mange surtout des serpents, et la femelle construit un nid.
+                          *Mamba noir|Dendroaspis polylepis||mx|Serpent africain très rapide et très venimeux. Son nom vient de l'intérieur noir de sa bouche.
+                         Vipéridés|Viperidae||Serpents venimeux à longs crochets repliables.|Viperidae
+                          *Vipère aspic|Vipera aspis||fx|Serpent venimeux du sud-ouest de l'Europe, à museau retroussé et pupille verticale.
+                       ~Iguaniens et anguimorphes||160
+                        Iguaniens|Iguania|146|Iguanes, caméléons et agames.|Iguania
+                         *Caméléon|Chamaeleo chamaeleon||mx|Lézard aux yeux mobiles indépendamment et à langue projetable. Il change de couleur selon son état et la lumière.|Caméléon commun
+                         *Iguane vert|Iguana iguana||mx|Grand lézard herbivore et arboricole d'Amérique tropicale.
+                        Anguimorphes|Anguimorpha|124|Varans, orvets et héloderme.|-
+                         *Varan de Komodo|Varanus komodoensis||mx|Le plus grand lézard actuel, vivant sur quelques îles d'Indonésie. Il peut parfois se reproduire sans mâle. En danger selon l'UICN (2019).|Dragon de Komodo
+                         *Orvet|Anguis fragilis||mx|Lézard sans pattes, et non un serpent : il a des paupières mobiles et peut perdre sa queue.|Orvet fragile
+                   Archélosaures|Archelosauria|257|Groupe réunissant tortues, crocodiles et oiseaux, établi par les données moléculaires.|-
+                    Chéloniens|Testudines|99|Tortues, à carapace formée notamment par les côtes et les vertèbres.|Tortue
+                     Testudinidés|Testudinidae||Tortues terrestres.|Testudinidae
+                      *Tortue|Testudo spp.|🐢|f|Tortues terrestres des régions méditerranéennes et d'Asie occidentale, à carapace bombée et longue durée de vie.|Testudo
+                     Tortues marines|Chelonioidea|57|Tortues à pattes en palettes natatoires.|Chelonioidea
+                      *Tortue marine|Chelonia mydas||fx|Tortue marine qui migre entre ses zones d'alimentation et ses plages de ponte. L'adulte est surtout herbivore.|Tortue verte
+                      *Tortue-luth|Dermochelys coriacea||fx|La plus grande tortue actuelle. Sa carapace est couverte de peau et non d'écailles. Elle plonge à plus de 1 000 m.|Tortue luth
+                    Archosaures|Archosauria|243|Groupe réunissant crocodiliens, ptérosaures et dinosaures, dont les oiseaux.|Archosaure
+                     Crocodiliens|Crocodylia|88|Crocodiles, alligators et gavials. Ce sont les plus proches parents actuels des oiseaux.|Crocodilien
+                      *Alligator|Alligator mississippiensis||mx|Crocodilien du sud-est des États-Unis, dont les populations se sont rétablies grâce à sa protection. La femelle garde son nid.|Alligator d'Amérique
+                      Longirostres||53|Groupe réunissant crocodiles et gavials, d'après les données moléculaires. La forme du museau suggérait autrefois un autre regroupement.|-
+                       *Crocodile du Nil|Crocodylus niloticus|🐊|m|Grand crocodile d'Afrique. La femelle garde son nid et transporte ses petits dans sa gueule.
+                       *Gavial|Gavialis gangeticus||mx|Crocodilien du sous-continent indien, à museau très étroit adapté à la capture de poissons. En danger critique.|Gavial du Gange
+                     Ornithodires|Ornithodira||Lignée des ptérosaures et des dinosaures, oiseaux compris.|Ornithodira
+                      Ptérosaures|Pterosauria||Reptiles volants du Mésozoïque, les premiers vertébrés à vol battu. Ce ne sont pas des dinosaures.|Pterosauria
+                       *† Ptéranodon|Pteranodon longiceps||mx|Reptile volant du Crétacé supérieur, sans dents. Ce n'est pas un dinosaure.|Ptéranodon
+                      Dinosaures|Dinosauria||Ornithischiens et saurischiens. Les oiseaux en sont les seuls représentants actuels.|Dinosauria
+                       Ornithischiens|Ornithischia||Dinosaures surtout herbivores, au pubis dirigé vers l'arrière : tricératops, stégosaure. Les oiseaux n'en font pas partie.|Ornithischia
+                        *† Tricératops|Triceratops horridus||mx|Dinosaure herbivore d'Amérique du Nord, contemporain de Tyrannosaurus. Trois cornes et une large collerette osseuse.|Tricératops
+                       Saurischiens|Saurischia|230|Groupe réunissant sauropodomorphes et théropodes, dont les oiseaux.|Saurischien
+                        Sauropodomorphes|Sauropodomorpha||Dinosaures herbivores à long cou et petite tête.|Sauropodomorpha
+                         *† Sauropode|Brachiosaurus altithorax|🦕|m|Sauropode d'Amérique du Nord, au Jurassique supérieur. Ses pattes avant étaient plus longues que ses pattes arrière.|Brachiosaurus
+                        Théropodes|Theropoda|220|Dinosaures bipèdes, dont font partie les oiseaux actuels.|Théropode
+                         *† Tyrannosaure|Tyrannosaurus rex|🦖|m|Grand théropode bipède d'Amérique du Nord, à la fin du Crétacé. L'une des morsures les plus puissantes connues chez un animal terrestre.|Tyrannosaurus
+                         Maniraptoriens|Maniraptora||Dinosaures à plumes proches des oiseaux, et oiseaux eux-mêmes.|Maniraptora
+                          *† Vélociraptor|Velociraptor mongoliensis||mx|Petit théropode à plumes de Mongolie, au Crétacé supérieur. Une grande griffe en faucille à chaque pied.|Vélociraptor
+                          Oiseaux|Aves|93|Dinosaures théropodes à plumes et à bec, dont environ 11 000 espèces vivent aujourd'hui.|Oiseau
+                           Paléognathes|Palaeognathae|69|Autruches, émeus, kiwis et tinamous. La plupart ne volent pas.|Palaeognathae
+                            *Autruche|Struthio camelus||fx|Le plus grand oiseau actuel, incapable de voler. Il court à environ 70 km/h.
+                            *Kiwi austral|Apteryx australis||mx|Oiseau nocturne de Nouvelle-Zélande, incapable de voler. Ses narines sont au bout du bec et son œuf est énorme pour sa taille.
+                           Néognathes|Neognathae|88|Tous les oiseaux actuels sauf les paléognathes : galloansérés et néoaves.|Neognathae
+                            Galloansérés|Galloanserae|68|Groupe réunissant galliformes et ansériformes.|Galloanserae
+                             Galliformes|||Poules, paons, faisans, dindons, cailles et pintades.
+                              Phasianidés|Phasianidae|36|Famille des poules, paons, faisans, dindons et perdrix. Les mâles sont souvent plus colorés.
+                               ~Poule et paon||36
+                                *Poule domestique|Gallus gallus domesticus|🐔|f|Oiseau domestiqué en Asie du Sud-Est à partir du coq bankiva, qui appartient à la même espèce.||gallus_gallus
+                                *Paon|Pavo cristatus|🦚|m|Oiseau d'Asie du Sud. Le mâle déploie une longue traîne ornée d'ocelles pour séduire la femelle.|Paon bleu
+                               ~Dindon et faisan||36
+                                *Dindon|Meleagris gallopavo|🦃|m|Oiseau nord-américain, domestiqué au Mexique avant l'arrivée des Européens.|Dindon sauvage
+                                *Faisan doré|Chrysolophus pictus||mx|Oiseau des forêts de Chine. Le mâle est rouge et or, la femelle brune.
+                             Ansériformes|Anseriformes||Canards, oies, cygnes et kamichis.
+                              Anatidés|Anatidae|25|Canards, oies et cygnes.|Anatidae
+                               *Canard colvert|Anas platyrhynchos|🦆|m|Ancêtre de la plupart des canards domestiques. Le mâle nuptial a la tête verte, la femelle est brune.
+                               Ansérinés|Anserinae|24|Oies et cygnes.|Anserinae
+                                *Cygne|Cygnus spp.|🦢|m|Grands oiseaux d'eau à long cou, parmi les plus lourds capables de voler. Certaines espèces sont noires.
+                                *Oie cendrée|Anser anser|🪿|f|Oiseau migrateur, ancêtre de l'oie domestique européenne. Vole souvent en V.
+                            Néoaves|Neoaves|67|Environ 95 % des oiseaux actuels. Ses grandes lignées se sont séparées en peu de temps, autour de la crise Crétacé-Paléogène.|Neoaves
+                             Mirandornithes||54|Groupe réunissant flamants et grèbes, première lignée à se séparer des autres néoaves.
+                              *Flamant rose|Phoenicopterus roseus|🦩|m|Oiseau filtreur au bec coudé. Sa couleur rose vient des caroténoïdes de sa nourriture.
+                              *Grèbe huppé|Podiceps cristatus||mx|Oiseau plongeur d'eau douce. Le couple parade face à face en s'offrant des plantes aquatiques.
+                             ~Columbaves, Telluraves et Élémentaves||66
+                              Columbaves||64|Groupe réunissant pigeons, gangas, coucous, outardes et touracos.|-
+                               Cuculiformes|||Ordre des coucous. Certaines espèces pondent dans le nid d'autres oiseaux.
+                                *Coucou gris|Cuculus canorus||mx|Oiseau qui pond dans le nid d'autres espèces. Le jeune coucou éjecte les œufs ou les poussins de son hôte.
+                               Columbiformes||24|Pigeons, tourterelles et dodo.
+                                *Pigeon biset|Columba livia|🕊️|f|Oiseau des falaises, ancêtre des pigeons domestiques et des pigeons des villes. Excellent sens de l'orientation.
+                                *† Dodo|Raphus cucullatus|🦤|m|Oiseau de l'île Maurice incapable de voler, éteint au XVIIe siècle après l'arrivée des Européens. C'était un pigeon.|Dodo (oiseau)
+                              ~Telluraves et Élémentaves||65
+                               Telluraves||63|Groupe réunissant Afroaves (rapaces, chouettes, pics) et Australaves (faucons, perroquets, passereaux).
+                                Australaves||62|Groupe réunissant cariamas, faucons, perroquets et passereaux.|-
+                                 Falconiformes|||Faucons et caracaras, plus proches des perroquets et des passereaux que des aigles.
+                                  *Faucon pèlerin|Falco peregrinus||mx|Rapace le plus rapide en piqué : plus de 300 km/h. Il capture des oiseaux en vol.
+                                 ~Perroquets et passereaux||61
+                                  Psittaciformes||27|Perroquets : bec crochu, et deux doigts dirigés vers l'arrière.
+                                   *Cacatoès|Cacatua galerita||mx|Grand perroquet blanc d'Australie et de Nouvelle-Guinée, à huppe jaune dressable.|Cacatoès à huppe jaune
+                                   ~Inséparable et ara||23
+                                    *Inséparable|Agapornis roseicollis|🦜|m|Petit perroquet du sud-ouest de l'Afrique, qui forme des couples durables.|Inséparable rosegorge
+                                    *Ara bleu|Ara ararauna||mx|Grand perroquet d'Amérique du Sud, au bec très puissant.
+                                  Passériformes|Passeriformes|30|Moineaux, corbeaux, mésanges, hirondelles… : plus de la moitié des espèces d'oiseaux.|Passeriformes
+                                   *Corbeau freux|Corvus frugilegus||mx|Corvidé vivant et nichant en colonies. L'adulte a la base du bec nue et blanchâtre.
+                                   Passérides|Passerides|22|Vaste groupe de passereaux : moineaux, mésanges, hirondelles, rossignols… Les corbeaux n'en font pas partie.|-
+                                    Sylviides|Sylviida|21|Passereaux comprenant mésanges, hirondelles, fauvettes et alouettes.|-
+                                     *Hirondelle rustique|Hirundo rustica||fx|Oiseau migrateur qui hiverne en Afrique pour les populations européennes. Son nid de boue est souvent dans un bâtiment.
+                                     *Mésange bleue|Cyanistes caeruleus||fx|Petit oiseau bleu et jaune d'Europe, qui niche dans des cavités.
+                                    ~Passerida et Muscicapida||22
+                                     *Moineau domestique|Passer domesticus||mx|Petit oiseau vivant près des humains, introduit sur presque tous les continents.
+                                     Muscicapidés|Muscicapidae|11|Famille du rouge-gorge, du rossignol, des gobemouches et des traquets.|Muscicapidae
+                                      *Rossignol|Luscinia megarhynchos||mx|Petit oiseau brun et migrateur, au chant puissant et varié, de jour comme de nuit.|Rossignol philomèle
+                                      *Rouge-gorge|Erithacus rubecula||mx|Petit oiseau à poitrine orangée, territorial. Il chante aussi en hiver.|Rouge-gorge familier
+                                Afroaves||63|Groupe réunissant notamment aigles, vautours, chouettes, pics, toucans et martins-pêcheurs.|-
+                                 ~Accipitriformes et Strigiformes||63
+                                  Strigiformes|||Hiboux et chouettes : rapaces au vol silencieux et à l'ouïe fine.
+                                   *Hibou grand-duc|Bubo bubo|🦉|m|Grand rapace nocturne d'Eurasie. Ses aigrettes sont des plumes, pas des oreilles.|Grand-duc d'Europe
+                                  Accipitriformes||31|Aigles, buses, milans, éperviers et vautours de l'Ancien Monde.
+                                   *Aigle royal|Aquila chrysaetos|🦅|m|Grand rapace de l'hémisphère nord, à l'envergure d'environ 2 m. Il chasse surtout des mammifères de taille moyenne.
+                                   *Vautour fauve|Gyps fulvus||mx|Grand vautour charognard d'Eurasie et d'Afrique du Nord. Réintroduit dans les Grands Causses au début des années 1980.
+                                 ~Coraciiformes et Piciformes||60
+                                  Coraciiformes|||Martins-pêcheurs, guêpiers et rolliers, qui nichent dans des cavités.
+                                   *Martin-pêcheur|Alcedo atthis||mx|Petit oiseau bleu et orange qui plonge pour pêcher. Il niche au fond d'un terrier creusé dans une berge.|Martin-pêcheur d'Europe
+                                  Piciformes||38|Pics, toucans et barbus. Deux doigts sont dirigés vers l'arrière.
+                                   *Toucan|Ramphastos toco||mx|Oiseau d'Amérique du Sud au bec énorme mais léger, qui l'aide aussi à évacuer la chaleur.|Toucan toco
+                                   *Pic vert|Picus viridis||mx|Pic qui cherche surtout des fourmis au sol, avec une longue langue collante.
+                               Élémentaves|Elementaves|63|Groupe proposé en 2024 à partir de génomes complets : oiseaux d'eau, colibris, martinets, grues, goélands, hoazin.|-
+                                Aequornithes||61|Oiseaux surtout aquatiques : manchots, hérons, pélicans, cigognes, albatros, cormorans.|-
+                                 Pélécaniformes|Pelecaniformes|60|Pris ici au sens large : pélicans, hérons, ibis, cormorans, fous et cigognes.|Pelecaniformes
+                                  *Cigogne blanche|Ciconia ciconia||fx|Grand échassier migrateur, qui communique en claquant du bec. Il niche volontiers sur les toits.
+                                  ~Pélican, héron et cormoran||59
+                                   *Cormoran|Phalacrocorax carbo||mx|Oiseau plongeur mangeur de poissons, qui fait sécher ses ailes déployées.|Grand cormoran
+                                   ~Pélican et héron||57
+                                    *Héron cendré|Ardea cinerea||mx|Grand échassier des zones humides. Il guette poissons et amphibiens, immobile.
+                                    *Pélican blanc|Pelecanus onocrotalus||mx|Grand oiseau à poche extensible sous le bec. Il pêche souvent en groupe.
+                                 ~Manchots et albatros||60
+                                  *Manchot empereur|Aptenodytes forsteri|🐧|m|Le plus grand manchot actuel. Il se reproduit pendant l'hiver antarctique ; le mâle couve l'œuf sur ses pattes environ deux mois.
+                                  *Albatros hurleur|Diomedea exulans||mx|Oiseau à la plus grande envergure actuelle, jusqu'à environ 3,5 m. Il plane au-dessus de l'océan Austral.
+                                Apodiformes|||Martinets et colibris.
+                                 *Colibri|Archilochus colubris||mx|Très petit oiseau migrateur d'Amérique du Nord, capable de vol stationnaire. Il butine le nectar.|Colibri à gorge rubis
+                  Mammifères|Mammalia|181|Vertébrés à poils, qui allaitent leurs petits.|Mammifère
+                   Monotrèmes|Monotremata|47|Mammifères qui pondent des œufs et allaitent sans mamelons : ornithorynque et échidnés.|Monotremata
+                    *Ornithorynque|Ornithorhynchus anatinus||mx|Mammifère australien qui pond des œufs. Il détecte ses proies par électroréception ; le mâle porte un aiguillon venimeux.
+                    *Échidné|Tachyglossus aculeatus||mx|Mammifère couvert de piquants qui pond un œuf, incubé dans une poche. Il mange fourmis et termites.|Tachyglossus aculeatus
+                   Thériens|Theria|159|Mammifères vivipares, à mamelons : marsupiaux et placentaires.|Thérien
+                    Marsupiaux|Marsupialia|74|Mammifères dont les petits naissent très peu développés et poursuivent leur croissance accrochés à une mamelle, souvent dans une poche.|Marsupial
+                     Didelphimorphes|Didelphimorphia||Opossums d'Amérique.|Didelphimorphia
+                      *Opossum de Virginie|Didelphis virginiana||mx|Seul marsupial vivant au nord du Mexique. Face à un danger, il peut faire le mort.
+                     Australidelphes|Australidelphia|57|Groupe réunissant les marsupiaux d'Australie et un petit marsupial d'Amérique du Sud, le monito del monte.|Australidelphia
+                      Diprotodontes|Diprotodontia|48|Marsupiaux à deux grandes incisives inférieures : kangourous, koala, wombats.|Diprotodontia
+                       *Kangourou roux|Macropus rufus|🦘|m|Le plus grand marsupial actuel. Le nouveau-né, long d'environ 2 cm, poursuit son développement dans la poche.
+                       Vombatiformes||34|Groupe réunissant le koala et les wombats.
+                        *Koala|Phascolarctos cinereus|🐨|m|Marsupial arboricole d'Australie, nourri presque uniquement de feuilles d'eucalyptus.
+                        *Wombat|Vombatus ursinus||mx|Marsupial fouisseur d'Australie. Sa poche s'ouvre vers l'arrière et ses crottes sont cubiques.|Wombat commun
+                      Dasyuromorphes|Dasyuromorphia||Marsupiaux carnivores d'Australie et de Nouvelle-Guinée.|Dasyuromorphia
+                       *Diable de Tasmanie|Sarcophilus harrisii||mx|Le plus grand marsupial carnivore actuel. Il est menacé par un cancer facial transmissible.
+                    Euthériens|Eutheria|97|Placentaires : mammifères dont le petit se développe longtemps dans l'utérus, relié par un placenta complexe.|Euthérien
+                     Atlantogénates|Atlantogenata|91|Groupe réunissant afrothériens et xénarthres.|Atlantogenata
+                      Afrothériens|Afrotheria|78|Groupe établi par les données moléculaires : éléphants, siréniens, damans, oryctérope, tenrecs, taupes dorées.|Afrotheria
+                       Pénongulés|Paenungulata|61|Groupe réunissant éléphants, siréniens et damans.|Paenungulata
+                        Proboscidiens|Proboscidea|9.1|Éléphants et mammouths, à trompe. Leurs défenses sont des incisives.|Proboscidien
+                         *Éléphant de savane d'Afrique|Loxodonta africana|🐘|m|Le plus gros animal terrestre actuel. Ses défenses sont des incisives. Communique en partie par infrasons. En danger selon l'UICN (2020).
+                         ~Mammouth et éléphant d'Asie
+                          *† Mammouth|Mammuthus primigenius|🦣|m|Proboscidien laineux des steppes froides. Les derniers ont disparu de l'île Wrangel il y a environ 4 000 ans.|Mammouth laineux
+                          *Éléphant d'Asie|Elephas maximus||mx|Éléphant plus petit que celui de savane d'Afrique, aux oreilles réduites. En danger.
+                        Siréniens|Sirenia|35|Lamantins et dugong : mammifères aquatiques herbivores.|Sirenia (mammifère)
+                         *Lamantin|Trichechus manatus||mx|Mammifère aquatique herbivore des côtes et des fleuves, de la Floride au Brésil.
+                         *Dugong|Dugong dugon||mx|Mammifère marin de l'Indo-Pacifique, qui broute des herbiers. Sa queue est échancrée, contrairement à celle des lamantins.
+                       ~Oryctérope et tenrec||70
+                        Tubulidentés|Tubulidentata||Une seule espèce actuelle, l'oryctérope, aux dents formées de fins tubes accolés.|Tubulidentata
+                         *Oryctérope|Orycteropus afer||mx|Mammifère fouisseur d'Afrique, qui mange fourmis et termites. Seule espèce actuelle de son ordre.
+                        Afrosoricides|Afrosoricida||Tenrecs et taupes dorées.|Afrosoricida
+                         *Tenrec|Tenrec ecaudatus||mx|Mammifère de Madagascar aux portées parmi les plus nombreuses connues. Il ressemble au hérisson sans en être proche.
+                      Xénarthres|Xenarthra|66|Paresseux, tatous et fourmiliers d'Amérique, à articulations supplémentaires entre les vertèbres.|Xénarthre
+                       *Tatou|Dasypus novemcinctus||mx|Mammifère à carapace osseuse d'Amérique. Il donne en général naissance à quatre petits génétiquement identiques.|Tatou à neuf bandes
+                       Pilosiens|Pilosa|54|Groupe réunissant paresseux et fourmiliers.|Pilosa
+                        *Paresseux|Bradypus variegatus|🦥|m|Mammifère arboricole très lent d'Amérique centrale et du Sud. Sa fourrure abrite des algues.|Bradypus variegatus
+                        *Fourmilier géant|Myrmecophaga tridactyla||mx|Mammifère sans dents d'Amérique centrale et du Sud. Sa très longue langue capture fourmis et termites.
+                     Boréoeuthériens|Boreoeutheria|90|Groupe réunissant laurasiathériens et euarchontoglires.|Boreoeutheria
+                      Laurasiathériens|Laurasiatheria|82|Groupe réunissant chauves-souris, carnivores, pangolins, ongulés, cétacés, hérissons et taupes. Il a été établi à partir de données moléculaires.|Laurasiatheria
+                       Eulipotyphles|Eulipotyphla|66|Hérissons, taupes et musaraignes.|Eulipotyphla
+                        *Taupe|Talpa europaea||fx|Mammifère fouisseur aux mains en forme de pelle. Il mange surtout des vers de terre.|Taupe d'Europe
+                        ~Hérisson et musaraigne||66
+                         *Hérisson|Erinaceus europaeus|🦔|m|Mammifère nocturne couvert de piquants, qui sont des poils modifiés. Il se roule en boule et hiberne.|Hérisson d'Europe
+                         *Musaraigne|Sorex araneus||fx|Très petit mammifère, qui doit manger presque sans arrêt. Ce n'est pas un rongeur.|Musaraigne commune
+                       Scrotifères|Scrotifera|79|Tous les laurasiathériens sauf les eulipotyphles.|Scrotifera
+                        Chiroptères|Chiroptera|61|Chauves-souris : les seuls mammifères au vol battu. La plupart utilisent l'écholocation.|Chiroptère
+                         *Chauve-souris|Myotis myotis|🦇|f|Le grand murin, l'une des plus grandes chauves-souris d'Europe. Il capture surtout des insectes au sol.|Grand murin
+                         *Roussette|Pteropus vampyrus||fx|L'une des plus grandes chauves-souris : environ 1,5 m d'envergure. Elle mange fruits et nectar et n'utilise pas l'écholocation. En danger selon l'UICN (2021).|Roussette de Malaisie
+                        Féréongulés|Fereuungulata|76|Carnivores, pangolins, périssodactyles et cétartiodactyles.|Fereuungulata
+                         Cétartiodactyles|Cetartiodactyla|63|Ongulés à nombre pair de doigts et cétacés : les baleines sont nichées parmi eux.|Artiodactyle
+                          Camélidés|Camelidae|19|Dromadaire, chameau, lama, alpaga, guanaco et vigogne.|Camélidé
+                           Camelus (chameaux)|Camelus|5.2|Dromadaire (une bosse) et chameaux (deux bosses). Les bosses contiennent de la graisse.|Camelus
+                            *Dromadaire|Camelus dromedarius|🐪|m|Camélidé à une bosse, domestiqué en Arabie. Sa bosse contient de la graisse, pas de l'eau.
+                            *Chameau|Camelus bactrianus|🐫|m|Camélidé domestique à deux bosses des steppes froides d'Asie centrale.|Chameau de Bactriane
+                           Lama (lamas et alpagas)|Lama|0.7|Camélidés d'Amérique du Sud.|Lama (genre)
+                            *Lama|Lama glama|🦙|m|Camélidé domestique des Andes, utilisé pour le portage, issu du guanaco.|Lama (animal)
+                            *Alpaga|Vicugna pacos||mx|Camélidé domestique des Andes, élevé pour sa laine. Il descend de la vigogne.
+                          Artiofabules|Artiofabula|59|Tous les cétartiodactyles sauf les camélidés.|-
+                           Suiformes|Suina|35|Sangliers, porcs, phacochères et pécaris.|Suina
+                            *Pécari|Pecari tajacu||mx|Mammifère d'Amérique ressemblant au sanglier. Il appartient à une famille voisine, celle des tayassuidés.|Pécari à collier
+                            Suidés|Suidae|9.7|Sangliers, porcs et phacochères. Leurs canines forment des défenses.|Suidae
+                             *Phacochère|Phacochoerus africanus||mx|Suidé des savanes d'Afrique, à défenses recourbées. Il s'agenouille pour brouter.|Phacochère commun
+                             ~Cochon et sanglier
+                              *Cochon domestique|Sus scrofa domesticus|🐷|m|Porc domestiqué à partir du sanglier, au Proche-Orient et en Chine.|Porc domestique|sus_scrofa
+                              *Sanglier|Sus scrofa|🐗|m|Forme sauvage dont descend le porc domestique. Ses défenses sont des canines à croissance continue.||sus_scrofa_ferus
+                           Cétruminants|Cetruminantia|57|Groupe réunissant ruminants, hippopotames et cétacés.|Cetruminantia
+                            Cétancodontes|Cetancodonta|53|Groupe réunissant hippopotames et cétacés, établi par les données moléculaires.|Cétancodonte
+                             *Hippopotame|Hippopotamus amphibius|🦛|m|Mammifère semi-aquatique d'Afrique. Ses plus proches parents actuels, hors hippopotame nain, sont les cétacés.
+                             Cétacés|Cetacea|34|Baleines, dauphins et marsouins : mammifères entièrement aquatiques.|Cetacea
+                              Mysticètes|Mysticeti||Baleines à fanons, qui filtrent l'eau.|Mysticeti
+                               *Baleine bleue|Balaenoptera musculus|🐳|f|Le plus gros animal actuel : près de 30 m et plus de 100 tonnes. Il se nourrit de krill filtré par ses fanons. En danger selon l'UICN (2018).|Rorqual bleu
+                              Odontocètes|Odontoceti|33|Cétacés à dents, qui chassent par écholocation.|Odontoceti
+                               Physétéroïdes|Physeteroidea||Cachalots.|Physeteroidea
+                                *Cachalot|Physeter macrocephalus||mx|Le plus grand cétacé à dents. Il plonge à plus de 1 000 m pour chasser des calmars.|Physeter macrocephalus
+                               Delphinides|Delphinida|18|Dauphins, marsouins, narval et béluga.|-
+                                Monodontidés|Monodontidae|5.8|Narval et béluga.|Monodontidae
+                                 *Narval|Monodon monoceros||mx|Cétacé de l'Arctique. La longue défense torsadée du mâle est une canine.
+                                 *Beluga|Delphinapterus leucas||mx|Cétacé de l'Arctique, blanc à l'âge adulte. Très vocal, il est surnommé le canari des mers.|Béluga (cétacé)
+                                Delphinidés|Delphinidae|7.1|Dauphins océaniques, dont l'orque.|Delphinidae
+                                 *Dauphin|Delphinus delphis|🐬|m|Dauphin vivant en groupes parfois très nombreux. Il s'oriente et chasse par écholocation.|Dauphin commun à bec court
+                                 *Orque|Orcinus orca||fx|Le plus grand des dauphins, vivant en groupes familiaux. Les techniques de chasse et les vocalisations varient selon les groupes.
+                            Ruminants|Ruminantia||Ongulés qui ruminent, à estomac le plus souvent en quatre poches : bovidés, cervidés, girafes.|Ruminant
+                             Pécores|Pecora|24|Ruminants dont beaucoup portent cornes ou bois : bovidés, cervidés, girafes.|Pecora
+                              Giraffidés|Giraffidae|15|Girafes et okapi.|Giraffidae
+                               *Girafe|Giraffa camelopardalis|🦒|f|Le plus grand animal terrestre actuel. Son cou ne compte que sept vertèbres, comme celui de presque tous les mammifères.
+                               *Okapi|Okapia johnstoni||mx|Mammifère forestier du Congo, le plus proche parent actuel de la girafe. Décrit scientifiquement en 1901. En danger selon l'UICN (2015).
+                              ~Cervidés et bovidés||24
+                               Cervidés|Cervidae|15|Cerfs, élans et rennes. Les bois tombent et repoussent chaque année.|Cervidé
+                                Cervinés|Cervinae|15|Sous-famille des cerfs et des daims.|Cervinae
+                                 *Cerf|Cervus elaphus|🦌|m|Grand cervidé d'Eurasie. Les bois du mâle tombent et repoussent chaque année.|Cerf élaphe
+                                 *Daim|Dama dama||mx|Cervidé à bois palmés et souvent tacheté, introduit dans une grande partie de l'Europe.|Daim européen
+                                Capréolinés|Capreolinae|11|Sous-famille des élans, des rennes et des chevreuils.|Capreolinae
+                                 *Élan|Alces alces|🫎|m|Le plus grand cervidé actuel, des forêts boréales. Le mâle porte souvent des bois larges et aplatis.
+                                 *Renne|Rangifer tarandus||mx|Cervidé des régions arctiques, appelé caribou en Amérique du Nord. Les femelles portent aussi des bois.
+                               Bovidés|Bovidae|24|Bœufs, moutons, chèvres et antilopes, à cornes permanentes, creuses et non ramifiées.|Bovidé
+                                Bovinés|Bovinae|12|Bœufs, buffles, bisons et antilopes à cornes en spirale.|Boviné
+                                 Bubalines|Bubalini||Les buffles.|Bubalina
+                                  *Buffle d'eau|Bubalus bubalis|🐃|m|Bovidé domestique d'Asie, utilisé pour le trait et le lait. Sa forme sauvage, B. arnee, est menacée.|Bubalus bubalis|bubalus_arnee
+                                 Bovines|Bovini|4|Bœufs, bisons et yacks.|Bovini
+                                  *Vache|Bos taurus|🐮|f|Bovidé domestiqué au Proche-Orient il y a environ 10 000 ans, à partir de l'aurochs, aujourd'hui éteint.|Vache domestique
+                                  ~Bison et yack||1.5
+                                   *Bison|Bison bison|🦬|m|Grand bovidé des plaines d'Amérique du Nord, presque exterminé au XIXe siècle.|Bison d'Amérique
+                                   *Yack|Bos grunniens||mx|Bovin domestique du plateau tibétain, adapté à la haute altitude.
+                                Antilopinés|Antilopinae|13|Gazelles, gnous, moutons et chèvres, au sens large.|Antilopinae
+                                 *Gazelle de Thomson|Eudorcas thomsonii||fx|Petite antilope d'Afrique de l'Est. Elle bondit sur place, pattes raides, devant les prédateurs.
+                                 ~Gnou et caprinés||13
+                                  *Gnou|Connochaetes taurinus||mx|Antilope d'Afrique de l'Est et australe. Plus d'un million de gnous migrent chaque année dans le Serengeti.|Gnou bleu
+                                  Caprinés|Caprinae|8.6|Moutons, chèvres, chamois et bouquetins.|Capriné
+                                   *Mouton|Ovis aries|🐑|m|Bovidé domestiqué au Proche-Orient il y a environ 10 000 ans, à partir du mouflon.
+                                   *Chèvre|Capra hircus|🐐|f|Bovidé domestiqué au Proche-Orient il y a environ 10 000 ans, à partir de la chèvre à bézoard.
+                         Zooamata||74|Groupe réunissant périssodactyles, pangolins et carnivores (Foley et al., 2023). D'autres études rapprochent plutôt les périssodactyles des cétartiodactyles.|-
+                          Périssodactyles|Perissodactyla|55|Ongulés dont le doigt central porte l'essentiel du poids : chevaux, rhinocéros, tapirs.|Périssodactyle
+                           Équidés|Equidae||Chevaux, ânes et zèbres : un seul doigt par membre.|Équidé
+                            Equus (chevaux)|Equus|10|Genre des chevaux, ânes et zèbres.|Equus (genre)
+                             *Cheval|Equus caballus|🐴|m|Équidé domestiqué dans les steppes d'Eurasie. Il s'appuie sur un seul doigt par membre.
+                             ~Zèbre et âne||3.6
+                              *Zèbre des plaines|Equus quagga|🦓|m|Équidé d'Afrique. Le dessin des rayures est propre à chaque individu.
+                              *Âne|Equus asinus|🫏|m|Équidé domestiqué en Afrique à partir de l'âne sauvage africain, il y a plus de 5 000 ans.|Âne domestique
+                           Cératomorphes|Ceratomorpha|47|Groupe réunissant rhinocéros et tapirs.|-
+                            *Tapir|Tapirus terrestris||mx|Mammifère d'Amérique du Sud à courte trompe, qui disperse des graines. Proche des chevaux et des rhinocéros.|Tapir du Brésil
+                            Rhinocérotidés|Rhinocerotidae||Rhinocéros, à trois doigts par membre et à cornes de kératine.|Rhinocérotidé
+                             *Rhinocéros blanc|Ceratotherium simum|🦏|m|Rhinocéros blanc d'Afrique, à deux cornes de kératine, menacé par le braconnage.
+                          Ferae||74|Groupe réunissant les pangolins et les carnivores.
+                           Pholidotes|Pholidota||Pangolins d'Afrique et d'Asie, couverts d'écailles de kératine et menacés par le braconnage.|Pholidota
+                            *Pangolin|Manis javanica||mx|Mammifère d'Asie du Sud-Est couvert d'écailles de kératine, mangeur de fourmis et de termites. En danger critique à cause du braconnage.|Pangolin javanais
+                           Carnivores|Carnivora|54|Ordre de mammifères à dents carnassières : chats, chiens, ours, loutres, phoques. Certains, comme le panda, sont végétariens.|Carnivora
+                            Féliformes|Feliformia|34|Carnivores comprenant félins, hyènes, mangoustes et civettes.|Féliforme
+                             Félidés|Felidae|14|Prédateurs à griffes le plus souvent rétractiles et à longues canines.|Félidé
+                              Panthérinés|Pantherinae|5.3|Lion, tigre, léopard, jaguar, panthère des neiges et panthères nébuleuses. La plupart peuvent rugir.|Pantherinae
+                               ~Tigre et panthère des neiges||5.3
+                                *Tigre|Panthera tigris|🐯|m|Grand félin solitaire d'Asie. Le dessin de ses rayures est propre à chaque individu. En danger selon l'UICN (2021).
+                                *Panthère des neiges|Panthera uncia||fx|Félin des hautes montagnes d'Asie centrale, à longue queue épaisse.
+                               ~Lion et léopard||3.4
+                                *Lion|Panthera leo|🦁|m|Félin vivant en troupes, en Afrique et dans une petite région d'Inde. Le mâle porte une crinière.
+                                *Léopard|Panthera pardus|🐆|m|Félin d'Afrique et d'Asie, solitaire, qui hisse souvent ses proies dans les arbres.
+                              Félinés|Felinae|12|Chats, lynx, serval, puma et guépard.
+                               *Serval|Leptailurus serval||mx|Félin des savanes d'Afrique, à longues pattes et grandes oreilles. Il bondit sur les rongeurs.
+                               ~Guépard et chat||10
+                                *Guépard|Acinonyx jubatus||mx|Le plus rapide des animaux terrestres à la course, sur de courtes distances : autour de 100 km/h.
+                                Felis (chats)|Felis||Genre des chats.|Felis
+                                 *Chat|Felis catus|🐱|m|Félin issu du chat ganté, Felis lybica, d'Afrique et du Proche-Orient.|Chat domestique
+                             ~Civette, hyène et mangoustes||28
+                              Viverridés|Viverridae||Civettes et genettes, souvent nocturnes, dotées de glandes odorantes.|Viverridae
+                               *Civette|Civettictis civetta||fx|Mammifère nocturne d'Afrique. Le musc de ses glandes était utilisé en parfumerie.|Civette d'Afrique
+                              ~Hyénidés et herpestidés||28
+                               Hyénidés|Hyaenidae||Quatre espèces actuelles, dont la hyène tachetée. Elles sont plus proches des chats que des chiens.|Hyaenidae
+                                *Hyène tachetée|Crocuta crocuta||fx|Carnivore social d'Afrique, qui chasse lui-même la plupart de ses proies. Les femelles dominent. Plus proche des chats que des chiens.
+                               Herpestidés|Herpestidae|14|Mangoustes et suricates : petits carnivores d'Afrique et d'Eurasie.|Herpestidae
+                                *Suricate|Suricata suricatta||mx|Petite mangouste sociale du sud de l'Afrique. Des sentinelles surveillent les prédateurs.
+                                *Mangouste|Herpestes ichneumon||fx|Mangouste d'Afrique, présente aussi en Espagne et au Portugal. Elle attaque parfois des serpents.|Mangouste ichneumon
+                            Caniformes|Caniformia|45|Carnivores comprenant chiens, ours, phoques et loutres.|Caniforme
+                             Canidés|Canidae|13|Loups, chiens, renards et chacals.|Canidé
+                              Canis (loups)|Canis||Loup gris, chien, coyote et chacal doré, capables de s'hybrider.|Canis
+                               *Chien domestique|Canis familiaris|🐶|m|Premier animal domestiqué, il y a au moins 15 000 ans, à partir de loups.|Chien
+                               *Loup gris|Canis lupus|🐺|m|Canidé d'Eurasie et d'Amérique du Nord. La meute est le plus souvent une famille : un couple et ses jeunes.
+                              Vulpes (renards)|Vulpes|4.6|Genre du renard roux et du renard polaire.|Vulpes
+                               *Renard roux|Vulpes vulpes|🦊|m|Canidé opportuniste de l'hémisphère nord, introduit en Australie. Il s'installe aussi en ville.
+                               *Renard polaire|Vulpes lagopus||mx|Canidé de l'Arctique, au pelage souvent blanc en hiver et brun en été.
+                             Arctoïdes|Arctoidea|40|Groupe réunissant ours, phoques, mustélidés et ratons laveurs.|Caniformia
+                              Ursidés|Ursidae|20|Ours, dont le panda géant.|Ursidé
+                               *Panda géant|Ailuropoda melanoleuca|🐼|m|Ours des montagnes de Chine, nourri presque uniquement de bambou. Son « sixième doigt » est un os du poignet.
+                               Ursus (ours)|Ursus|1|Genre des ours bruns, noirs et polaires.|Ursus
+                                *Ours brun|Ursus arctos|🐻|m|Grand omnivore d'Eurasie et d'Amérique du Nord, qui passe l'hiver dans une tanière.
+                                *Ours polaire|Ursus maritimus||mx|Grand carnivore de l'Arctique, qui chasse surtout des phoques sur la banquise. Sa peau est noire.|Ours blanc
+                              ~Pinnipèdes et mustéloïdes||39
+                               Pinnipèdes|Pinnipedia|25|Phoques, otaries et morse, aux membres en forme de nageoires.|Pinnipède
+                                *Phoque|Phoca vitulina|🦭|m|Phoque des côtes de l'Atlantique Nord et du Pacifique Nord. Sans pavillon d'oreille, contrairement aux otaries.|Phoque commun
+                                *Morse|Odobenus rosmarus||mx|Grand mammifère marin de l'Arctique. Ses défenses sont des canines, chez les deux sexes.|Morse (animal)
+                               Mustéloïdes|Musteloidea|32|Mustélidés, mouffettes, ratons laveurs et panda roux.|Musteloidea
+                                *Mouffette|Mephitis mephitis|🦨|f|Mammifère nord-américain qui projette un liquide soufré très malodorant. Il n'appartient pas aux mustélidés.|Mouffette rayée
+                                ~Raton laveur et mustélidés||29
+                                 *Raton laveur|Procyon lotor|🦝|m|Mammifère nord-américain aux pattes avant très sensibles, introduit en Europe.
+                                 Mustélidés|Mustelidae|15|Loutres, blaireaux, belettes, martres et furet.|Mustélidé
+                                  *Blaireau|Meles meles|🦡|m|Mustélidé fouisseur et omnivore d'Europe, qui vit en groupe dans de vastes terriers.|Blaireau eurasien
+                                  ~Loutre, hermine et furet||11
+                                   *Loutre|Lutra lutra|🦦|f|Mustélidé semi-aquatique d'Eurasie, aux pattes palmées et à la fourrure très dense.|Loutre d'Europe
+                                   Mustela (belettes)|Mustela|5.1|Genre des hermines, des belettes, des putois et du furet.|Mustela
+                                    *Hermine|Mustela erminea||fx|Petit mustélidé, blanc en hiver dans les régions froides, avec le bout de la queue toujours noir.
+                                    *Furet|Mustela putorius furo||mx|Forme domestique du putois, élevée depuis l'Antiquité pour chasser le lapin.
+                      Euarchontoglires||84|Groupe réunissant rongeurs, lapins et primates, établi par les données moléculaires.
+                       Glires||75|Rongeurs et lagomorphes, à incisives à croissance continue.
+                        Lagomorphes|Lagomorpha||Lapins, lièvres et pikas. Ils ont deux paires d'incisives supérieures, l'une derrière l'autre.|Lagomorphe
+                         *Lapin|Oryctolagus cuniculus|🐰|m|Lagomorphe originaire de la péninsule Ibérique, introduit sur plusieurs continents. Ce n'est pas un rongeur. En danger selon l'UICN (2018).|Lapin de garenne
+                        Rongeurs|Rodentia|69|Environ 40 % des espèces de mammifères. Une seule paire d'incisives à chaque mâchoire, à croissance continue.|Rongeur
+                         Sciuromorphes|Sciuromorpha||Écureuils, marmottes et loirs.|Sciuromorpha
+                          *Écureuil|Sciurus vulgaris|🐿️|m|Rongeur arboricole d'Eurasie aux oreilles à pinceaux. Il cache des graines pour l'hiver.|Écureuil roux
+                         Supramyomorphes|Supramyomorpha|66|Groupe réunissant les castors et les rongeurs proches des souris.|Supramyomorpha
+                          *Castor|Castor fiber|🦫|m|Grand rongeur semi-aquatique d'Eurasie. Ses barrages créent des zones humides.|Castor d'Europe
+                          Myomorphes|Myomorpha|27|Souris, rats, hamsters et gerboises.|Myomorpha
+                           *Hamster|Cricetinae|🐹|m|Petits rongeurs d'Eurasie à grandes abajoues, où ils transportent leur nourriture.
+                           Muridés|Muridae|24|Rats, souris et gerbilles : l'une des plus grandes familles de mammifères.|Muridé
+                            *Gerbille|Meriones unguiculatus||fx|Rongeur des steppes de Mongolie et de Chine. Il tape du pied pour donner l'alerte.|Gerbille de Mongolie
+                            Murinés|Murinae|19|Sous-famille des rats et des souris.|Murinae
+                             *Rat|Rattus norvegicus|🐀|m|Rongeur présent presque partout avec les humains, et modèle de laboratoire.|Rat surmulot
+                             *Souris|Mus musculus|🐭|f|Petit rongeur commensal de l'humain, très utilisé comme modèle en biologie et en médecine.|Souris commune
+                       Primates||72|Lémuriens, tarsiers et singes, dont l'humain.|Primate
+                        Lémuridés|Lemuridae||Lémuriens de Madagascar, souvent à longue queue.|Lemuridae
+                         *Lémur catta|Lemur catta||mx|Lémurien de Madagascar à queue annelée. Les femelles dominent le groupe. En danger selon l'UICN (2018).
+                        Haplorhiniens|Haplorhini|65|Primates à nez sec : tarsiers et simiens. Ils ne synthétisent pas la vitamine C.|Haplorrhini
+                         Tarsiidés|Tarsiidae||Petits primates nocturnes d'Asie du Sud-Est, entièrement carnivores.|Tarsiidae
+                          *Tarsier spectre|Tarsius tarsier||mx|Petit primate nocturne aux yeux énormes, de l'île indonésienne de Selayar. Il se nourrit uniquement d'animaux.|Tarsius tarsier
+                         Simiens|Simiiformes|42|Les singes, dont l'humain fait partie.|Simiiformes
+                          Callitrichidés|Callitrichidae||Ouistitis et tamarins : petits singes d'Amérique, à griffes sur la plupart des doigts.|Callitrichidae
+                           *Ouistiti|Callithrix jacchus||mx|Petit singe du Brésil, vivant en famille. Les naissances de jumeaux sont la règle.|Ouistiti à toupets blancs
+                          Catarhiniens|Catarrhini|29|Singes à narines rapprochées, d'Afrique et d'Asie, dont l'humain fait partie.|Catarrhini
+                           Cercopithécidés|Cercopithecidae|11|Singes à queue d'Afrique et d'Asie : babouins, macaques, mandrills, colobes.|Cercopithécidé
+                            *Macaque|Macaca spp.|🐵|m|Singes d'Asie et d'Afrique du Nord. Le macaque japonais supporte des hivers enneigés.
+                            ~Babouin et mandrill||8.8
+                             *Babouin|Papio hamadryas||mx|Singe de la Corne de l'Afrique et d'Arabie, vivant en société à plusieurs niveaux. Le mâle porte une cape argentée.|Babouin hamadryas
+                             *Mandrill|Mandrillus sphinx||mx|Grand singe à queue courte des forêts d'Afrique centrale. Le mâle dominant a la face rouge et bleue.
+                           Hominoïdes|Hominoidea|20|Gibbons et grands singes, humain compris. Ils n'ont pas de queue.|Hominoidea
+                            Hylobatidés|Hylobatidae||Gibbons : singes d'Asie du Sud-Est qui se déplacent suspendus par les bras.|Hylobatidae
+                             *Gibbon|Hylobates lar||mx|Petit singe sans queue d'Asie du Sud-Est, qui se déplace suspendu par les bras. Les couples chantent en duo. En danger selon l'UICN (2015).|Gibbon à mains blanches
+                            Hominidés|Hominidae|16|Orangs-outans, gorilles, chimpanzés et humains.|Hominidé
+                             Ponginés|Ponginae||Orangs-outans de Bornéo et de Sumatra.|Ponginae
+                              *Orang-outan|Pongo spp.|🦧|m|Grands singes roux de Bornéo et de Sumatra, surtout arboricoles.
+                             Homininés|Homininae|8.7|Gorilles, chimpanzés, bonobos et humains.|Homininae
+                              *Gorille|Gorilla gorilla|🦍|m|Le plus massif des primates actuels, herbivore d'Afrique centrale. Les groupes sont menés par un mâle à dos argenté. En danger critique selon l'UICN (2026).|Gorille de l'Ouest
+                              Hominines|Hominini|6.5|Groupe réunissant l'humain, le chimpanzé et le bonobo, à l'exclusion du gorille.|Hominini
+                               *Humain|Homo sapiens|👤|m|Primate bipède originaire d'Afrique, à la culture et au langage très développés.|Homo sapiens
+                               Pan (chimpanzés)|Pan|2.6|Genre du chimpanzé et du bonobo.|Pan (genre)
+                                *Chimpanzé|Pan troglodytes||mx|Avec le bonobo, notre plus proche parent actuel. Il fabrique des outils, et les traditions varient selon les groupes. En danger selon l'UICN (2016).|Chimpanzé commun
+                                *Bonobo|Pan paniscus||mx|Singe de la République démocratique du Congo. Les femelles ont un rang élevé, et la sexualité apaise les tensions. En danger selon l'UICN (2016).
+   Diaphorétiques|Diaphoretickes|1300|Vaste groupe réunissant l'essentiel des eucaryotes photosynthétiques et de nombreux autres unicellulaires.|-
+    SAR||1080|Groupe désigné par les initiales de ses trois lignées : straménopiles, alvéolés et rhizariens.|-
+     Rhizariens|Rhizaria|770|Unicellulaires à pseudopodes fins, comprenant foraminifères et radiolaires.|Rhizaria
+      Foraminifères|Foraminifera||Unicellulaires surtout marins, à coquille souvent calcaire. Leurs fossiles servent à dater les roches.|Foraminifera
+       *Foraminifère|Globigerina bulloides||mx|Foraminifère planctonique à coquille calcaire formée de loges globuleuses.|Globigerina
+      Radiolaires|Radiolaria||Unicellulaires du plancton marin, à squelette le plus souvent siliceux et ajouré.|Radiolaria
+       *Radiolaire|Actinomma spp.||mx|Cellules du plancton marin à squelette de silice sphérique et ajouré.
+     Halvaria||1080|Groupe réunissant alvéolés et straménopiles.
+      Alvéolés|Alveolata|1080|Unicellulaires à vésicules (alvéoles) sous la membrane : ciliés, dinoflagellés et apicomplexés.|Alveolata
+       Ciliés|Ciliophora||Unicellulaires couverts de cils, à deux types de noyaux : paramécies, stentors, vorticelles.|Ciliophora
+        *Paramécie|Paramecium caudatum||fx|Cellule d'eau douce couverte de cils. Elle possède un gros et un petit noyau.
+       Myzozoaires|Myzozoa|936|Groupe réunissant les apicomplexés, tous parasites ou presque, et les dinoflagellés.|Myzozoa
+        Apicomplexés|Apicomplexa||Unicellulaires parasites, dont les agents du paludisme et de la toxoplasmose.|Apicomplexa
+         *Plasmodium|Plasmodium falciparum||mx|Parasite responsable de la forme la plus grave du paludisme, transmis par des moustiques anophèles.|Plasmodium falciparum
+        Dinoflagellés|Dinoflagellata||Unicellulaires à deux flagelles. Certains vivent en symbiose avec les coraux, d'autres provoquent des marées rouges.|Dinoflagellata
+         *Dinoflagellé|Ceratium spp.||mx|Cellules à deux flagelles et à longues cornes, du plancton d'eau douce.|Dinophyta
+      Straménopiles|Stramenopiles|354|Groupe réunissant diatomées, algues brunes et oomycètes. Un de leurs flagelles porte de fins poils tubulaires.|Stramenopiles
+       Diatomées|Bacillariophyta||Algues unicellulaires à coque de silice (frustule). Elles assurent environ 20 % de la photosynthèse mondiale.|Bacillariophyta
+        *Diatomée|Navicula spp.||fx|Diatomées en forme de navette, à coque de silice finement striée.|Navicula
+       Algues brunes|Phaeophyceae|91|Algues pluricellulaires surtout marines, brunes à cause de la fucoxanthine : fucus, laminaires, kelp.|Phaeophyceae
+        *Algue brune|Fucus vesiculosus||fx|Algue brune des côtes rocheuses, reconnaissable à ses flotteurs remplis de gaz.|Fucus vesiculosus
+        *Kelp géant|Macrocystis pyrifera||mx|Très grande algue brune, longue de plusieurs dizaines de mètres, formant des forêts sous-marines.|Macrocystis pyrifera
+    Archéplastides|Archaeplastida|1300|Algues rouges, algues vertes et plantes terrestres : leurs chloroplastes descendent directement d'une cyanobactérie.|Archaeplastida
+     Algues rouges|Rhodophyta||Algues surtout marines, rouges à cause de la phycoérythrine. Leurs cellules n'ont jamais de flagelle.|Rhodophyta
+      *Algue rouge|Chondrus crispus||fx|Algue rouge de l'Atlantique Nord, dont on extrait des carraghénanes, des gélifiants alimentaires.|Chondrus crispus
+     Chlorobiontes|Viridiplantae|974|Plantes vertes : elles possèdent des chlorophylles a et b et stockent l'amidon dans leurs plastes.|Viridiplantae
+      Chlorophytes|Chlorophyta|231|Algues vertes unicellulaires, coloniales ou pluricellulaires. Les plantes terrestres sont issues d'une autre lignée d'algues vertes, les streptophytes.|Chlorophyta
+       *Algue verte|Chlamydomonas reinhardtii||fx|Algue verte unicellulaire à deux flagelles, modèle pour l'étude des cils et de la photosynthèse.|Chlamydomonas reinhardtii
+       *Volvox|Volvox globator||mx|Algue verte formant des colonies sphériques nageuses de milliers de cellules.
+      Embryophytes|Embryophyta|483|Plantes terrestres, dont l'embryon se développe protégé par la plante mère : mousses, fougères, plantes à graines.|Embryophyta
+       Trachéophytes|Tracheophyta|428|Plantes à tissus conducteurs lignifiés, qui transportent l'eau et les nutriments.|Plante vasculaire
+        Lycophytes|Lycophyta|385|Plantes vasculaires à petites feuilles à nervure unique. Elles sont le groupe frère de toutes les autres trachéophytes ; des formes arborescentes peuplaient les forêts du Carbonifère.|Lycopodiopsida
+         *Lycopode|Lycopodium clavatum||mx|Plante rampante à petites feuilles serrées. Ses spores très inflammables servaient d'effets lumineux au théâtre.|Lycopode en massue
+         *Sélaginelle|Selaginella spp.||fx|Petites plantes à deux types de spores. Certaines survivent à une dessiccation presque complète.
+        Euphyllophytes|Euphyllophyta|405|Plantes vasculaires à grandes feuilles (mégaphylles) : fougères, prêles et plantes à graines.|Euphyllophyta
+         Spermatophytes|Spermatophyta|325|Plantes à graines : l'embryon y est protégé et accompagné de réserves.|Spermaphyte
+          Gymnospermes|Gymnospermae|286|Plantes dont les graines ne sont pas enfermées dans un fruit : pins, cycas, ginkgo.|Gymnosperme
+           ~Cycas et ginkgo||262
+            Cycadales|||Gymnospermes tropicales à port de palmier. Plantes dioïques, souvent pollinisées par des insectes ; beaucoup sont menacées.
+             *Cycas|Cycas revoluta||mx|Gymnosperme du sud du Japon à port de palmier. Les pieds sont mâles ou femelles ; toute la plante est toxique.|Cycas revoluta
+            Ginkgoales|||Une seule espèce actuelle, Ginkgo biloba. Le groupe était bien plus diversifié au Mésozoïque.
+             *Ginkgo|Ginkgo biloba||mx|Seule espèce actuelle de son groupe, aux feuilles en éventail. Les pieds sont mâles ou femelles. En danger à l'état sauvage selon l'UICN (1998).|Ginkgo biloba
+           Conifères|Pinopsida|242|Arbres et arbustes à cônes : pins, sapins, cyprès, séquoias…|Pinophyta
+            *Pin|Pinus spp.|🌲|m|Conifères à aiguilles groupées par deux à cinq. Producteurs de bois et de résine.|Pin (plante)
+            Cupressales|||Conifères comprenant cyprès, séquoias, genévriers et ifs.
+             *Séquoia géant|Sequoiadendron giganteum||mx|Conifère de Californie, le plus gros arbre du monde par le volume. Certains ont plus de 3 000 ans. En danger selon l'UICN (2011).
+          Angiospermes|Angiospermae|186|Plantes à fleurs, dont les graines sont enfermées dans un fruit. Environ 90 % des plantes terrestres.|Angiosperme
+           Nymphéales|Nymphaeales||Plantes à fleurs aquatiques, dont les nénuphars. Leur lignée s'est séparée très tôt de celle de la plupart des autres angiospermes.|Nymphaeales
+            *Nénuphar|Nymphaea alba||mx|Plante aquatique à feuilles et fleurs flottantes, enracinée dans la vase par un rhizome.|Nénuphar blanc
+           Mésangiospermes|Mesangiospermae|160|Immense majorité des plantes à fleurs. L'ordre de divergence entre magnoliidées, monocotylédones et eudicotylédones n'est pas résolu : ce nœud garde donc trois branches.|Mesangiospermae
+            Magnoliidées|Magnoliids||Groupe de plantes à fleurs comprenant magnolias, lauriers, avocatier et poivrier.
+             Laurales|||Ordre comprenant laurier, avocatier et cannelier, riche en plantes aromatiques.
+              *Avocat|Persea americana|🥑|m|Arbre originaire du Mexique et d'Amérique centrale. Son fruit, une baie à une seule graine, est riche en lipides.|Avocatier
+            Monocotylédones|Monocots|119|Plantes à fleurs à un seul cotylédon : graminées, palmiers, orchidées, lis.|Monocotylédone
+             Liliales|||Ordre comprenant tulipes, lis et colchiques.
+              Liliacées|Liliaceae|41|Plantes à bulbe et à fleurs à six tépales : lis, tulipes, fritillaires.|Liliaceae
+               *Tulipe|Tulipa spp.|🌷|f|Plantes à bulbe dont la diversité est maximale en Asie centrale. Des milliers de variétés horticoles ont été sélectionnées.
+               *Lys|Lilium candidum||mx|Lis blanc très parfumé de l'est de la Méditerranée, cultivé depuis l'Antiquité.|Lis blanc
+             ~Asparagales et commélinidées||119
+              Asparagales||111|Ordre comprenant asperges, ails, orchidées, iris et aloès.
+               Orchidacées|Orchidaceae||L'une des plus grandes familles de plantes à fleurs. Leurs fleurs sont souvent très spécialisées ; beaucoup sont épiphytes.|Orchidaceae
+                *Orchidée vanille|Vanilla planifolia||fx|Orchidée grimpante du Mexique et d'Amérique centrale. La gousse de vanille est son fruit ; hors de sa région d'origine, on la pollinise à la main. En danger à l'état sauvage selon l'UICN (2017).|Vanillier
+               ~Asparagales sauf orchidées||85
+                Iridacées|Iridaceae|50|Famille des iris, crocus, glaïeuls et freesias.|Iridaceae
+                 *Iris|Iris germanica||mx|Plante à rhizome, aux grandes fleurs à six tépales : trois dressés et trois retombants.|Iris germanica
+                 *Safran|Crocus sativus||mx|Plante dont les stigmates séchés donnent le safran. Stérile, elle se multiplie par ses cormes.|Safran (épice)
+                ~Asphodélacées, aulx et asparagacées||68
+                 Asphodélacées|Asphodelaceae||Famille des aloès et des asphodèles.|Asphodelaceae
+                  *Aloe vera|Aloe vera||mx|Plante succulente dont le gel des feuilles est utilisé en cosmétique.
+                 ~Aulx et asparagacées||61
+                  Allium (aulx)|Allium|16|Genre de plantes à bulbe riches en composés soufrés : ail, oignon, poireau, ciboulette.|Allium
+                   *Ail|Allium sativum|🧄|m|Plante à bulbe divisé en caïeux (gousses). Son odeur vient de composés soufrés libérés quand on l'écrase.|Ail cultivé
+                   *Oignon|Allium cepa|🧅|m|Plante potagère à bulbe. Un composé soufré volatil libéré à la coupe fait pleurer.
+                  Asparagacées|Asparagaceae|52|Famille comprenant asperge, jacinthe, muguet et agaves.
+                   *Muguet|Convallaria majalis||mx|Plante des sous-bois à clochettes parfumées. Toutes ses parties sont toxiques.|Muguet de mai
+                   ~Jacinthe et agave||45
+                    *Jacinthe|Hyacinthus orientalis|🪻|f|Plante à bulbe de l'est de la Méditerranée, aux fleurs très parfumées, cultivée comme ornementale.|Hyacinthus orientalis
+                    *Agave|Agave americana||fx|Grande plante succulente du Mexique et du Texas. La rosette fleurit une fois, puis meurt.|Agave americana
+              Commélinidées|Commelinids|116|Groupe de monocotylédones comprenant graminées, palmiers, bananiers et gingembres.|Commelinidées
+               Arécales|Arecales||Ordre des palmiers.
+                Arécacées|Arecaceae|54|Famille des palmiers : cocotier, dattier, rotins.
+                 *Noix de Coco|Cocos nucifera|🥥|f|Palmier des côtes tropicales. L'eau et la chair de la noix de coco sont l'albumen de la graine, liquide puis solide.|Cocotier
+                 Phoenix (dattiers)|Phoenix|33|Genre des palmiers dattiers.|Phoenix (palmier)
+                  *Palmier dattier|Phoenix dactylifera|🌴|m|Palmier dattier, cultivé depuis l'Antiquité dans les oasis d'Afrique du Nord et du Moyen-Orient. Les pieds sont mâles ou femelles.
+                  *Datte Medjool|Phoenix dactylifera 'Medjool'||fx|Variété de palmier dattier originaire du Maroc, aux gros fruits moelleux.|Mejhoul
+               ~Zingibérales et poales||116
+                Zingibérales|Zingiberales|73|Ordre du bananier, du gingembre et des héliconias, plantes tropicales à grandes feuilles.|Zingiberales
+                 *Banane|Musa spp.|🍌|f|Herbe géante des tropiques : son « tronc » est formé de gaines de feuilles emboîtées.|Bananier
+                 Zingibéracées|Zingiberaceae|19|Plantes aromatiques tropicales : gingembre, curcuma, cardamome.
+                  *Gingembre|Zingiber officinale|🫚|m|Plante tropicale d'Asie dont le rhizome sert d'épice depuis l'Antiquité.
+                  *Curcuma|Curcuma longa||mx|Plante tropicale d'Asie dont le rhizome jaune fournit épice et colorant.
+                Poales||106|Ordre comprenant graminées, joncs, laîches et broméliacées.
+                 Broméliacées|Bromeliaceae||Plantes américaines en rosette, souvent épiphytes. L'ananas, lui, pousse au sol.
+                  *Ananas|Ananas comosus|🍍|m|Broméliacée originaire d'Amérique du Sud. Son fruit est composé de nombreuses fleurs soudées.
+                 Poacées|Poaceae|52|Graminées : blé, riz, maïs, bambous. Elles fournissent une grande part de l'alimentation humaine.
+                  Panicoïdées|Panicoideae|28|Graminées souvent tropicales, en majorité à photosynthèse en C4 : maïs, canne à sucre, sorgho, millet.|Panicoideae
+                   *Millet|Panicum miliaceum||mx|Céréale à petits grains, résistante à la sécheresse, domestiquée très tôt en Chine.|Millet commun
+                   Andropogonées|Andropogoneae|11|Tribu de grandes graminées tropicales : maïs, sorgho, canne à sucre.|Andropogoneae
+                    *Maïs|Zea mays|🌽|m|Céréale domestiquée au Mexique à partir de la téosinte, il y a environ 9 000 ans. Photosynthèse en C4.
+                    ~Canne à sucre et sorgho||6.3
+                     *Canne à sucre|Saccharum officinarum||fx|Grande graminée tropicale dont la tige accumule le saccharose. Première source de sucre au monde.
+                     *Sorgho|Sorghum bicolor||mx|Céréale domestiquée en Afrique, résistante à la sécheresse. Photosynthèse en C4.|Sorgho commun
+                  Clade BOP|clade BOP|52|Groupe de graminées dont le sigle vient de trois sous-familles : Bambusoïdées, Oryzoïdées (riz) et Pooïdées (blé).|-
+                   *Riz|Oryza sativa|🌾|m|Céréale souvent cultivée en rizières inondées, aliment de base d'environ la moitié de l'humanité.|Oryza sativa
+                   ~Bambou et pooïdées||52
+                    *Bambou|Phyllostachys viridiglaucescens|🎋|m|Bambou originaire de Chine, à tiges creuses et lignifiées appelées chaumes.|Phyllostachys viridiglaucescens
+                    Pooidées|Pooideae|29|Céréales des climats tempérés : blé, orge, seigle, avoine.|Pooideae
+                     *Avoine|Avena sativa||fx|Céréale des climats frais, à grains portés par une panicule lâche.|Avoine cultivée
+                     Triticées|Triticeae|12|Tribu des blés, des orges et des seigles.|Triticeae
+                      *Orge|Hordeum vulgare||fx|L'une des premières céréales domestiquées, au Proche-Orient. Utilisée pour la bière et l'alimentation animale.|Orge commune
+                      ~Blé et seigle||6
+                       *Blé|Triticum aestivum||mx|Blé tendre, à six jeux de chromosomes, issu d'hybridations entre trois espèces de graminées.|Blé tendre
+                       *Seigle|Secale cereale||mx|Céréale qui supporte le froid et les sols pauvres, utilisée pour le pain.
+            Eudicotylédones|Eudicots|129|Environ trois quarts des plantes à fleurs. Leur pollen a trois ouvertures.|Eudicotylédone
+             Protéales|Proteales||Ordre comprenant lotus, platanes et protéas.|Proteales
+              *Lotus|Nelumbo nucifera|🪷|m|Plante aquatique sacrée en Asie. L'eau perle sur ses feuilles très hydrophobes : c'est l'effet lotus. Ce n'est pas un nénuphar.|Lotus sacré
+             Pentapétales|Pentapetalae|123|Très grand groupe d'eudicotylédones, dont les fleurs ont le plus souvent cinq pétales.|-
+              Rosidées|Rosids|118|Vaste groupe comprenant roses, légumineuses, chênes, choux, courges et agrumes.
+               Vitales|||Ordre de la vigne et des vignes vierges, souvent des lianes à vrilles.
+                *Raisin|Vitis vinifera|🍇|m|Liane à vrilles cultivée depuis plusieurs millénaires pour le raisin et le vin.|Vigne cultivée
+               ~Fabidées et malvidées||108
+                Fabidées|Fabids|103|Vaste groupe de rosidées comprenant légumineuses, rosacées, chênes et courges.|Eurosidées I
+                 Fabales|||Ordre des légumineuses et de quelques familles proches. Beaucoup s'associent à des bactéries fixatrices d'azote.
+                  Fabacées|Fabaceae|64|Plantes à fruits en gousse. Beaucoup vivent en symbiose avec des bactéries fixatrices d'azote.|Fabaceae
+                   *Acacia|Acacia spp.||mx|Arbres et arbustes surtout australiens. Les acacias des savanes africaines sont aujourd'hui classés dans d'autres genres, comme Vachellia.|Acacia (genre)
+                   Papilionoïdées|Papilionoideae|58|Fabacées à fleur en papillon : pois, haricot, trèfle, arachide.|Faboideae
+                    *Cacahuète|Arachis hypogaea|🥜|f|Légumineuse d'Amérique du Sud. Après la fécondation, le pédoncule s'allonge et enfonce la gousse dans le sol, où elle mûrit.|Arachide
+                    ~Haricots, trèfles et pois||57
+                     Phaséolées|Phaseoleae|26|Fabacées comprenant haricots et soja.|Phaseoleae
+                      *Haricot|Phaseolus vulgaris|🫘|m|Légumineuse domestiquée indépendamment en Méso-Amérique et dans les Andes.|Haricot commun
+                      *Soja|Glycine max||mx|Légumineuse domestiquée en Asie de l'Est, à graines riches en protéines et en huile.
+                     Clade IRLC|clade IRLC|26|Fabacées ayant perdu une grande séquence répétée de leur génome chloroplastique : trèfle, pois, lentille, luzerne.
+                      *Trèfle|Trifolium spp.|☘️|m|Plantes à trois folioles, en symbiose avec des bactéries fixatrices d'azote. Le trèfle est un symbole de l'Irlande.
+                      Fabées|Fabeae|14|Fabacées souvent grimpantes, à vrilles : pois, lentille, vesces.|Fabeae
+                       *Pois|Pisum sativum|🫛|m|Légumineuse sur laquelle Gregor Mendel a établi les lois de l'hérédité, publiées en 1866.|Pois cultivé
+                       *Lentille|Lens culinaris||fx|L'une des premières plantes cultivées au Proche-Orient. Ses graines sont riches en protéines.|Lentille cultivée
+                 ~Rosales, fagales et cucurbitales||103
+                  Rosales||93|Ordre comprenant rosacées, orties, figuiers, ormes et chanvre.
+                   Rosacées|Rosaceae|68|Famille du rosier, du fraisier, du pommier et du cerisier, aux fruits très divers.
+                    Rosoïdées|Rosoideae|49|Sous-famille comprenant rosiers, fraisiers et ronces.|Rosoideae
+                     *Framboisier|Rubus idaeus||mx|Arbrisseau des lisières. La framboise est un ensemble de petites drupes qui se détache du réceptacle.
+                     ~Rose et fraise||34
+                      *Rose|Rosa spp.|🌹|f|Arbustes à aiguillons, et non à épines. Le « fruit », le cynorhodon, est un réceptacle charnu contenant les akènes.|Rose (fleur)
+                      *Fraise|Fragaria × ananassa|🍓|f|Hybride né au XVIIIe siècle de deux espèces américaines. Les vrais fruits sont les petits akènes posés sur le réceptacle charnu.|Fragaria ×ananassa|fragaria_ananassa
+                    Amygdaloïdées|Amygdaloideae|46|Rosacées comprenant les arbres à fruits à noyau et à pépins.|Amygdaloideae
+                     Malées|Maleae|15|Pommiers, poiriers et cognassiers. Leur fruit, le piridion, se forme en partie à partir du réceptacle floral.|Maleae
+                      *Pomme|Malus domestica|🍎|f|Arbre fruitier domestiqué en Asie centrale à partir de Malus sieversii.|Pommier domestique
+                      *Poire|Pyrus communis|🍐|f|Arbre fruitier cultivé depuis l'Antiquité. Le grain de sa chair vient de cellules lignifiées, les sclérites.|Poirier commun
+                     Amygdalées|Amygdaleae|19|Genre Prunus : cerisiers, pêcher, abricotier, amandier, à fruits à noyau.|Amygdaleae
+                      *Cerise|Prunus avium|🍒|f|Merisier et cerisiers à fruits doux. La cerise est une drupe.|Merisier
+                      ~Abricot, pêche et amande||12
+                       *Abricotier|Prunus armeniaca||mx|Arbre fruitier d'Asie à floraison précoce, donc sensible aux gelées. L'abricot est une drupe.
+                       ~Pêche et amande||8.3
+                        *Pêche|Prunus persica|🍑|f|Arbre fruitier originaire de Chine. La pêche est une drupe à noyau creusé de sillons.|Pêcher
+                        *Amandier|Prunus amygdalus||mx|Arbre à floraison très précoce. L'amande est la graine contenue dans le noyau ; les amandes amères sont toxiques.||prunus_dulcis
+                   ~Cannabacées et moracées||67
+                    Cannabacées|Cannabaceae|20|Petite famille comprenant chanvre, houblon et micocouliers.|Cannabaceae
+                     *Cannabis|Cannabis sativa||mx|Plante annuelle cultivée pour ses fibres (chanvre), ses graines et ses cannabinoïdes.|Chanvre
+                     *Houblon|Humulus lupulus||mx|Liane dont les cônes femelles donnent à la bière son amertume et son arôme.
+                    Moracées|Moraceae||Plantes à latex : figuiers, mûriers, arbre à pain.|Moraceae
+                     *Figuier|Ficus carica||mx|La figue est un réceptacle charnu qui enferme les fleurs. Les figuiers sauvages sont pollinisés par une petite guêpe spécialisée.|Figuier commun
+                  ~Fagales et cucurbitales||103
+                   Fagales||83|Ordre des hêtres, chênes, châtaigniers, bouleaux et noyers.
+                    Fagacées|Fagaceae|57|Chênes, hêtres et châtaigniers.|Fagaceae
+                     *Hêtre|Fagus sylvatica||mx|Arbre des forêts tempérées d'Europe, à écorce lisse et grise. Son fruit est la faîne.|Hêtre commun
+                     ~Châtaignier et chêne||25
+                      *Châtaigne|Castanea sativa|🌰|f|Grand arbre d'Europe et d'Asie Mineure, longtemps nourricier dans les montagnes. La châtaigne est un fruit sec, un akène.|Châtaignier commun
+                      *Chêne pédonculé|Quercus robur||mx|Grand arbre des forêts d'Europe, aux glands portés par un long pédoncule. Il peut vivre plusieurs siècles.
+                    Bétulacées|Betulaceae|46|Bouleaux, aulnes, noisetiers et charmes, à chatons.|Betulaceae
+                     *Bouleau|Betula pendula||mx|Arbre pionnier à écorce blanche, qui colonise vite les terrains ouverts.|Bouleau verruqueux
+                     *Noisette|Corylus avellana||fx|Arbuste d'Europe à chatons mâles précoces. La noisette était déjà récoltée au Mésolithique.|Noisetier commun
+                   Cucurbitales|||Ordre comprenant cucurbitacées et bégonias.
+                    Cucurbitacées|Cucurbitaceae|28|Plantes à vrilles et à gros fruits : courges, melons, pastèques, concombres.|Cucurbitaceae
+                     *Citrouille|Cucurbita pepo|🎃|f|Cucurbitacée d'Amérique du Nord et centrale. La même espèce comprend citrouilles et courgettes ; le potiron appartient à C. maxima.|Cucurbita pepo
+                     Bénincasées|Benincaseae|19|Cucurbitacées comprenant pastèque, concombre et melon.|Benincaseae
+                      *Pastèque|Citrullus lanatus|🍉|f|Cucurbitacée rampante originaire d'Afrique, à fruit très riche en eau.
+                      Cucumis||9.2|Genre du concombre et du melon.
+                       *Concombre|Cucumis sativus|🥒|m|Cucurbitacée grimpante originaire d'Asie, cueillie immature. Les cornichons appartiennent à la même espèce.
+                       *Melon|Cucumis melo|🍈|m|Cucurbitacée à fruits très variés : cantaloup, charentais, galia, honeydew.|Melon (plante)
+                Malvidées|Malvids|99|Vaste groupe de rosidées comprenant choux, cotonnier, agrumes et eucalyptus.|Eurosidées II
+                 Sapindales||77|Ordre comprenant érables, agrumes, manguier et litchi.
+                  Sapindacées|Sapindaceae|59|Famille des érables, du litchi et des marronniers.
+                   *Érable|Acer saccharum|🍁|m|Grand arbre d'Amérique du Nord. Sa sève récoltée au printemps puis concentrée donne le sirop d'érable.|Érable à sucre
+                   *Litchi|Litchi chinensis||mx|Arbre du sud de la Chine. La partie consommée est l'arille, une enveloppe charnue de la graine.
+                  ~Anacardiacées et rutacées||77
+                   Anacardiacées|Anacardiaceae|34|Famille du manguier, du pistachier et de l'anacardier.
+                    *Mangue|Mangifera indica|🥭|f|Grand arbre d'Asie du Sud. La mangue est une drupe à noyau plat et fibreux.|Manguier
+                    *Pistachier|Pistacia vera||mx|Petit arbre d'Asie centrale et occidentale. Les pieds sont mâles ou femelles.|Pistachier vrai
+                   Rutacées|Rutaceae|3.2|Famille des agrumes.
+                    *Mandarine|Citrus reticulata|🍊|f|Agrume d'Asie, facile à peler. C'est l'une des espèces à l'origine de nombreux agrumes cultivés, dont l'orange.|Mandarinier
+                    *Citron|Citrus limon|🍋|m|Agrume hybride, issu d'un croisement entre le bigaradier et le cédratier.|Citronnier
+                 ~Brassicales et malvales||94
+                  Brassicales|||Ordre comprenant choux, câprier, papayer et capucines. Beaucoup produisent des composés soufrés piquants.
+                   Brassicacées|Brassicaceae|7.3|Famille à fleurs à quatre pétales en croix : choux, radis, navets, moutardes.
+                    *Radis|Raphanus sativus|🫜|m|Plante potagère à racine renflée. Son goût piquant vient de composés dérivés des glucosinolates.|Radis cultivé
+                    Brassica (choux)|Brassica||Genre des choux, du colza et du navet.|Brassica
+                     *Brocoli|Brassica oleracea var. italica|🥦|m|Le brocoli est une inflorescence en boutons. Chou-fleur, chou de Bruxelles, chou-rave et chou frisé appartiennent à la même espèce.||brassica_oleracea
+                     *Chou vert|Brassica oleracea var. acephala|🥬|m|Chou sans pomme, à feuilles étalées, qui supporte bien le gel. La même espèce a donné le brocoli.
+                  Malvales|||Ordre comprenant cacaoyer, cotonnier, tilleuls et cistes.
+                   Malvacées|Malvaceae|46|Famille du cacaoyer, du cotonnier, des hibiscus, des tilleuls et des baobabs.
+                    *Cacao|Theobroma cacao||mx|Petit arbre d'Amérique tropicale, dont les fruits poussent sur le tronc. Le chocolat provient de ses graines fermentées.|Cacaoyer
+                    ~Tilleul, baobab, hibiscus et coton||38
+                     *Tilleul|Tilia × europaea||mx|Hybride naturel de deux tilleuls européens. Ses fleurs se consomment en infusion.|Tilleul commun|tilia_europaea
+                     Malvathèques|Malvatheca|30|Groupe de malvacées réunissant les baobabs et les hibiscus.|-
+                      *Baobab|Adansonia digitata||mx|Arbre des savanes africaines au tronc gorgé d'eau. Il peut dépasser 1 000 ans.|Baobab africain
+                      Malvoïdées|Malvoideae|25|Sous-famille des hibiscus, des mauves et du cotonnier.|Malvoideae
+                       *Hibiscus|Hibiscus rosa-sinensis|🌺|m|Arbuste ornemental à grandes fleurs, dont les étamines sont soudées en colonne. Fleur nationale de la Malaisie.|Hibiscus rosa-sinensis
+                       *Coton|Gossypium hirsutum||mx|Plante originaire du Mexique, principale espèce de coton cultivée. Les fibres sont des poils portés par les graines.
+              Superastéridées|Superasterids|116|Ensemble réunissant les caryophyllales (cactus, betterave) et les astéridées.|Superasteridae
+               Astéridées|Asterids|109|Grand groupe de plantes à fleurs comprenant tomate, tournesol, carotte, olivier et théier.
+                Éricales|Ericales|91|Ordre comprenant bruyères, myrtilles, kiwi et théier.|Ericales
+                 *Kiwi|Actinidia chinensis var. deliciosa|🥝|m|Liane originaire de Chine, dont la culture commerciale a débuté en Nouvelle-Zélande. Les pieds sont mâles ou femelles.|Actinidia deliciosa|actinidia_deliciosa
+                 *Myrtille d'Amérique|Vaccinium corymbosum|🫐|f|Arbuste nord-américain cultivé pour ses baies. La myrtille sauvage d'Europe est une espèce voisine, V. myrtillus.|Vaccinium corymbosum
+                ~Lamiidées et campanulidées||102
+                 Lamiidées|Lamiids|87|Groupe d'astéridées comprenant tomate, menthe, olivier et caféier.|Euastéridées I
+                  Lamiales||74|Ordre comprenant olivier, menthes, lavandes et plantains.
+                   Lamiacées|Lamiaceae|41|Plantes souvent aromatiques, à tige carrée : menthe, lavande, thym, basilic.|Lamiaceae
+                    *Lavande|Lavandula angustifolia||fx|Sous-arbrisseau méditerranéen de montagne, cultivé pour son huile essentielle.|Lavande vraie
+                    *Menthe|Mentha × piperita||fx|Hybride stérile de la menthe aquatique et de la menthe verte, riche en menthol.|Menthe poivrée|mentha_piperita
+                   Oléacées|Oleaceae|47|Famille de l'olivier, du frêne, du lilas et du jasmin.|Oleaceae
+                    *Olive|Olea europaea|🫒|f|Arbre méditerranéen à feuilles persistantes, très longévif, cultivé pour ses fruits et son huile.|Olivier
+                    *Jasmin|Jasminum officinale||mx|Liane d'Asie aux fleurs blanches très parfumées, de la même famille que l'olivier.|Jasmin officinal
+                  Solanales||74|Ordre comprenant solanacées et liserons.
+                   Convolvulacées|Convolvulaceae||Famille des liserons et de la patate douce.|Convolvulaceae
+                    *Patate douce|Ipomoea batatas|🍠|f|Plante de la famille des liserons, d'origine américaine. La partie consommée est une racine tubérisée.
+                   Solanacées|Solanaceae|33|Tomate, pomme de terre, piment, aubergine, tabac. Beaucoup contiennent des alcaloïdes.
+                    *Tabac|Nicotiana tabacum||mx|Solanacée d'Amérique dont les feuilles contiennent de la nicotine. Le tabagisme cause plus de 7 millions de morts par an (OMS).
+                    ~Piments et morelles||21
+                     Capsicum (piments)|Capsicum||Genre des piments et des poivrons.|Capsicum
+                      *Piment|Capsicum annuum|🌶️|m|Solanacée originaire du Mexique. La brûlure du piment est due à la capsaïcine.
+                      *Poivron|Capsicum annuum (groupe Grossum)|🫑|m|Piment doux sélectionné pour ses gros fruits, qui ne contiennent presque pas de capsaïcine.||capsicum_annuum_grossum
+                     Solanum (morelles)|Solanum|16|Genre de la tomate, de la pomme de terre et de l'aubergine.|Solanum
+                      *Aubergine|Solanum melongena|🍆|f|Solanacée domestiquée en Asie. Son fruit est une baie, comme la tomate.
+                      ~Pomme de terre et tomate||8.5
+                       *Pomme de terre|Solanum tuberosum|🥔|f|Plante andine introduite en Europe au XVIe siècle. Le tubercule est une tige souterraine.
+                       *Tomate|Solanum lycopersicum|🍅|f|Solanacée originaire d'Amérique. Pour le botaniste, son fruit est une baie.
+                 Campanulidées|Campanulids|88|Groupe d'astéridées comprenant tournesol, carotte et campanules.|Euastéridées II
+                  Apiales||61|Ordre comprenant carotte, persil et lierre.
+                   Araliacées|Araliaceae||Famille du lierre et du ginseng.|Araliaceae
+                    *Lierre|Hedera helix||mx|Liane à crampons et à feuilles persistantes. Ses fruits sont toxiques pour l'humain, mais consommés par les oiseaux.|Lierre grimpant
+                   Apiacées|Apiaceae|24|Plantes à fleurs en ombelle : carotte, persil, fenouil, ciguë. Certaines sont très toxiques.|Apiaceae
+                    *Carotte|Daucus carota|🥕|f|Plante bisannuelle à racine pivotante. La couleur orange, riche en carotène, résulte d'une sélection.
+                    *Persil|Petroselinum crispum||mx|Plante aromatique bisannuelle, à fleurs en ombelle, de la même famille que la carotte.
+                  Astérales|Asterales||Ordre comprenant astéracées et campanules.|Asterales
+                   Astéracées|Asteraceae|40|L'une des plus grandes familles de plantes. Ce qui ressemble à une fleur est un capitule, un ensemble de petites fleurs.|Asteraceae
+                    *Artichaut|Cynara scolymus||mx|Chardon cultivé dont on mange le capitule avant sa floraison. Le « cœur » est le réceptacle des fleurs.
+                    ~Pissenlits, laitues, tournesols et pâquerettes||36
+                     Cichorioïdées|Cichorioideae|16|Sous-famille des laitues, chicorées et pissenlits, à latex blanc.|Cichorioideae
+                      *Laitue|Lactuca sativa||fx|Plante à latex blanc, domestiquée à partir de la laitue scariole.
+                      *Pissenlit|Taraxacum officinale||mx|Plante vivace dont beaucoup de formes produisent des graines sans fécondation.
+                     ~Tournesol et pâquerette||33
+                      *Tournesol|Helianthus annuus|🌻|m|Plante d'Amérique du Nord cultivée pour son huile. Les jeunes plants suivent le soleil ; les capitules mûrs restent tournés vers l'est.
+                      *Pâquerette|Bellis perennis|🌼|f|Petite plante vivace des pelouses. Sa « fleur » est un capitule : des ligules blanches autour de fleurons jaunes.|Pâquerette vivace
+               Caryophyllales||90|Ordre comprenant cactus, œillets, betterave et plantes carnivores comme la dionée. Beaucoup produisent des bétalaïnes à la place des anthocyanes.
+                Droséracées|Droseraceae||Plantes carnivores : droséras à feuilles collantes, dionée à piège à mâchoires.|Droseraceae
+                 *Dionée attrape-mouches|Dionaea muscipula||fx|Plante carnivore des Carolines, aux États-Unis. Son piège se referme en une fraction de seconde quand on touche ses poils sensibles.|Dionée attrape-mouche
+                ~Cactus, œillet et amaranthacées||69
+                 *Cactus|Cactaceae|🌵|m|Famille presque exclusivement américaine de plantes succulentes, dont les épines sont des feuilles transformées.|Cactacée
+                 ~Caryophyllacées et amaranthacées||65
+                  Amaranthacées|Amaranthaceae|44|Famille comprenant betterave, épinard, quinoa et amarantes.|Amaranthaceae
+                   *Betterave|Beta vulgaris||fx|L'espèce comprend les betteraves rouges et sucrières et la blette. La racine sucrière est riche en saccharose.
+                   Chénopodioïdées|Chenopodioideae|32|Sous-famille de l'épinard et du quinoa.|Chenopodioideae
+                    *Épinard|Spinacia oleracea||mx|Plante à feuilles comestibles, originaire d'Asie occidentale et centrale. Sa teneur en fer a longtemps été surestimée.
+                    *Quinoa|Chenopodium quinoa||mx|Plante andine domestiquée il y a plusieurs millénaires pour ses graines. Ce n'est pas une graminée.
+                  Caryophyllacées|Caryophyllaceae||Famille des œillets, des silènes et des stellaires.|Caryophyllaceae
+                   *Œillet|Dianthus caryophyllus||mx|Plante méditerranéenne à fleurs parfumées et pétales dentés.|Œillet commun
+         Monilophytes|Monilophyta|346|Groupe réunissant les prêles et les fougères.|Monilophyta
+          Prêles|Equisetopsida||Plantes à tiges articulées, creuses et riches en silice. Un seul genre actuel, Equisetum ; des formes éteintes étaient arborescentes.|Equisetopsida
+           *Prêle|Equisetum arvense||fx|Plante à tiges articulées, riches en silice. Les tiges fertiles, sans chlorophylle, apparaissent au printemps.|Prêle des champs
+          Fougères|Polypodiopsida||Plantes vasculaires sans graines, qui se dispersent par des spores portées sous les frondes.|Fougère
+           *Fougère scolopendre|Asplenium scolopendrium|🌿|f|Fougère à frondes entières, non découpées, des sous-bois frais et des vieux murs ombragés.|Asplenium scolopendrium
+       Sétaphytes|Setaphyta|466|Groupe réunissant mousses et hépatiques. Leur sporophyte est porté par une soie.|-
+        Hépatiques|Marchantiophyta||Plantes à thalle aplati ou à tiges feuillées, sans vaisseaux conducteurs.|Marchantiophyta
+         *Hépatique|Marchantia polymorpha||fx|Hépatique à thalle aplati. Elle se multiplie par des propagules formées dans de petites corbeilles.|Marchantia polymorpha
+        Mousses|Bryophyta|352|Plantes à tiges feuillées sans vraies racines ni tissu lignifié. Le sporophyte pousse sur le gamétophyte.|Bryophyta
+         *Mousse|Polytrichum commune||fx|Grande mousse des milieux humides et acides, à tiges dressées.|Polytrichum commune
+         *Sphaigne|Sphagnum spp.||fx|Mousses des tourbières, capables de retenir de nombreuses fois leur masse d'eau. Leur accumulation forme la tourbe.

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+%%FONT%%<title>PhyloEmoji : le jeu d'origine</title>
+<style>
+:root{color-scheme:light dark;--carte:light-dark(#fff,#2a1f4d);--vb:light-dark(#4a50c4,#5a60dd);--v:light-dark(#4a50c4,#aab0ff);--v2:light-dark(#6a3d9a,#8a5bd6);--ink:light-dark(#211642,#f1ecff);--doux:light-dark(#565070,#bdb2e0);--trait:light-dark(#d8d0ee,#4b3d7c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+body{min-height:100vh;display:flex;align-items:flex-start;padding:20px;background:linear-gradient(135deg,light-dark(#667eea,#232a5c),light-dark(#764ba2,#2c1846)) fixed;color:var(--ink);font:17px/1.5 Nunito,"Segoe UI",sans-serif}
+button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid light-dark(#b26a00,#ffd23f);outline-offset:2px}
+.container{background:var(--carte);border-radius:20px;padding:32px 40px;max-width:900px;width:100%;margin:auto;box-shadow:0 20px 60px #0004}
+h1{text-align:center;font-size:32px;line-height:1.2;font-weight:900}
+.subtitle{text-align:center;color:var(--doux);margin:4px 0 16px}
+.mode-selection{text-align:center}.mode-title{font-size:22px;font-weight:800;margin:24px 0 18px}
+.mode-options{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+.mode-card{width:250px;padding:24px 20px;border:3px solid;border-radius:20px;background:light-dark(#fafafc,#32265a);transition:transform .2s,background .2s}
+.mode-card:hover{transform:translateY(-4px)}
+.plants-card{border-color:#58a65c}.plants-card:hover{background:light-dark(#e8f5e9,#1d4029)}.animals-card{border-color:#3f8fd6}.animals-card:hover{background:light-dark(#e3f2fd,#1b2f4d)}.all-card{border-color:#a968bd}.all-card:hover{background:light-dark(#f6eaf9,#43285a)}.explore-card{border-color:#d08a00}.explore-card:hover{background:light-dark(#fff8e1,#4a3a14)}
+.mode-emoji{font-size:64px;line-height:1.2}.mode-name{font-size:23px;font-weight:900;margin:6px 0}.mode-description{font-size:16px;line-height:1.4;color:var(--doux)}
+.change-mode-btn,.gros{min-height:44px;padding:8px 18px;border:2px solid var(--v);border-radius:12px;background:var(--carte);color:var(--v);font-weight:700}
+.change-mode-btn:hover{background:light-dark(#eceefc,#3a3470)}.seul{display:block;margin:22px auto 0}
+.gros{border-radius:26px;min-height:52px;padding:10px 26px}.plein{background:#ffd23f;border-color:#ffd23f;color:#211642}.plein:hover,#rePartie:hover,.next-btn:hover{background:#f5c420}
+#revoirErreurs{border-color:light-dark(#a86e00,#d9a53a);color:light-dark(#6b4300,#ffe08a);background:light-dark(#fff8dc,#4a3a14)}
+.game-mode-indicator{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;padding:10px 14px;border-radius:12px;background:light-dark(#f4f3fa,#352861);color:var(--v);font-weight:800}
+#timerBarWrap,.progress-wrap{height:8px;border-radius:4px;background:light-dark(#e2e0ea,#4b3d7c);overflow:hidden;margin-bottom:14px}.progress-wrap{height:6px}
+#timerBar{height:100%;background:#2e8b57;transition:width 1s linear}#timerBar.presse{background:#d32f2f;animation:pouls .6s infinite}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--v),var(--v2));transition:width .5s}
+.badge-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:12px}
+.badge{border-radius:20px;padding:5px 14px;background:var(--vb);color:#fff;font-size:15px;font-weight:700}
+#streakBadge{background:#b04300}#revueBadge{background:#94490f}
+.question{text-align:center;font-size:19px;padding:14px;border-radius:12px;background:light-dark(#f4f3fa,#352861)}
+.selection-hint{text-align:center;color:var(--v);font-weight:700;margin:12px 0;min-height:26px}
+.organisms{display:flex;flex-wrap:wrap;gap:24px;justify-content:center}
+.organism-box{width:200px;border:0;background:none;display:flex;flex-direction:column;align-items:center;border-radius:18px;line-height:1.3;animation:entre .4s ease both}
+.organism{width:148px;height:148px;display:grid;place-items:center;font-size:80px;line-height:1;margin-bottom:8px;background:var(--carte);border:4px solid #cfcade;border-radius:18px;transition:transform .2s,border-color .2s}
+.organism-box:hover .organism{border-color:var(--v)}.organism-box b{font-size:18px}.organism-box i,.fait i,.a3e i{font-size:15px;color:var(--doux)}
+.selected .organism{border-color:var(--v);background:#e8ebff;transform:scale(1.06)}
+.confirmed-correct .organism,.revealed-correct .organism{border-color:#2e8b3d;background:#c8e6c9}.confirmed-correct .organism{animation:saute .5s}
+.confirmed-incorrect .organism{border-color:#d32f2f;background:#ffcdd2;animation:secoue .4s}.dimmed .organism{opacity:.5}
+.sil{object-fit:contain}#credits summary{cursor:pointer;font-weight:700;padding:10px 0;color:light-dark(#3f3fa8,#bdb7ff)}#credits ul{margin:0;padding-left:20px}#credits li{margin:6px 0;overflow-wrap:anywhere}
+.feedback{display:none;text-align:center;margin-top:20px;padding:20px;border-radius:16px;border:3px solid #d8433a;background:light-dark(#fdeaea,#4d2328)}.feedback.show{display:block}.feedback.correct{border-color:#3c9a46;background:light-dark(#e6f5e8,#1d4029)}
+.feedback-title{font-size:22px;font-weight:900;text-align:center;margin-bottom:8px}
+.time-info{list-style:none;margin:0 0 14px;padding:12px 16px;background:light-dark(#f4f3fa,#352861);border-radius:12px;border-left:5px solid var(--v)}.time-info li+li{margin-top:4px}
+#infos{max-width:660px;margin:20px auto 0}.fait{margin-top:10px;border:2px solid var(--trait);border-radius:12px;background:var(--carte)}.fait summary{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 14px;cursor:pointer;list-style:none;border-radius:10px;line-height:1.3}.fait summary::-webkit-details-marker{display:none}.fait summary:hover{background:light-dark(#f4f3fa,#352861)}.fait summary>span{flex:none;width:36px;font-size:28px;line-height:1;text-align:center}.fait summary>div{flex:1}.fait summary::after{content:"";flex:none;width:10px;height:10px;margin:0 4px 5px;border:solid var(--v);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .2s}.fait[open] summary::after{transform:rotate(-135deg);margin-bottom:-5px}.fait>p{padding:4px 14px 12px 60px}
+.wk{white-space:nowrap;font-weight:700;color:var(--v)}
+.note-partie{margin:12px 0;padding:10px 14px;border-radius:10px;background:light-dark(#fff3c4,#4a3a14);font-weight:700}
+.next-btn{display:none;margin:20px auto 0;min-height:54px;padding:12px 34px;border:0;border-radius:14px;background:#ffd23f;color:#211642;font-size:19px;font-weight:800}.next-btn.show{display:block;position:sticky;bottom:12px;z-index:5;box-shadow:0 0 0 6px color-mix(in srgb,var(--carte) 80%,#0000),0 6px 18px #0004}.chrono{border:0;padding:0;margin:22px auto 0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.chrono legend{font-weight:800;margin:0 auto 8px;text-align:center}.chrono label{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px;border:2px solid var(--trait);border-radius:12px;font-weight:700;cursor:pointer}.chrono label:has(:checked){border-color:var(--v);background:light-dark(#eceefc,#3a3470)}.chrono input{width:20px;height:20px;accent-color:var(--v)}.next-btn:hover{background:#3b40a8}
+#feedbackTree{margin:20px auto 0;max-width:660px;text-align:center}#feedbackTree h4{font-size:18px;margin-bottom:10px}
+.a3{border:2px solid #1e78c8;background:light-dark(#eef6fe,#1b2f4d);border-radius:14px;padding:10px;text-align:left}.a3.pair{border-color:#2e8b3d;background:light-dark(#e3f4e5,#1d4029);flex:2 1 260px}
+.a3 h5{font-size:18px;font-weight:900;margin-bottom:8px}.a3 small,.a3 em{font-weight:600;color:light-dark(#45455c,#c9c0e6);font-size:15px}.a3 em{float:right;font-style:normal;margin-left:14px}.fait>div{padding:0 14px 12px}.fait summary::after{margin-left:auto}@media(max-width:600px){.time-info{display:none}.fait{margin-top:7px}.fait summary{min-height:46px;padding-block:3px}#selectionHint:empty{display:none}}
+.a3r{display:flex;flex-wrap:wrap;gap:10px}.a3e{flex:1 1 110px;background:var(--carte);border:2px solid var(--trait);border-radius:12px;padding:8px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;line-height:1.3}.a3.trio>.a3r>.a3e{border-color:#d98f00;background:light-dark(#fffbe8,#3b3018)}.a3i{font-size:36px}
+.via{font-size:14px;color:light-dark(#51516a,#c9c0e6);margin-bottom:6px;overflow-wrap:anywhere}
+.fin{text-align:center;width:100%}.fin h2{font-size:28px}.fin>div:first-child{font-size:72px;line-height:1.3}.pct{font-size:52px;font-weight:900;line-height:1.2}
+.boutons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+.recap{text-align:left;max-width:640px;margin:24px auto 0}.recap h3{text-align:center;margin-bottom:10px}.recap>div{display:flex;align-items:center;gap:10px;margin:8px 0;padding:8px 12px;border-radius:10px;border-left:4px solid #d32f2f;background:light-dark(#fdeaea,#4d2328);font-size:16px}.recap .ok{border-color:#2e8b3d;background:light-dark(#e6f5e8,#1d4029)}.recap p{flex:1}.recap small{color:light-dark(#4d4d62,#c9c0e6);font-size:14px}.recap button{min-width:44px;min-height:44px;border:2px solid var(--v);border-radius:10px;background:var(--carte)}
+dialog{margin:auto;max-width:640px;width:calc(100% - 24px);max-height:90vh;border:0;border-radius:18px;padding:24px;color:var(--ink)}dialog::backdrop{background:#120a28b0}dialog h2{margin-bottom:8px}dialog h3{margin:16px 0 4px}dialog p{margin:6px 0}
+@keyframes entre{0%{transform:scale(.6);opacity:0}}@keyframes saute{40%{transform:scale(1.15) rotate(-4deg)}70%{transform:scale(1.08) rotate(4deg)}}@keyframes secoue{25%,65%{transform:translateX(-7px)}45%,85%{transform:translateX(7px)}}@keyframes pouls{50%{opacity:.45}}
+@media(max-width:600px){body{padding:8px}.container{padding:16px 12px;border-radius:14px}h1{font-size:26px}
+.mode-options{gap:12px}.mode-card{width:100%;display:grid;grid-template-columns:64px 1fr;column-gap:12px;text-align:left;padding:14px;align-items:center}.mode-emoji{font-size:46px;grid-row:1/3;text-align:center}.mode-name{font-size:20px;margin:0;align-self:end}.mode-description{align-self:start}
+.game-mode-indicator{padding:6px 6px 6px 12px;font-size:15px;margin-bottom:10px}.game-mode-indicator button{padding:6px 10px;font-size:15px}
+.badge{padding:3px 10px;font-size:14px}.question{font-size:17px;padding:10px}.organisms{gap:6px;flex-wrap:nowrap}.organism-box{width:33.3%}.organism{width:min(100%,104px);height:auto;aspect-ratio:1;font-size:56px}.organism .sil{width:64px;height:64px}.organism-box b{font-size:16px;overflow-wrap:anywhere;hyphens:auto}.organism-box i{font-size:14px;overflow-wrap:anywhere}.feedback{padding:14px 12px}}
+@media(prefers-reduced-motion:reduce){*,.organism-box{animation:none!important;transition:none!important}}
+#explore{--card:light-dark(#fff,#2a1f4d);--ink:light-dark(#211642,#f1ecff);--soft:light-dark(#5d5380,#bdb2e0);--line:light-dark(#d8d0ee,#4b3d7c);--tint:light-dark(#f1edfb,#352861);--acc:#ffd23f;--m:#ffd23f;position:fixed;inset:0;z-index:900;display:flex;flex-direction:column;background:#4a3391;font-size:16px;text-align:left;
+#haut{display:flex;align-items:center;gap:14px;padding:6px 10px;color:#fff}#haut button{background:transparent;color:#fff;border-color:#ffffff80}#haut label{display:flex;gap:8px;align-items:center;cursor:pointer;min-height:44px;font-weight:700}#haut input{width:20px;height:20px;accent-color:#ffd23f}#nbEsp{margin-left:auto;font-size:15px}
+#plan{position:relative;flex:1;min-height:0;overflow:hidden;background:light-dark(#eaf4ff,#171030)}
+button{min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:8px 16px}
+.sil{background:#fff;border-radius:10px;padding:4px}.sil.ic{width:34px;height:24px;padding:1px;border-radius:5px;vertical-align:middle}.pg{color:var(--soft)}.row{display:flex;margin-top:12px}
+%%CSSCARTE%%}
+%%IMAGES%%
+.organism,.a3e .sil,.fait .sil,.recap .sil{background:#fff}.a3e .sil,.fait .sil,.recap .sil{border-radius:8px;padding:3px}.organism{color:#211642}dialog{background:var(--carte)}.or{color:#211642}
+.badge-row{margin:0;justify-content:flex-start;align-items:center;gap:4px 14px;font-size:16px}.loupe{display:block;margin:16px auto 0}
+@media(max-width:600px){.badge-row{font-size:15px;gap:2px 10px}.loupe{margin-top:12px}}
+@media(max-height:480px) and (orientation:landscape){.container{padding:8px 16px}.game-mode-indicator{margin-bottom:6px;padding:2px 10px}#timerBarWrap,.progress-wrap{margin-bottom:6px}.question{font-size:15px;padding:4px 8px}.selection-hint{margin:2px 0;font-size:15px;min-height:22px}.organisms{gap:20px;flex-wrap:nowrap}.organism{width:84px;height:84px;font-size:46px;margin-bottom:2px;border-width:3px}.organism .sil{width:56px;height:56px}.organism-box b{font-size:15px}.organism-box i{font-size:13px}.loupe{margin-top:6px}body{padding:6px}}
+.suites{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.suites .change-mode-btn{margin:0}#rePartie{background:#ffd23f;border-color:#ffd23f;color:#211642}</style>
+</head>
+<body>
+<div id="explore" hidden></div>
+<template id="gabarit"><div id="haut"><button id="fermer">‹ Retour</button><label><input type="checkbox" id="expert"> Espèces Expert</label><span id="nbEsp"></span></div><div id="plan">%%PLAN%%</div></template>
+<main class="container" id="container">
+<div id="modeSelection" class="mode-selection"><h1>🌳 PhyloEmoji</h1><p class="subtitle">Trouve les deux organismes les plus proches parents</p>
+<div class="suites"><button class="change-mode-btn" id="rePartie" hidden></button><button class="change-mode-btn" id="reDernier" hidden></button><button class="change-mode-btn" id="revoirErreurs" hidden></button></div>
+<p class="mode-title">Choisis ton environnement</p><div class="mode-options">%%MODES%%</div>
+<button class="change-mode-btn seul" id="ouvreAide">Glossaire et crédits</button></div>
+<div id="questionCountSelection" class="mode-selection" hidden><h1>🌳 PhyloEmoji</h1>
+<div id="difficultyStep"><p class="mode-title">Choisis la difficulté</p><div class="mode-options">%%NIVEAUX%%</div><button class="change-mode-btn seul" onclick="returnToMenu()">‹ Changer d'environnement</button></div>
+<div id="countStep" hidden><p class="mode-title">Choisis la formule</p><div class="mode-options">%%FORMULES%%</div><fieldset class="chrono"><legend>Chronomètre</legend><label><input type="radio" name="chrono" id="avecChrono" onchange="reglerChrono(false)"> 20 secondes par question</label><label><input type="radio" name="chrono" id="sansChrono" onchange="reglerChrono(true)"> Sans chronomètre</label></fieldset><button class="change-mode-btn seul" onclick="selectGameMode(selectedGameMode)">‹ Changer de difficulté</button></div></div>
+<div id="gameContent" hidden>
+<div class="game-mode-indicator"><div class="badge-row"><span id="numero"></span><span id="points"></span><span id="etatBadge"></span><span class="badge" id="revueBadge">📌 À revoir</span><span class="badge" id="streakBadge"></span></div><button class="change-mode-btn" onclick="returnToMenu()">Quitter</button></div><span id="currentMode" hidden></span>
+<div id="timerBarWrap"><div id="timerBar"></div></div><div class="progress-wrap"><div class="progress-fill" id="progressFill"></div></div>
+<p class="question" id="consigne"></p><p class="selection-hint" id="selectionHint" aria-live="polite"></p>
+<div class="organisms" id="organisms"></div><button class="change-mode-btn loupe" id="loupe" hidden>🔍 Agrandir les images</button><div class="feedback" id="feedback" aria-live="polite"></div><div id="feedbackTree" hidden></div><div id="infos" hidden></div>
+<button class="next-btn" id="nextBtn"></button></div>
+</main>
+<dialog id="aide"><h2>Glossaire</h2>
+<p><strong>Groupe monophylétique (clade)</strong> : un ancêtre et tous ses descendants.</p><p><strong>Ancêtre commun</strong> : population ancestrale dont descendent deux espèces.</p><p><strong>Divergence</strong> : moment où deux lignées se séparent.</p><p><strong>Ma</strong> : million d'années.</p>
+<h2 style="margin-top:20px">Crédits</h2><p>Jeu conçu par Pierre Kerner, Université Paris Cité / Institut Jacques Monod. Code assisté par IA (Claude, Gemini).</p>
+<p>Inspiré par <a href="https://zirk.us/@qruyant/112580021520862511">l'arbre d'emojis de Quentin Ruyant</a>, <a href="https://github.com/ghuertaramos/PlantPhylomoji">PlantPhylomoji</a>, <a href="https://github.com/Matad0n/REmojiTree">REmojiTree</a> et <a href="https://evoluscope.fr/clademoji/index.html">Cladémoji</a>.</p>
+<h3>Silhouettes</h3><p>Elles proviennent de <a href="https://www.phylopic.org/">PhyloPic</a>, base créée par T. Michael Keesey, sous licences Creative Commons ou du domaine public. Elles ont été réduites et rassemblées en une seule image ; chacune garde sa licence.</p><p>Quand PhyloPic n'a pas l'espèce du jeu, le dessin montre une espèce ou un groupe apparenté, dont le nom est indiqué.</p><p>Quelques dessins viennent d'autres collections libres : Game Icons, Iconito, UIX Icons, IconOven, Nodo Icons, Röntgen et Streamline. La vesse-de-loup et le staphylocoque ont été dessinés pour le jeu.</p><h3>Photos</h3><p>Les photos des corrections viennent de <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, sous licence libre. L'auteur et la licence figurent sous chaque photo. Ton navigateur les charge directement depuis les serveurs de Wikimedia.</p><details id="credits"><summary>Auteurs et licences des %%NBSIL%% silhouettes</summary><ul></ul></details>
+<h3>Noms, parentés et âges</h3><p>Noms d'espèces vérifiés avec le <a href="https://www.gbif.org/">GBIF</a> (décembre 2026). Âges : dernier ancêtre commun des espèces actuelles du jeu, d'après <a href="https://timetree.org/">TimeTree 5</a> (Kumar et al., 2022). Ce sont des estimations, révisées régulièrement. Plantes à fleurs : APG IV (2016). Oiseaux, parentés et âges : <a href="https://doi.org/10.1038/s41586-024-07323-1">Stiller et al. (2024)</a>, âges lus sur les figures. Bactéries : <a href="https://doi.org/10.1126/science.abe0511">Coleman et al. (2021)</a>. Eucaryotes : <a href="https://doi.org/10.1016/j.tree.2019.08.008">Burki et al. (2020)</a>. Sapindales : <a href="https://doi.org/10.3389/fpls.2023.1063174">Joyce et al. (2023)</a>. Mollusques : <a href="https://doi.org/10.1126/science.ads0215">Chen et al. (2025)</a>. Insectes : <a href="https://doi.org/10.1073/pnas.1817794116">Wipfler et al. (2019)</a>. Poissons à épines : <a href="https://doi.org/10.1038/s41559-022-01801-3">Ghezelayagh et al. (2022)</a>. Mammifères placentaires : <a href="https://doi.org/10.1126/science.abl8189">Foley et al. (2023)</a>. Rongeurs : D'Elía et al. (2019).</p><p>Chaque nœud de l'arbre a deux branches, sauf un : l'ordre entre magnoliidées (avocat), monocotylédones et eudicotylédones n'est pas résolu. Les autres espèces dont la place reste trop discutée (plathelminthes, onychophores, cténophores…) ne figurent pas dans le jeu.</p>
+<p style="text-align:center"><button class="gros plein" onclick="this.closest('dialog').close()">Fermer</button></p></dialog>
+<script>
+%%JS%%
+</script>
+</body>
+</html>

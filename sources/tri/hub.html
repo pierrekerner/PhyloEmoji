@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhyloEmoji</title>
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFR0lEQVR4AcRWfUxVZRj/nXM/uDeEkCaJmNd0S2dpwHUOdTFzJl7RoEkfk03ErWkbjDSs/gETVtnyA6YFSZvNtVm2UtJAGEPmMM2REihSQGIjPiS4XEAuCJzT+7yXcz+498K9i627+5z3eX6/3/Nx3nPPOVeE02dd5LEQU1TeQZMxv8wUnde12Zgvz4RRLV6T1aYeTi1hH8AUdcykF8U7gihkC8BGQRDCnIX/xadavCarTT2ol1KPD7ApOi9OEMUSQcA8hZhuVQsSFgU95Eb+dHqFpx7USxlCjF/++WwGnlIEvqwvhnfjm/U1OL6mnhv5hPmSa9cI4pdxy46GipJmLEWAEK4QGs04XotvRFb6NW7kE6bwMWG9yFzRAr1aUiDuE0acHdTI0G8ZR3C6zcgHwxSenfQ8UafewS6BFKOACyIsyM+uREpSA2KiO7iRTxhxAmTsWXpPkbutxJFGFSFj9oFxzEqSEWC0GfmEEedIlGJEdvb2AbaZmmCYP+DgJzzCiIsIHMYc/egE6r4QRxq9SYJ6vjtPGHEKQ71FCDAQoNWOYf3qv8j1aMRpNWMeOWdQ1gC6NY7L48yRzzmtTC6ot4iJz5JFvRDt0QTotBCnDX0E66h3kXVMRPfcAAhsX51SXVziNIsmBmCMvVpbRzALp/529QSisHGhV1Hh3YUY6xC88gox7qSxD2C26HDrjvdnD3GkqWgPw+G6xXgkq5R6GJFUHCNOsggYue19COJIoyTbByDgSNFKmPt05LqY2RKAwyeNduxyxxwUaJOBtI+57a6NBWGKYLBIhNSnRI513AIMnHRpCZeIzjD13Th8ff45IHgttxt/bEDq/k3o69c7KjEvKDQICDdAnmtAd7eVIY4vnWHPfhUWNEUgKmgxt6FzKvRmqiD3u+6OywBUYnRUhTPFz2BwdjZg+BB/D8eDMOKcbenyuTy0mK18dTuMClg5sgQZhgSkPh6Hh8WsMcMm69wGUARd7f3cfXKe+49Tp9dg1QtPc77+1za+ejqEhdtylVqeNF4H6JwYYMXK+QicpXXJ3Zm2Bmq1LbXk+3oXTgkeYzmRq57iYWc7u/jccz/YqrjjuFrZzNFZQQFITI7ivkarQlKKEVtff57HP19uQV2N5x1I2mEE7RQJqyuaaPFoXge4UvY77jf38KRXtkdhY8IyfHVxF1LT13Kso82CowfKuT/5EByiQyLLIbylsRvVFbaToXiyeR1AZg+r04XXuF4fqEVG1gaEhOp5fKO6Fe+knoV1yP29EGEIwaEvtiFAp+ba0wW2GjzwcPA6AGmvV/2J5rsPyLXbhW9/w6H3SzD5108Nt7y6Ap+dSYZh8RNc31Dbjpqrrdz3dphyAEr64O0fcfO64yVF1/9s1R7kHE/Ay29Esq2ORO6JRBD21nvrQL8TyqNdys38idwpbdoBzD1DyEo7jxMfVWJk2PY2pDvAuNqA3ZmxeHNfLKJjFtjvimHrKPJzK3CQDd7f5+UZ4TTStAMo2tIfbmP7S0XI2XcBF7+rQ8+DQYVCd+cAx4gjTXlxg52bzvF5ACpEZ/fLlXso+KQKn2aVEcTtCLsbCCNO2SVO+HDwawAf6vktYQPIXX5nzViC3CWy+712xur5WYh6i+x/2f82APUW5XG5ELLs4e+Dn6fjr5z1pN7ipdq9rRKEXf7mt903s7nBjXx/8yEJO6m3SImXbmackyVpM7sm7RT7YuZ/hpC69RQ38n3JIQ31oF4ltRnFFPMByCm9tbfUKknPypKcIwPlsiy7vgRINMnoAUQ2CXYJKaBavCarTT2oF+Fk/wIAAP//+Id0BgAAAAZJREFUAwAckRbxhl4m0wAAAABJRU5ErkJggg==">
+<link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiM0YTMzOTEiLz48cGF0aCBkPSJNMzIgNThWNDRNMzIgNDRRMTQgNDIgMTQgMjJNMzIgNDRRNTAgNDIgNTAgMjJNMjMgMzdRMzIgMzQgMzIgMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIxNCIgY3k9IjE3IiByPSI4LjUiIGZpbGw9IiNmZmQyM2YiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjE0IiByPSI4LjUiIGZpbGw9IiNmZjdhNTkiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjE3IiByPSI4LjUiIGZpbGw9IiM1ZmQzOGQiLz48L3N2Zz4K">
+<link rel="apple-touch-icon" href="phyloemoji-icone.png">
+<meta name="theme-color" content="#4a3391">
+<meta name="description" content="Quatre jeux et un entraînement pour s'entraîner à la phylogénie : PhyloEmoji, sa version pour le cours DEOV et l'Atelier phylogénie.">
+%%FONT%%
+<style>
+:root{color-scheme:light dark;--card:light-dark(#fff,#2a1f4d);--ink:light-dark(#211642,#f1ecff);--soft:light-dark(#5d5380,#bdb2e0);--line:light-dark(#d8d0ee,#4b3d7c);--acc:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{background:light-dark(#6e64c6,#28203f)}
+body{margin:0;min-height:100vh;background:linear-gradient(135deg,light-dark(#667eea,#232a5c),light-dark(#764ba2,#2c1846)) fixed;color:var(--ink);font:17px/1.5 Nunito,"Segoe UI",system-ui,sans-serif}
+[hidden]{display:none!important}
+#hub{max-width:1120px;margin:auto;padding:clamp(20px,5vw,52px) 16px 24px;color:#fff}
+h1{font-size:clamp(40px,8vw,72px);font-weight:900;line-height:1;margin:0;letter-spacing:-.02em}
+#hub>p{font-size:clamp(18px,2.4vw,22px);margin:12px 0 clamp(20px,4vw,36px);max-width:46ch}
+#jeux{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}@media(max-width:900px){#jeux{grid-template-columns:1fr 1fr}}@media(max-width:600px){#jeux{grid-template-columns:1fr}}
+article{background:var(--card);color:var(--ink);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+article svg.art{display:block;width:100%;height:auto;aspect-ratio:320/170}
+article>div{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+h2{font-size:25px;font-weight:900;line-height:1.15;margin:0}article p{margin:8px 0 0;color:var(--soft)}
+.b{display:flex;gap:10px;margin-top:auto;padding-top:18px}.b button{flex:1}
+button{font:800 17px Nunito,sans-serif;min-height:50px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;padding:8px 14px}.go{background:var(--acc);border-color:var(--acc);color:#211642}button:hover{filter:brightness(.95)}
+:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}article :focus-visible{outline-color:light-dark(#4a3391,#ffd23f)}
+footer{margin-top:28px;font-size:15px}footer a{color:#fff}footer p{margin:6px 0;max-width:none}footer button{background:transparent;color:#fff;border-color:#ffffff80;min-height:44px;font-size:16px}
+summary{cursor:pointer;padding:10px 0;font-weight:700}
+#vue{position:fixed;inset:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:light-dark(#4a3391,#1c1338)}
+#vue nav{display:flex;align-items:center;gap:8px;padding:5px 10px;color:#fff}#vue nav b{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#vue nav button{background:transparent;color:#fff;border:0;min-height:44px;font-size:16px;padding:4px 10px;white-space:nowrap}#vue nav button:hover{background:#ffffff22}
+#cadres{flex:1;position:relative}iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.art text{font-family:Nunito,sans-serif}/* Vignettes animées. Jeu d'origine : erreur (abeille-grenouille, rouge) puis bonne réponse (lion-grenouille, vert).
+   DEOV : chaque synapomorphie s'allume avec son groupe. Atelier : la loupe passe sur les oreilles, on code 0 ou 1, puis on réunit les deux 1. */
+.art .a{animation:10s infinite both}.art g.a,.art .p{transform-box:fill-box;transform-origin:center}
+.t1{animation-name:t1!important}@keyframes t1{0%,6%{stroke-dashoffset:1;opacity:0}7%{stroke-dashoffset:1;opacity:1}24%,40%{stroke-dashoffset:0;opacity:1}45%,100%{stroke-dashoffset:0;opacity:0}}
+.t2{animation-name:t2!important}@keyframes t2{0%,50%{stroke-dashoffset:1;opacity:0}51%{stroke-dashoffset:1;opacity:1}66%,93%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}
+.m1{animation-name:m1!important}@keyframes m1{0%,24%{opacity:0;transform:scale(.3)}28%{opacity:1;transform:scale(1.25)}31%,40%{opacity:1;transform:none}45%,100%{opacity:0;transform:none}}
+.m2{animation-name:m2!important}@keyframes m2{0%,66%{opacity:0;transform:scale(.3)}70%{opacity:1;transform:scale(1.25)}73%,93%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+.s1{animation-name:s1!important}@keyframes s1{0%,8%{opacity:0;transform:scale(.5)}13%{opacity:1;transform:scale(1.1)}16%,93%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+.s2{animation-name:s2!important}@keyframes s2{0%,48%{opacity:0;transform:scale(.5)}53%{opacity:1;transform:scale(1.1)}56%,93%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+.r1{animation-name:r1!important}@keyframes r1{0%,10%,40%,100%{stroke-width:3}17%,33%{stroke-width:8}}
+.r2{animation-name:r2!important}@keyframes r2{0%,50%,82%,100%{stroke-width:3}57%,75%{stroke-width:8}}
+.h1{animation-name:h1!important}@keyframes h1{0%,16%,26%,100%{transform:none}21%{transform:translateY(-9px)}}
+.h2{animation-name:h2!important}@keyframes h2{0%,16%,26%,56%,66%,100%{transform:none}21%,61%{transform:translateY(-9px)}}
+.lo{animation-name:lo!important}@keyframes lo{0%,3%{opacity:0;transform:none}7%,17%{opacity:1;transform:none}24%,37%{opacity:1;transform:translateX(98px)}44%,57%{opacity:1;transform:translateX(196px)}62%,100%{opacity:0;transform:translateX(196px)}}
+.c1{animation-name:c1!important}@keyframes c1{0%,10%{opacity:0;transform:scale(.3)}14%{opacity:1;transform:scale(1.4)}17%,93%{opacity:1;transform:none}98%,100%{opacity:0}}
+.c2{animation-name:c2!important}@keyframes c2{0%,30%{opacity:0;transform:scale(.3)}34%{opacity:1;transform:scale(1.4)}37%,93%{opacity:1;transform:none}98%,100%{opacity:0}}
+.c3{animation-name:c3!important}@keyframes c3{0%,50%{opacity:0;transform:scale(.3)}54%{opacity:1;transform:scale(1.4)}57%,93%{opacity:1;transform:none}98%,100%{opacity:0}}
+.j{animation-name:j!important}@keyframes j{0%,64%{stroke-dashoffset:1;opacity:0}65%{stroke-dashoffset:1;opacity:1}76%,93%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}
+@media(max-width:600px){#vue nav b{display:none}#vue nav{justify-content:space-between;padding:4px 2px}}
+.boite{border:0;border-radius:22px;padding:22px;width:min(560px,calc(100% - 20px));max-height:calc(100dvh - 20px);overflow:auto;margin:auto;background:var(--card);color:var(--ink)}.boite::backdrop{background:#120a28b0}
+.boite h2{padding-right:50px}.boite form{display:grid;gap:14px;margin-top:12px}.boite p{margin:4px 0}.ferme{position:absolute;right:12px;top:12px;width:46px;padding:0}
+#types{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}#types label,#joint{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--line);border-radius:12px;padding:9px 12px;cursor:pointer}#types label:has(:checked){border-color:light-dark(#4a3391,#ffd23f);font-weight:800}
+.boite input[type=radio],#joindre{width:20px;height:20px;margin:3px 0 0;flex:none;accent-color:#6a4bc9}.boite textarea,#contact{width:100%;font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:6px}.boite textarea{min-height:130px;resize:vertical}.boite small{display:block;color:var(--soft);font-size:14px}
+.boite :focus-visible{outline-color:light-dark(#4a3391,#ffd23f)}#etat{padding:12px 14px;border-radius:12px;font-weight:700}#etat.oui{background:light-dark(#d5f2da,#1f5130)}#etat.non{background:light-dark(#ffdcd8,#6a2a2a)}.piege{position:absolute;left:-9999px}
+#coffre h3{font-size:19px;margin:20px 0 6px}#coffre ul{margin:6px 0;padding-left:20px}#coffre .duo{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}#coffre .duo button{flex:1 1 190px}#coffre label{font-weight:700}#coffre textarea{min-height:76px;font-size:16px;overflow-wrap:anywhere}#coffre .dit{padding:12px 14px;border-radius:12px;font-weight:700;background:light-dark(#d5f2da,#1f5130)}#coffre .dit.non{background:light-dark(#ffdcd8,#6a2a2a)}
+@media(prefers-reduced-motion:reduce){.art .a{animation:none!important}.t1,.m1,.lo{opacity:0}}
+</style>
+</head>
+<body>
+<main id="hub">
+<h1>PhyloEmoji</h1>
+<p>KIKEPLUPROCHDEKI ? Trois jeux pour s'entraîner à lire l'arbre du vivant.</p>
+<div id="jeux">
+<article><svg class="art" viewBox="0 0 320 170" aria-hidden="true"><rect width="320" height="170" fill="#dff1ff"/><g fill="none" stroke="#2b3a67" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M160 156V136M75 82V136H220V118"/><path d="M175 82V118H265V82"/><path class="a t1" pathLength="1" stroke-dasharray="1" stroke="#d92d20" stroke-width="7" d="M75 82V136H220V118H265V82"/><path class="a t2" pathLength="1" stroke-dasharray="1" stroke="#1f9d55" stroke-width="7" d="M175 82V118H265V82"/></g><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><g class="a m1"><circle cx="125" cy="136" r="15" fill="#d92d20" stroke-width="3"/><path d="M119.5 130.5l11 11m0-11l-11 11"/></g><g class="a m2"><circle cx="220" cy="118" r="15" fill="#1f9d55" stroke-width="3"/><path d="M213 118.5l5 5 9-10"/></g></g><g font-size="56" text-anchor="middle"><text x="75" y="68">🐝</text><text x="175" y="68">🦁</text><text x="265" y="68">🐸</text></g></svg>
+<div><h2>Le jeu d'origine</h2><p>Retrouve les deux plus proches parents parmi trois organismes. %%NBE%% espèces en emojis, %%NB%% en mode Expert.</p><div class="b"><button class="go" data-j="origine">Jouer</button><button data-t="origine">Tutoriel</button></div></div></article>
+<article><svg class="art" viewBox="0 0 320 170" aria-hidden="true"><rect width="320" height="170" fill="#ffe9c9"/><g stroke-width="3" font-weight="800" font-size="15"><rect class="a r1" x="16" y="14" width="288" height="142" rx="14" fill="#fff6e6" stroke="#c9803a"/><text x="30" y="37" fill="#6b3d10">Vertébrés</text><rect class="a r2" x="102" y="46" width="196" height="100" rx="12" fill="#d9f2dd" stroke="#3c9a57"/><text x="109" y="68" font-size="14" fill="#1c5a30">Tétrapodes</text></g><g font-size="12" font-weight="800" text-anchor="middle" fill="#fff"><g class="a s1"><rect x="110" y="20" width="76" height="21" rx="10.5" fill="#8a4f14"/><text x="148" y="35">vertèbres</text></g><g class="a s2"><rect x="193" y="52" width="100" height="21" rx="10.5" fill="#1f7a3d"/><text x="243" y="67" font-size="11.2">membre chiridien</text></g></g><g font-size="50" text-anchor="middle"><text class="a h1" x="59" y="118">🦈</text><text class="a h2" x="158" y="130">🐸</text><text class="a h2" x="238" y="130">🐔</text></g></svg>
+<div><h2>PhyloEmoji DEOV</h2><p>%%NBD%% espèces, avec les groupes et les synapomorphies du cours de L1, avec les pages du polycopié et l'arbre à explorer.</p><div class="b"><button class="go" data-j="deov">Jouer</button><button data-t="deov">Tutoriel</button></div></div></article>
+<article><svg class="art" viewBox="0 0 320 170" aria-hidden="true"><rect width="320" height="170" fill="#ecdffb"/><g transform="translate(0 -9)">%%BEASTS%%</g><g class="a lo" fill="none" stroke="#6a35c9" stroke-width="4" stroke-linecap="round"><ellipse cx="62" cy="38" rx="32" ry="19" fill="#ffffff55"/><path d="M85 52l13 13" stroke-width="7"/></g><path class="a j" pathLength="1" stroke-dasharray="1" fill="none" stroke="#1f9d55" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M160 151V161H258V151"/><g font-weight="900" font-size="25" text-anchor="middle" fill="#3b2470"><text class="a p c1" x="62" y="144">0</text><text class="a p c2" x="160" y="144">1</text><text class="a p c3" x="258" y="144">1</text></g></svg>
+<div><h2>L'Atelier phylogénie</h2><p>Des exercices sans fin pour lire, coder, enraciner et construire des arbres, et réviser les théories de l'évolution.</p><div class="b"><button class="go" data-j="atelier">Jouer</button><button data-t="atelier">Tutoriel</button></div></div></article>
+</div>
+<footer><button data-avis>Donner mon avis</button>
+<details><summary>Crédits</summary>
+<p>Conçu par Pierre Kerner, Université Paris Cité / Institut Jacques Monod. Code assisté par IA (Claude, Gemini).</p>
+<p>Inspiré par <a href="https://zirk.us/@qruyant/112580021520862511">l'arbre d'emojis de Quentin Ruyant</a>, <a href="https://github.com/ghuertaramos/PlantPhylomoji">PlantPhylomoji</a>, <a href="https://github.com/Matad0n/REmojiTree">REmojiTree</a>, <a href="https://evoluscope.fr/clademoji/index.html">Cladémoji</a> et <a href="https://lifemap.cnrs.fr/">Lifemap</a>.</p>
+<p>Silhouettes : <a href="https://www.phylopic.org/">PhyloPic</a>. Leurs crédits détaillés figurent dans chaque jeu.</p><p>Emojis de secours, pour les appareils qui n'ont pas les plus récents : <a href="https://github.com/googlefonts/noto-emoji">Noto Emoji</a>, Google, licence SIL Open Font 1.1.</p></details></footer>
+</main>
+<div id="vue" hidden><nav><button id="retour">‹ Les trois jeux</button><b id="nom"></b><button id="aide">Tutoriel</button><button data-avis>Donner mon avis</button></nav><div id="cadres"></div></div>
+<dialog id="boite" class="boite" aria-labelledby="titreAvis"><button id="ferme" class="ferme" aria-label="Fermer">✕</button><h2 id="titreAvis">Donner mon avis</h2><p>Une erreur, un bug, une idée ? Tout message est utile.</p>
+<form id="form" novalidate><fieldset id="types" aria-label="Type de message"><label><input type="radio" name="type" value="avis" checked>Avis</label><label><input type="radio" name="type" value="erreur">Erreur de contenu</label><label><input type="radio" name="type" value="bug">Problème technique</label><label><input type="radio" name="type" value="idee">Suggestion</label></fieldset>
+<div><label for="message"><strong>Message</strong></label><textarea id="message" name="message" maxlength="3000"></textarea></div>
+<label id="joint"><input type="checkbox" id="joindre" checked><span>Joindre la page concernée<small id="qtxt"></small></span></label>
+<div><label for="contact"><strong>E-mail</strong> (facultatif)</label><input type="email" id="contact" name="contact" maxlength="150" autocomplete="email"><small>Seulement si tu veux une réponse. L'adresse est enregistrée avec ton message, à l'usage de l'auteur du jeu, et ne sert à rien d'autre.</small></div>
+<div class="piege" aria-hidden="true"><label>Ne pas remplir <input name="site" tabindex="-1" autocomplete="off"></label></div>
+<p id="etat" role="status" hidden></p><button class="go" id="envoi">Envoyer</button></form></dialog>
+<dialog id="coffre" class="boite" aria-labelledby="titreCoffre"><button class="ferme" id="fermeC" aria-label="Fermer">✕</button><h2 id="titreCoffre">Ma progression</h2>
+<div id="cA"><div id="cBilan"></div>
+<div id="cGarder"><h3>Sauvegarder</h3><p>Garde ce lien ou ce fichier. Il contient ta progression dans les cinq jeux au moment où tu le crées : refais-le de temps en temps.</p><div class="duo"><button class="go" id="cLien">Copier mon lien</button><button id="cFichier">Télécharger un fichier</button></div><textarea id="cTexte" readonly hidden aria-label="Lien de sauvegarde"></textarea><p><small id="cNote">Les parties en cours ne sont pas incluses. Le lien n'envoie rien : tes données sont dans l'adresse elle-même.</small></p></div>
+<h3>Reprendre une sauvegarde</h3><p><label for="cColle">Colle ton lien ou ton code</label></p><textarea id="cColle" rows="2" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea><div class="duo"><button id="cLire">Ouvrir cette sauvegarde</button><button id="cChoisir">Choisir un fichier</button></div><input type="file" id="cInput" accept=".txt,text/plain" hidden></div>
+<div id="cB" hidden><p id="cDate"></p><p><strong>Dans cette sauvegarde :</strong></p><div id="cNeuf"></div><p><strong>Sur cet appareil :</strong></p><div id="cIci"></div><p id="cAvis"></p><div class="duo"><button class="go" id="cOui">Reprendre cette sauvegarde</button><button id="cNon">Annuler</button></div></div>
+<p class="dit" id="cDit" role="status" hidden></p><div class="duo" id="cDefaire" hidden><button>Annuler et retrouver l'ancienne progression</button></div></dialog>
+%%GAMES%%
+<script>
+/* Chaque jeu est une page complète, rangée dans un bloc JSON et ouverte dans son propre cadre : leurs codes ne se mélangent pas.
+   Adresses directes : #origine, #deov, #atelier, et #deov/tutoriel pour un tutoriel. */
+const $=s=>document.querySelector(s),NOM={origine:"Le jeu d'origine",deov:'PhyloEmoji DEOV',atelier:"L'Atelier phylogénie"},F={};
+const font=$('#police').outerHTML,lire=id=>JSON.parse($('#'+id).textContent),end='</'+'script>';
+let depart={tuto:0,run:true};
+function doc(j,tuto){const th=document.documentElement.dataset.theme,t=lire('g-tuto');
+  let h=lire('g-'+j).replace('<html',th?`<html data-theme="${th}"`:'<html').replace('%%FONT%%',()=>font).replace('%%CARTE%%',()=>lire('g-carte'));
+  const pre=`<base target="_blank"><script>window.PAUSE=${!!tuto};addEventListener('message',e=>{if(e.source!==parent)return;if(e.data=='pause')PAUSE=true;if(e.data=='reprise')PAUSE=false;});`+
+   (tuto?`{let s=1;window.graine=n=>s=n;Math.random=()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}try{Storage.prototype.setItem=()=>{};Storage.prototype.getItem=()=>null}catch(e){}`:'')+end;
+  h=h.replace('<head>',()=>'<head>'+pre);
+  if(tuto)h=h.replace('</body>',()=>`<script>${t.tours};const TOUR=TOURS.${j}.steps,TOUR_AT=${depart.tuto},TOUR_RUN=${depart.run};\n${t.code}${end}</body>`);
+  return h}
+const dire=(k,m)=>F[k]?.contentWindow?.postMessage(m,'*');
+function route(){const[j,t]=location.hash.slice(1).split('/'),k=NOM[j]?j+(t?'/t':''):'';
+  $('#hub').hidden=!!k;$('#vue').hidden=!k;
+  for(const x in F){if(x.endsWith('/t')){F[x].remove();delete F[x]}else{F[x].hidden=x!=k;if(x!=k)dire(x,'pause')}}
+  document.title=k?NOM[j]+(t?' : tutoriel':''):'PhyloEmoji';if(!k)return;
+  $('#nom').textContent=NOM[j]+(t?' : tutoriel':'');$('#aide').hidden=!!t;
+  if(F[k])dire(k,'reprise');else{const f=F[k]=document.createElement('iframe');f.title=document.title;f.srcdoc=doc(j,t);$('#cadres').append(f)}depart={tuto:0,run:true}}
+const va=h=>{if(location.hash.slice(1)==h)route();else location.hash=h};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-j],[data-t]');if(b)va(b.dataset.j||b.dataset.t+'/tutoriel')});
+$('#retour').onclick=()=>va('');$('#aide').onclick=()=>va(location.hash.slice(1)+'/tutoriel');
+/* Avis : un seul formulaire pour toutes les pages, envoyé à phyloemoji-avis.php dans le même dossier. Le jeu en cours est mis en pause. */
+let page='',ouvert=0;const cle=()=>{const[j,t]=location.hash.slice(1).split('/');return NOM[j]?j+(t?'/t':''):''};
+function avis(type){const k=cle();let q='';if(!k.endsWith('/t')){dire(k,'pause');try{q=F[k]?.contentWindow.CONTEXTE?.()||''}catch(e){}}
+  page=(k?$('#nom').textContent:"Page d'accueil")+(q?' — '+q:'');$('#qtxt').textContent=page;$('#joindre').checked=true;if(type)$(`[value=${type}]`).checked=true;$('#etat').hidden=true;ouvert=Date.now();$('#boite').showModal();$('#message').focus()}
+document.addEventListener('click',e=>{if(e.target.closest('[data-avis]'))avis()});
+$('#ferme').onclick=()=>$('#boite').close();$('#boite').onclose=()=>{const k=cle();if(!k.endsWith('/t'))dire(k,'reprise')};
+const etat=(ok,t)=>{const e=$('#etat');e.hidden=false;e.className=ok?'oui':'non';e.textContent=t;e.scrollIntoView({block:'nearest'})};
+$('#form').onsubmit=async e=>{e.preventDefault();const m=$('#message'),c=$('#contact'),b=$('#envoi');
+  if(!m.value.trim()){etat(false,"Écris un message avant d'envoyer.");return m.focus()}
+  if(!c.checkValidity()){etat(false,"Vérifie l'adresse e-mail, ou laisse le champ vide.");return c.focus()}
+  const d=new URLSearchParams(new FormData(e.target));d.set('question',$('#joindre').checked?page.slice(0,790):'');b.disabled=true;b.textContent='Envoi…';
+  await new Promise(r=>setTimeout(r,Math.max(0,3200-Date.now()+ouvert)));d.set('duree',Math.floor((Date.now()-ouvert)/1000));
+  try{const r=await fetch('phyloemoji-avis.php',{method:'POST',body:d}),j=await r.json();etat(j.ok,j.message);if(j.ok)m.value=c.value=''}
+  catch(x){etat(false,'Envoi impossible pour le moment. Ton message est toujours dans le formulaire : réessaie plus tard.')}
+  b.disabled=false;b.textContent='Envoyer'};
+addEventListener('message',e=>{const k=Object.keys(F).find(x=>F[x].contentWindow===e.source);if(k&&e.data?.avis)return avis('erreur');if(!k?.endsWith('/t'))return;const j=k.slice(0,-2);
+  if(e.data=='jouer')va(j);else if(e.data=='accueil')va('');else if(e.data&&Number.isInteger(e.data.tuto)){depart=e.data;route()}});
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
