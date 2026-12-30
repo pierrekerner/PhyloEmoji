@@ -1,0 +1,20 @@
+S|Struwe L. (2016), Field identification of the 50 most common plant families in temperate regions, Rutgers University|https://plants.sdsu.edu/plantsystematics/studentresources/Struwe_50MajorTempPlantFamilies2016.pdf|Caractères de reconnaissance des familles. L'autrice précise qu'il s'agit des caractères les plus fréquents.
+J|Judd W. S. et Olmstead R. G. (2004), A survey of tricolpate (eudicot) phylogenetic relationships, American Journal of Botany 91 : 1627-1644|https://courses.botany.wisc.edu/botany_940/05Frontiers/papers/12Judd.pdf|Synapomorphies proposées chez les eudicotylédones. J'ai lu environ 70 % du texte.
+W|Willner W., Hülber K. et Fischer M. A. (2014), Return of the grades, Preslia 86, annexe tirée du site APweb (version 12)|https://preslia.cz/appendix/file?id=137|Apomorphies par nœud, d'après Stevens.
+AP|Stevens P. F. (2001 et suiv.), Angiosperm Phylogeny Website, page Rosales|https://www.mobot.org/MOBOT/research/APweb/orders/rosalesweb.htm|Page lue jusqu'aux rosacées seulement.
+P|Pryer K. M. et al. (2004), Phylogeny and evolution of ferns, American Journal of Botany 91 : 1582-1598|https://courses.botany.wisc.edu/botany_940/05Frontiers/papers/9Pryer.pdf|Article lu (recherche ciblée). Tissu conducteur particulier des monilophytes, à l'origine de leur nom.
+P1|Pryer K. M. et al. (2001), Horsetails and ferns are a monophyletic group, Nature 409 : 618-622|https://www.nature.com/articles/35054555|Article lu (recherche ciblée).
+C|Cole T. C. H. et Hilger H. H. (2020), poster de phylogénie des plantes terrestres, Freie Universität Berlin|https://userpage.fu-berlin.de/hahilger/poster/EMB/EMB-E-V1.pdf|Attribution des caractères aux nœuds déduite du texte extrait : à contrôler sur l'image du poster.
+D|Hermsen E. J. (2020), Digital Encyclopedia of Ancient Life, origine des plantes terrestres|https://www.digitalatlasofancientlife.org/learn/embryophytes/land-plant-origins/|
+T|Chapitre sur les plantes terrestres (embryophytes), Oxford Academic|https://academic.oup.com/book/53287/chapter/422018424|Résumé seulement.
+KE|McNeal J., cours Nonvascular Plants, Kennesaw State University|https://facultyweb.kennesaw.edu/jmcneal7/courses/biology-4322/nonvascular.php|L'absence de vaisseaux comme état ancestral. Lu par extrait.
+R|Renzaglia K. S., Villarreal J. C. et Garbary D. J. (2018), Morphology supports the setaphyte hypothesis|https://villarreal-lab.ibis.ulaval.ca/wp-content/uploads/sites/6/2019/03/Setaphytes2018RenzagliaVillarrealGarbary.pdf|Lu par extrait.
+SO|Document « Angiosperms », qui cite Judd, Soltis et al.|https://www.scribd.com/document/319538094/Angiosperms|Lu par extrait. Copie non officielle : source à remplacer si possible.
+U|Cours BIS 1C, chapitre 25, University of California Davis|https://labs.plb.ucdavis.edu/courses/bis/1c/text/Chapter25nf.pdf|Lu par extrait.
+B|Cours IB168, Lab 21, University of California Berkeley|https://ib.berkeley.edu/courses/ib168/LabHandouts/Lab21Handout.pdf|Palmiers, zingibérales et broméliacées. Lu par extrait.
+PZ|Article en accès libre sur l'androcée des Zingibérales, PMC7285767|https://pmc.ncbi.nlm.nih.gov/articles/PMC7285767|Lu par extrait.
+FZ|Description des Zingiberaceae, portail SEINet (Arizona State University)|https://biokic4.rc.asu.edu/sandbox/dev/taxa/index.php?tid=16677|Lu par extrait.
+V|Clés des graminées, Royal Botanic Gardens Victoria (KeyBase)|https://keybase.rbg.vic.gov.au/keys/export/12324?format=txt|Panicoïdées et andropogonées. Lu par extrait.
+PO|Article en accès libre sur les inflorescences des graminées, PMC3721031|https://pmc.ncbi.nlm.nih.gov/articles/PMC3721031|Lu par extrait.
+DL|Watson L. et Dallwitz M. J., The Families of Flowering Plants, Papilionaceae|https://www.delta-intkey.com/angio/www/papilion.htm|Lu par extrait.
+TB|Tela Botanica (2023), Livret-jeu Sauvages|https://tela-botanica.org/wp-content/uploads/2023/04/Livret-jeu-Sauvages_2023.pdf|Latex des astéracées à fleurs ligulées. Lu par extrait.

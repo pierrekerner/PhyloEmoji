@@ -1,0 +1,392 @@
+PL|Polycopié du cours DEOV (2026)||Synapomorphies données par le poly.
+FU|Article de synthèse sur les champignons, PMC11687545 et PMC11687519|https://pmc.ncbi.nlm.nih.gov/articles/PMC11687545|Lu par extrait.
+AB|Palmer A. R. (2017), Zoology 250, arbre des mollusques, University of Alberta|https://grad.biology.ualberta.ca/zool250.hp/Clades/clade08-Mollusca.htm|Lu par extraits.
+EC|Palmer A. R. (2017), Zoology 250, arbre des échinodermes, University of Alberta|https://grad.biology.ualberta.ca/zool250.hp/Clades/clade14-Echino.htm|D'après Brusca et al. (2016) et Ruppert et al. (2004).
+KU|Treatise Online, University of Kansas, morphologie des décapodes|https://journals.ku.edu/treatiseonline/article/download/22462/20286/72002|Lu par extrait.
+MJ|Chapitre Decapoda, Johns Hopkins (Project MUSE)|https://muse.jhu.edu/books/9781421411989/9781421411989-50.pdf|Lu par extrait.
+DX|Analyse phylogénétique des décapodes, copie Natural History Museum of Los Angeles County|https://research.nhm.org/pdfs/15530/15530.pdf|Lu par extrait.
+WH|Wheeler W. C. et al. (2001), The phylogeny of the extant hexapod orders, Cladistics 17|https://doi.org/10.1111/j.1096-0031.2001.tb00115.x|Article lu (recherche ciblée). Liste des caractères par ordre.
+CO|Clé des ordres d'hexapodes, Cornell University|https://dlc.cce.cornell.edu/pluginfile.php/376980/mod_resource/content/1/Dichotomous%20Key%20to%20the%20Orders%20of%20Hexapods.pdf|Lu par extrait.
+CI|Common Insect Orders, Cornell University|https://dlc.cce.cornell.edu/pluginfile.php/376974/mod_resource/content/1/Common%20Insect%20Orders.pdf|Lu par extrait.
+IN|Characteristics of Adults in the Insect Orders, Penn State|https://courses.worldcampus.psu.edu/welcome/ent317/corefiles/links/orders.html|Lu par extrait.
+NE|Insect Orders, University of Nebraska-Lincoln|https://entomology.unl.edu/sites/unl.edu.ianr.casnr.entomology/files/media/file/Insect-Orders.pdf|Lu par extrait.
+UF|Order characters, University of Florida|https://entnemdept.ufl.edu/baldwin/webbugs/3005_5006/lab/Docs/order%20characters.pdf|Lu par extrait.
+MC|Article en accès libre sur les holométaboles, PMC10970979|https://pmc.ncbi.nlm.nih.gov/articles/PMC10970979/|Composition des groupes et débats. Lu par extrait.
+NH|Synapomorphies of vertebrate groups, support de cours, National Chung Hsing University (2018)|https://lms.nchu.edu.tw/sysdata/doc/7/7654efa6e4263890/pdf.pdf|Auteur non indiqué : source à remplacer si possible.
+UC|UCMP Berkeley, Archosauria|https://ucmp.berkeley.edu/taxa/verts/archosaurs/archosauria.php|Lu par extrait.
+UC1|UCMP Berkeley, Dinosauria: Morphology|https://ucmp.berkeley.edu/diapsids/dinomm.html|Lu par extrait.
+UC2|UCMP Berkeley, Chondrichthyes: Systematics|https://ucmp.berkeley.edu/vertebrates/basalfish/chondrosy.html|Lu par extrait.
+WE|Wikipedia (en), Elasmobranchii|https://en.wikipedia.org/wiki/Elasmobranchii|Lu par extrait. Source secondaire.
+RA|Phylogénie des raies d'après la morphologie, PCOM|https://researchprofiles.library.pcom.edu/ws/portalfiles/portal/39800036/The+Phylogeny+of+Rays+and+Skates+%28Chondrichthyes%3A+Elasmobranchii%29.pdf|Lu par extrait.
+RB|Article en accès libre sur les batomorphes, PMC7612883|https://pmc.ncbi.nlm.nih.gov/articles/PMC7612883|Lu par extrait.
+AC|Article sur les acanthomorphes, Frontiers in Ecology and Evolution (2016)|https://www.frontiersin.org/articles/10.3389/fevo.2016.00129/endnote|Résumé seulement.
+OC|Support de cours sur les amphibiens, Universitas Indonesia|https://ocw.ui.ac.id/mod/resource/view.php?id=12662|Lu par extrait.
+UL|Squamata, University College London|https://www.ucl.ac.uk/museums-static/obl4he/vertebratediversity/squamata.html|Lu par extrait.
+HO|Holtz T., cladogrammes des dinosaures, GEOL 104, University of Maryland|https://www.geol.umd.edu/~tholtz/G104/handouts/cladocombine.pdf|Lu par extrait.
+EV|Document « Evolution of Birds, step by step »|https://docs.google.com/document/d/1FWYKUv_2yQpY2JVdmcL-MuW1BhJAIfSZ/export?format=pdf|Auteur non identifié : source faible, à remplacer.
+BI|Longevity Records, notice sur les oiseaux, Institut Max-Planck de démographie|https://demogr.mpg.de/longevityrecords/0301.htm|Lu par extrait.
+CE|Ouellet H., Bird Classification and Evolution, L'Encyclopédie canadienne|https://thecanadianencyclopedia.ca/en/article/bird-classification-and-evolution|Caractères par ordre. Classification antérieure aux études génomiques.
+WA|Mammalian clades, University of Western Australia (2013)|https://www.uwa.edu.au/study/-/media/Faculties/Science/Docs/Mammalian-clades.pdf|Lu par extrait.
+UT|Artiodactyla, University of Texas at El Paso|https://www.utep.edu/leb/pleistnm/taxaMamm/artiodactyla.htm|Lu par extrait. La double poulie ne vaut que pour les pattes : l'extension aux cétacés vient de mes connaissances.
+UT2|Carnivora, University of Texas at El Paso|https://www.utep.edu/LEB/PleistNM/taxaMamm/Carnivora.htm|Lu par extrait.
+AD|Artiodactyla, Animal Diversity Web, University of Michigan|https://animaldiversity.org/accounts/Artiodactyla|Lu par extrait.
+AP2|Primates, Animal Diversity Web, University of Michigan|https://animaldiversity.org/accounts/Primates|Lu par extrait.
+ZI|Article sur la phylogénie des ruminants, Zitteliana B 32 (2014)|https://epub.ub.uni-muenchen.de/22383/1/zitteliana_2014_b32_02.pdf|Lu par extrait.
+DA|Davis E. B., Brakora K. A. et Lee A. H. (2011), Evolution of ruminant headgear, PMC3151718|https://pmc.ncbi.nlm.nih.gov/articles/PMC3151718|Résumé et introduction.
+UW|Order Cetacea, cours de mammalogie, University of Maryland|https://science.umd.edu/classroom/bsci338m/Lectures/Whales.html|Lu par extrait.
+UK|Order Pholidota et carnivores, cours de mammalogie, University of Maryland|https://science.umd.edu/classroom/bsci338m/Lectures/Carvivores.html|Lu par extrait.
+TO|Cetacea, Tree of Life Web Project|https://tolweb.org/Cetacea|Lu par extrait.
+FA|FAO, guide d'identification des mammifères marins|https://www.fao.org/docrep/pdf/009/t0725e/t0725e10.pdf|Lu par extrait.
+WF|Wikipedia (en), Ferae|https://en.wikipedia.org/wiki/Ferae|Lu par extrait. Source secondaire.
+MU|The Carnassial Pair as a Synapomorphy, Memorial University of Newfoundland|https://mun.ca/biology/scarr/Carnassial_pair_synapomorphy.html|Lu par extrait.
+WC|Wikipedia (en), Caniformia|https://en.wikipedia.org/wiki/Caniformia|Lu par extrait. Source secondaire.
+MG|The osteology of Rhombomylus (2003), Bulletin of the American Museum of Natural History 275|https://doi.org/10.1206/0003-0090(2003)275%3C0001:TOORMG%3E2.0.CO;2|Résumé seulement.
+BR|Living primates, Bryn Mawr College (2022)|https://moodle.brynmawr.edu/pluginfile.php/264251/mod_resource/content/0/Lec%207%20Living%20primates.pdf|Lu par extrait.
+PE|Fiche sur la classification des primates, Pearson|https://www.pearson.com/channels/anp/study-guides/primate-classification-and-strepsirrhini-characteristics|Lu par extrait. Source secondaire.
+LS|Primate Classification, SUNY (Lumen Learning)|https://courses.lumenlearning.com/suny-history-of-our-tribe/?p=45|Lu par extrait.
+AL|Adl S. M. et al. (2012), The revised classification of eukaryotes, PMC3483872|https://pmc.ncbi.nlm.nih.gov/articles/PMC3483872|Résumé et introduction.
+WL|Wikipedia (en), Alveolata|https://en.wikipedia.org/wiki/Alveolate|Lu par extrait. Source secondaire.
+PR|Palmer A. R. (2017), Zoology 250, arbre des protistes, University of Alberta|https://www.biology.ualberta.ca/courses.hp/zool250/Clades/clade01-Protista.htm|Lu par extrait.
+LU|Chromalveolata, Lumen Learning|https://courses.lumenlearning.com/wm-biology2/chapter/chromalveolata/|Lu par extrait.
+SP|Notice Stramenopile, EPFL Graph Search|https://graphsearch.epfl.ch/en/concept/922392/concepts?page=2|Texte tiré de Wikipedia. Source secondaire.
+zHA|Beyond pine cones : an introduction to gymnosperms (2013), Arnold Arboretum, Harvard, vol. 70, n° 4|https://arboretum.harvard.edu/wp-content/uploads/2020/08/2013-70-4-beyond-pine-cones-an-introduction-to-gymnosperms.pdf|Lu par extrait.
+zIR|Séquence complète du plaste du pois chiche, PMC2586962|https://pmc.ncbi.nlm.nih.gov/articles/PMC2586962|Lu par extrait.
+zI2|The chicken or the egg ? Plastome evolution and an independent loss of the inverted repeat in papilionoid legumes, Plant J. 107 : 861-875 (2021)|https://pubmed.ncbi.nlm.nih.gov/34021942/|Lu par extrait. Perte indépendante hors du clade.
+zI3|Lost and Found : Return of the Inverted Repeat in the Legume Clade Defined by Its Absence, Genome Biol Evol 11 : 1321-1333 (2019)|https://pubmed.ncbi.nlm.nih.gov/31046101/|Lu par extrait. Répétition réapparue chez Medicago minima.
+zPB|Bacterial diversity and major groups, fiche de révision Pearson|https://www.pearson.com/channels/microbiology/study-guides/bacterial-diversity-and-major-groups-structure-function|Lu par extrait. Fiche de cours, source secondaire.
+zOS|OpenStax, Microbiology, chapitre 4.3|https://openstax.org/books/microbiology/pages/4-3-nonproteobacteria-gram-negative-bacteria-and-phototrophic-bacteria|Lu par extrait.
+zLR|Rhizaria, Lumen Learning|https://courses.lumenlearning.com/wm-biology2/chapter/rhizaria/|Lu par extrait.
+zSL|College Biology 2 Lab, Salt Lake Community College|https://slcc.pressbooks.pub/collegebiology2lab/?p=158|Lu par extrait.
+zEO|Encyclopedia of Life, notice des ascomycètes|https://media.eol.org/pages/5577/articles|Lu par extrait.
+zMO|Moore D., 21st Century Guidebook to Fungi, section 3.7|https://www.davidmoore.org.uk/21st_Century_Guidebook_to_Fungi_PLATINUM/Ch03_07.htm|Lu par extrait.
+zMY|The Fifth Kingdom, chapitre 4b, mycolog.com|https://mycolog.com/chapter4b.html|Lu par extrait. Pézizales placées dans les « discomycètes operculés ».
+zGM|Wikipedia (en), Glossary of mycology|https://en.wikipedia.org/wiki/Glossary_of_mycology|Lu par extrait. Source secondaire.
+zLC|Classes in the Phylum Cnidaria, Lumen Learning|https://courses.lumenlearning.com/atd-herkimer-biologyfundamentals1/chapter/classes-in-the-phylum-cnidaria/|Lu par extrait.
+zMQ|Marques A. C. et Collins A. G. (2004), Cladistic analysis of Medusozoa and cnidarian evolution, Invertebrate Biology 123 : 23-42|https://repository.si.edu/bitstream/handle/10088/21595/iz_Marques_Collins_IB2004.pdf|Lu par extrait. Donne la méduse comme synapomorphie des médusozoaires.
+zP9|Palmer A. R., Zoology 250, cours 9, University of Alberta|https://grad.biology.ualberta.ca/zool250.hp/LecOutl-00/LecOutl/outl09.htm|Lu par extrait.
+zP2|Palmer A. R. (2017), Zoology 250, cours 21, University of Alberta|https://grad.biology.ualberta.ca/zool250.hp/LecOutl/outl21.htm|Lu par extrait.
+zPA|Palmer A. R. (2017), Zoology 250, arbre des arthropodes, University of Alberta|https://grad.biology.ualberta.ca/zool250.hp/Clades/clade10-Arthropoda.htm|Lu par extrait. Le tronc à segments semblables y est noté comme état ancien.
+zUC|UCMP Berkeley, Cephalopoda : Morphology|https://ucmp.berkeley.edu/mollusca/mollusca/cephalopoda/cephalopodamm.html|Lu par extrait.
+zU2|UCMP Berkeley, Mollusca, Cephalopoda (suite)|https://ucmp.berkeley.edu/taxa/inverts/mollusca/cephalopoda2.php|Lu par extrait.
+zSV|Savalli U., BIO 385 Invertebrate Zoology, Cephalopoda|https://savalli.us/BIO385/Diversity/10.Cephalopoda.html|Lu par extrait.
+zNA|Marine Lobsters of the World, Infraorder Astacidea, Naturalis|https://marine-lobsters.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=27840|Lu par extrait.
+zBX|Traité ancien sur les crustacés, numérisé par le Natural History Museum de Los Angeles|https://isopods.nhm.org/pdfs/3190/3190-002.pdf|Lu par extrait. Auteur et date non visibles dans l'extrait lu.
+zNC|General Entomology, Holometabola, NC State University|https://genent.cals.ncsu.edu/bug-bytes/holometabola/|Lu par extrait.
+zNE|Order Hymenoptera, University of Nebraska-Lincoln|https://entomology.unl.edu/order-hymenoptera-ants-bees-and-wasps|Lu par extrait.
+zNY|General Entomology, Hymenoptera, NC State University|https://genent.cals.ncsu.edu/insect-identification/hymenoptera|Lu par extrait.
+zCY|Morphological variation in the Weberian apparatus of Cypriniformes, J. Morphol. 268 : 739-757 (2007)|https://pubmed.ncbi.nlm.nih.gov/17591731/|Lu par extrait.
+zWB|Origin, Evolution and Homologies of the Weberian Apparatus, Int. J. Morphol. 27 : 333-354 (2009)|https://doi.org/10.4067/S0717-95022009000200008|Lu par extrait.
+zLT|Classes of Reptiles, Lumen Learning|https://courses.lumenlearning.com/wm-biology2/chapter/classes-of-reptiles/|Lu par extrait.
+zPS|PBS Nature, Snakes|https://www.pbs.org/wnet/nature/group/amphibians-reptiles/snake|Lu par extrait.
+zGU|Cours d'herpétologie, George Mason University, Snakes|https://mason.gmu.edu/~alaemmer/herp/snakes.pdf|Lu par extrait.
+zBM|BMC Evolutionary Biology (2020), s12862-020-01645-0, figure 1|https://bmcevolbiol.biomedcentral.com/articles/10.1186/s12862-020-01645-0/figures/1|Lu par extrait.
+zEB|Turtles and tortoises, EBSCO Research Starters|https://ebsco.com/research-starters/zoology/turtles-and-tortoises|Lu par extrait.
+zWT|Wikipedia (en), Turtle|https://en.wikipedia.org/wiki/Turtle|Lu par extrait. Source secondaire.
+zUT|UCMP Berkeley, Testudines : More on Morphology|https://ucmp.berkeley.edu/anapsids/testudines/testudinesmm.html|Lu par extrait.
+zEZ|Ezcurra M. D. et al., Enigmatic dinosaur precursors bridge the gap to the origin of Pterosauria, dépôt d'Oxford|https://ora.ox.ac.uk/objects/uuid:068369bf-97e3-4051-8165-10b7f325e117/files/sp8418n627|Lu par extrait.
+zH1|Holtz T., GEOL 104, fiche de révision, University of Maryland|https://www.geol.umd.edu/~tholtz/G104/handouts/104xm133rv.pdf|Lu par extrait.
+zH2|Holtz T., GEOL 104, cladogramme des saurischiens, University of Maryland|https://www.geol.umd.edu/~tholtz/G104/handouts/104Saurischia.pdf|Lu par extrait.
+zUM|BSCI 338M, Monotremes and marsupials, University of Maryland|https://www.life.umd.edu/classroom/bsci338m/Lectures/Monotremes.html|Lu par extrait.
+zPM|Phylogénie des marsupiaux, PMC4349131|https://pmc.ncbi.nlm.nih.gov/articles/PMC4349131|Lu par extrait. Son arbre préféré inclut les Microbiotheriidae parmi les marsupiaux américains.
+zAD|Animal Diversity Web, Diprotodontia|https://animaldiversity.org/accounts/Diprotodontia|Lu par extrait.
+zSY|Étude de la syndactylie des marsupiaux, PMC2430710|https://pmc.ncbi.nlm.nih.gov/articles/PMC2430710|Lu par extrait.
+zAM|Animal Diversity Web, Metatheria|https://animaldiversity.org/accounts/metatheria|Lu par extrait. Déduit par élimination : les dasyuromorphes ne sont cités ni parmi les diprotodontes ni parmi les orteils soudés.
+zUS|BSCI 338M, Subungulates, University of Maryland|https://science.umd.edu/classroom/bsci338m/Lectures/Subungulates.html|Lu par extrait.
+zEV|EvoDevo (2018), s13227-018-0103-4, tableau 1|https://evodevojournal.biomedcentral.com/articles/10.1186/s13227-018-0103-4/tables/1|Lu par extrait.
+zAT|Animal Diversity Web, Tubulidentata|https://animaldiversity.org/accounts/Tubulidentata/|Lu par extrait.
+zUA|BSCI 338M, Afrotheria, University of Maryland|https://science.umd.edu/classroom/bsci338m/Lectures/Afrotheria.html|Lu par extrait.
+zAX|Myers P. (2000), Cingulata, Animal Diversity Web|https://animaldiversity.org/accounts/Cingulata/|Lu par extrait.
+zEP|EPFL Graph Search, notices de mammifères|https://graphsearch.epfl.ch/en/concept/45511/concepts|Lu par extrait. Texte tiré de Wikipedia. Source secondaire.
+zUO|Clé des ordres de mammifères, University of Texas at El Paso|https://utep.edu/leb/keys/orderskey.htm|Lu par extrait. Clé régionale.
+zWP|Wikipedia (en), Perissodactyla|https://en.wikipedia.org/wiki/Perissodactyla|Lu par extrait. Source secondaire.
+zGB|GBIF, notice Carnivora|https://www.gbif.org/species/113679978|Lu par extrait. Texte tiré de Wikipedia. Source secondaire.
+zOU|Studying mammals : meat eaters, The Open University|https://www.open.edu/openlearn/nature-environment/natural-history/studying-mammals-meat-eaters/content-section-2.2|Lu par extrait.
+zMN|The Evolution of Primates, University of Minnesota|https://pressbooks.umn.edu/introbio/chapter/humansevolution/|Lu par extrait.
+zME|Meredith R. W. et al. (2014), Science 346 : 1254390|https://doi.org/10.1126/science.1254390|L'ancêtre commun des oiseaux actuels n'avait plus de dents minéralisées.yUG|UCMP Berkeley, Ginkgoales : More on Morphology|https://ucmp.berkeley.edu/seedplants/ginkgoales/ginkgomm.html|Lu par extrait.
+yLG|Gymnosperms, Lumen Learning|https://courses.lumenlearning.com/odessa-biology2/chapter/gymnosperms/|Lu par extrait.
+yVT|PBIO 108, Lab 10 (2023), University of Vermont|https://www.uvm.edu/~cparis/PBIO108/PBIO108Labs/PBIO_108_Lab_10_2023.pdf|Lu par extrait.
+yFN|Notice Phoenix, portail SEINet, Arizona State University|https://biokic4.rc.asu.edu/sandbox/dev/taxa/index.php?taxon=5113|Lu par extrait.
+yEA|Plant encyclopedia, Phoenix, Earth.com|https://www.earth.com/plant-encyclopedia/Angiosperms/Arecaceae/phoenix/en/|Lu par extrait. Source secondaire.
+yTR|Form follows function in Triticeae inflorescences, PMC10165339|https://pmc.ncbi.nlm.nih.gov/articles/PMC10165339|Lu par extrait.
+yMV|Classification : Malvatheca, malvaceae.info|https://malvaceae.info/Classification/Malvatheca.html|Lu par extrait. Signale des ambiguïtés.
+yJU|Article de 1997 sur les Malvales, déposé à l'University of Vermont (judd1997)|https://www.uvm.edu/~dbarring/241/241_PUBS/judd1997.pdf|Lu par extrait.
+yUB|BIOL 343, Solanaceae, University of British Columbia|https://blogs.ubc.ca/biol343/solanaceae|Lu par extrait. Le cône d'anthères y est décrit pour beaucoup de solanacées, à propos de Solanum.
+yPK|Monograph of wild and cultivated chili peppers (Capsicum L., Solanaceae), PhytoKeys 200 : 1-423 (2022)|https://pmc.ncbi.nlm.nih.gov/articles/PMC9881532|Lu par extrait.
+yUT|Article sur des Capsicum et Solanum de Bolivie, University of Utah|https://collections.lib.utah.edu/dl_files/fe/08/fe088457adbe203585248243c71b313b05558a99.pdf|Lu par extrait.
+yIB|Glossaire des fruits, ibiblio botnet|https://www.ibiblio.org/botnet/glossary/a_xi.html|Lu par extrait. Prunus y sert d'exemple de drupe.
+yNS|Flore de Nouvelle-Écosse, Cannabaceae|https://ojs.library.dal.ca/NSM/article/view/5326/4811|Lu par extrait. Au sens étroit : chanvre et houblon.
+ySA|Brodie, Kellermann et Lang, Flora of South Australia, Cannabaceae|https://data.environment.sa.gov.au/Content/Publications/FSA_Cannabaceae_01.pdf|Lu par extrait. Au sens large, avec le micocoulier.
+yEN|Fern, Encyclopedia.com|https://encyclopedia.com/plants-and-animals/plants/plants/fern|Lu par extrait. Source secondaire.
+yPE|Fern Structures and Reproduction, University of Pennsylvania|https://www.sas.upenn.edu/~joyellen/fernreproduction.html|Lu par extrait.
+yHO|Hochberg R. et al., When heads are not homologous : the coronae of larval and adult collothecid rotifers|https://par.nsf.gov/servlets/purl/10214611|Lu par extrait.
+ySC|Scholtz C. H. (1990), Phylogenetic trends in the Scarabaeoidea (Coleoptera)|https://zin.ru/ANIMALIA/coleoptera/pdf/scholtz_1990_phylogenetic_trends_scarabaeoidea.pdf|Article lu (recherche ciblée).
+ySZ|The ptilinal armature of flies (Diptera, Schizophora), Canadian Journal of Zoology 31 : 263-299 (1953)|https://doi.org/10.1139/z53-022|Lu par extrait.
+yPT|Wikipedia (en), Schizophora|https://en.wikipedia.org/wiki/Schizophora|Lu par extrait. Source secondaire.
+yAR|A Brief History of a Gordian Knot in Metazoan Phylogeny, revue Diversity|https://dx.doi.org/10.3390/d13110568|Lu par extrait.
+yPS|Phylogénie des pseudoscorpions, PMC8136511|https://pmc.ncbi.nlm.nih.gov/articles/PMC8136511|Lu par extrait.
+yNH|NatureWorks, Cypriniformes, NHPBS|https://natureworks.nhpbs.org/kingdom/cypriniformes/|Lu par extrait.
+yEY|Osteichthyes, Encyclopedia.com|https://www.encyclopedia.com/plants-and-animals/animals/vertebrate-zoology/osteichthyes|Lu par extrait. Source secondaire.
+yWC|Wikipedia (en), Cyclostomi|https://en.wikipedia.org/wiki/Cyclostomi|Lu par extrait. Source secondaire.
+yWA|Wikipedia (en), Agnatha|https://en.wikipedia.org/wiki/Agnatha|Lu par extrait. Source secondaire.
+yGK|Origines multiples des coussinets adhésifs des geckos, PMC3384654|https://pmc.ncbi.nlm.nih.gov/articles/PMC3384654|Lu par extrait. Environ 60 % des espèces ont ces coussinets.
+yWG|Wikipedia (en), Gecko|https://en.wikipedia.org/wiki/Gecko|Lu par extrait. Source secondaire.
+yES|Squamata, Encyclopedia.com|https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/squamata-lizards-and-snakes|Lu par extrait. Source secondaire.
+yAU|Article sur le palais des oiseaux, The Auk 65 (4) : 520-549|https://sora.unm.edu/sites/default/files/journals/auk/v065n04/p0520-p0549.pdf|Lu par extrait. Présente cette distinction avec réserve.
+yWB|Wikipedia (en), Beak|https://en.wikipedia.org/wiki/Beak|Lu par extrait. Source secondaire.
+yAS|Animal Diversity Web, Suidae|https://animaldiversity.org/accounts/suidae/|Lu par extrait.
+yBK|ESPM 186, notes sur les ongulés, UC Berkeley|https://nature.berkeley.edu/classes/espm-186/Unit_I_(cont)_files/ungulate%20notes.pdf|Lu par extrait.
+yAM|Animal Diversity Web, Monodontidae|https://animaldiversity.org/accounts/Monodontidae/|Lu par extrait.
+yAH|Animal Diversity Web, Rhinocerotidae|https://animaldiversity.org/accounts/Rhinocerotidae/|Lu par extrait.
+yAV|Animal Diversity Web, Viverridae|https://animaldiversity.org/accounts/viverridae/|Lu par extrait.
+yAT|Animal Diversity Web, Mustelidae|https://animaldiversity.org/accounts/Mustelidae|Lu par extrait.
+yAC|Animal Diversity Web, Canidae|https://animaldiversity.org/accounts/canidae/|Lu par extrait.
+yEM|Primate taxonomy, Emory University|https://www.emory.edu/LIVING_LINKS/pdfs/primate_taxonomy|Lu par extrait.
+yAO|Animal Diversity Web, Hominidae|https://animaldiversity.org/accounts/Hominidae/|Lu par extrait.
+yAN|Animal Diversity Web, Murinae|https://animaldiversity.org/accounts/murinae/|Lu par extrait. Trois rangées chez la plupart des murinés.
+yWM|Wikipedia (en), Murinae|https://en.wikipedia.org/wiki/Murinae|Lu par extrait. Source secondaire.
+yAU2|Animal Diversity Web, Muridae|https://animaldiversity.org/accounts/muridae/|Lu par extrait.
+yWR|Wikipedia (en), Muroid molar|https://en.wikipedia.org/wiki/Muroid_molar|Lu par extrait. Source secondaire.
+xTW|McCourt R. M. et al., Green plants, Tree of Life Web Project|https://tolweb.org/Green_plants|Lu par extrait.
+xCP|Phycology, chapitre Chlorophyta, Cambridge University Press|https://www.cambridge.org/highereducation/books/phycology/9DF8F636A0D4B28E74F6CC7A05C407DF/chlorophyta/5D438D2AA6C763806B876D804C511A0E|Lu par extrait.
+xLA|Notice Lathyrus, Plazi|https://publication.plazi.org/GgServer/html/03B0402CFF5FE3F4F777FE6CDD6DFB87|Lu par extrait.
+xVI|Révision du genre Vicia, Notes from the Royal Botanic Garden Edinburgh|https://journals.rbge.org.uk/notes/article/download/3040/2860/13028|Lu par extrait. Vrille ou simple pointe selon les espèces.
+xSH|Phylogénie de la tribu Fabeae, PMC3547781|https://pmc.ncbi.nlm.nih.gov/articles/PMC3547781|Lu par extrait. Le pois s'y place parmi les Lathyrus, et la lentille parmi les Vicia.
+xNY|Acevedo-Rodríguez P. (2005), Vines and climbing plants of Puerto Rico, notice Phaseolus|https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=56087|Lu par extrait.
+xSI|Lianes de la famille des Fabaceae, Smithsonian|https://naturalhistory.si.edu/sites/default/files/media/file/fabaceae.pdf|Lu par extrait.
+xWP|Wikipedia (en), Phaseoleae|https://en.wikipedia.org/wiki/Phaseoleae|Lu par extrait. Source secondaire.
+xFB|Florabase, Cucumis, Western Australian Herbarium|https://florabase.dbca.wa.gov.au/browse/profile/22532|Lu par extrait.
+xTA|Morris D. I. (2009), Cucurbitaceae, Flora of Tasmania Online|https://flora.tmag.tas.gov.au/vascular-families/cucurbitaceae|Lu par extrait.
+xNZ|Flora of New Zealand, volume IV (1988), Brassica|https://floraseries.landcareresearch.co.nz/taxa/8e68bd3f-7051-4b03-b8c0-20f89d48e2e1|Lu par extrait.
+xVF|Entwisle T. J. (1996), Brassicaceae, Flora of Victoria|https://vicflora.rbg.vic.gov.au/flora/taxon/3dc55628-7595-47c0-8496-617b45a5e116|Lu par extrait.
+xWC|World Flora Online, Chenopodium|https://worldfloraonline.org/taxon/wfo-4000007814|Lu par extrait. Décrit le genre, pas toute la sous-famille.
+xLT|General Biology, Fungi, LibreTexts|https://bio.libretexts.org/Courses/CT_State_Northwestern/General_Biology_I_and_II/05%3A_Unit_V-_Biological_Diversity/5.05%3A_Fungi|Lu par extrait.
+xAD|Glossary of Mycological Terms, University of Adelaide|https://mycology.adelaide.edu.au/glossary|Lu par extrait.
+xAG|Article de synthèse sur les Agaricomycetes, PMC5220184|https://pmc.ncbi.nlm.nih.gov/articles/PMC5220184|Lu par extrait.
+xCO|Coleman G. A. et al. (2021), A rooted phylogeny resolves early bacterial evolution, Science|https://doi.org/10.1126/science.abe0511|Résumé lu (PubMed).
+xWS|molluscs.at, Snails and Slugs, introduction|https://molluscs.at/gastropoda/introduction.html|Lu par extrait. Deux paires de tentacules rétractables, yeux au bout de la paire du haut.
+xES|Pulmonata, Encyclopedia.com|https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/pulmonata-lung-bearing-snails-and-slugs|Lu par extrait. Source secondaire.
+xEU|Wikipedia (en), Eupulmonata|https://en.wikipedia.org/wiki/Eupulmonata|Lu par extrait. Source secondaire.
+xLO|Article sur la place des termites parmi les blattes, PMC2464702|https://pmc.ncbi.nlm.nih.gov/articles/PMC2464702|Lu par extrait.
+xMD|Nalepa C. A. et Lenz M., The ootheca of Mastotermes darwiniensis, PMC1690738|https://pmc.ncbi.nlm.nih.gov/articles/PMC1690738|Lu par extrait.
+xUB|Rôle du gène Ubx dans la corbeille à pollen, PMC3917345|https://pmc.ncbi.nlm.nih.gov/articles/PMC3917345|Lu par extrait.
+xSV|Savalli U., BIO 370, Chondrichthyes|https://savalli.us/BIO370/Diversity/03.Chondrichthyes.html|Lu par extrait.
+xPS|PBS Nature, Shark|https://www.pbs.org/wnet/nature/group/fish/shark/page/3|Lu par extrait.
+xBU|Family Salmonidae, Burke Museum|https://www.burkemuseum.org/static/FishKey/salmon.html|Lu par extrait.
+xEN|Salmoniformes, Encyclopedia.com|https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/salmoniformes-salmons|Lu par extrait. Source secondaire. Y voit un caractère primitif.
+xWL|Wikipedia (en), Lungfish|https://en.wikipedia.org/wiki/Lungfish|Lu par extrait. Source secondaire.
+xXU|Homologie de l'os semi-lunaire du poignet, Scientific Reports, srep06042|https://link.springer.com/10.1038/srep06042|Lu par extrait.
+xSU|Sullivan C. et al., The asymmetry of the carpal joint and the evolution of wing folding in maniraptoran theropod dinosaurs, PMC2880093|https://pmc.ncbi.nlm.nih.gov/articles/PMC2880093|Lu par extrait.
+xWE|Ornithology handout, Weber State University|https://faculty.weber.edu/jcavitt/OrnithologyMaterials/2016Ornithologyhandoutshortversion.pdf|Lu par extrait. Éperons chez beaucoup d'espèces.
+xAC|Animal Diversity Web, Columbidae|https://animaldiversity.org/accounts/Columbidae|Lu par extrait.
+xPP|PBS Nature, Pigeon|https://www.pbs.org/wnet/nature/group/birds/pigeon|Lu par extrait.
+xED|Diprotodontia, Encyclopedia.com|https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/diprotodontia-koala-wombats-possums-wallabies-and-kangaroos|Lu par extrait. Source secondaire.
+xAF|Australian Faunal Directory, Vombatiformes|https://biodiversity.org.au/afd/taxa/VOMBATIFORMES/complete|Lu par extrait.
+xNH|NatureWorks, Eulipotyphla, NHPBS|https://natureworks.nhpbs.org/kingdom/eulipotyphla/|Lu par extrait.
+xGL|Order Eulipotyphla, University of Glasgow|https://www.gla.ac.uk/schools/bohvm/taxonomy/chordata/vertebrata/mammalia/eulipotyphla/|Lu par extrait. Le nom évoque l'absence de cæcum.
+xEC|Camelidae, Encyclopedia.com|https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/camels-guanacos-llamas-alpacas-and-vicunas-camelidae|Lu par extrait. Source secondaire.
+xUS|ClipArt ETC, University of South Florida, notices llama et alpaca|https://etc.usf.edu/clipart/search/?q=alpaca|Lu par extrait. Source ancienne (1911).
+xWK|Hyoid apparatus and pharynx in the lion, jaguar, tiger, cheetah and domestic cat, PMC1570911|https://pmc.ncbi.nlm.nih.gov/articles/PMC1570911|Lu par extrait.
+xDE|Deutsch A. et al. (2023), The roar of Rancho La Brea ?, Journal of Morphology|https://doi.org/10.1002/jmor.21627|Lu par extrait. Félinés et Panthérinés y sont des sous-familles sœurs.
+xEG|Gibbons : Hylobatidae, Encyclopedia.com|https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/gibbons-hylobatidae|Lu par extrait. Source secondaire.
+xPA|Primates, Palomar College|https://www.palomar.edu/anthro/primate/prim_7.htm|Lu par extrait.
+xAP|Animal Diversity Web, Pongo|https://animaldiversity.org/accounts/Pongo/|Lu par extrait.
+xSD|Orangutan, San Diego Zoo|https://animals.sandiegozoo.org/node/76|Lu par extrait.
+xCA|Ciliates, cours Bi11, Caltech|https://www.its.caltech.edu/~brokawc/Bi11/Ciliates.html|Lu par extrait.
+xPC|Article sur la conjugaison des ciliés, PMC6380434|https://pmc.ncbi.nlm.nih.gov/articles/PMC6380434|Lu par extrait.
+xHP|Phaeophyceae, Handbook of the Protists, Springer|https://doi.org/10.1007/978-3-319-32669-6_31-1|Lu par extrait.
+xJI|Ji Y. et al. (2023), Phylogeny and evolution of Asparagaceae subfamily Nolinoideae, Annals of Botany|https://doi.org/10.1093/aob/mcac144|Texte intégral consulté par recherche de mots. Famille au sens de l'Angiosperm Phylogeny Group.
+xSA|Saarela J. M. et al. (2018), A 250 plastome phylogeny of the grass family, PeerJ|https://doi.org/10.7717/peerj.4299|Texte intégral consulté par recherche de mots.
+xWA|Wang et al. (2025), TCP genes in the Benincaseae and Cucurbiteae tribes, Scientific Reports|https://doi.org/10.1038/s41598-025-99296-y|Résumé lu (PubMed). Donne la composition de la tribu, sans tester sa monophylie.
+xWT|Waite D. W. et al. (2017), Comparative genomic analysis of the class Epsilonproteobacteria, Frontiers in Microbiology|https://doi.org/10.3389/fmicb.2017.00682|Résumé lu (PubMed). Propose de sortir une classe du groupe.
+xPK|Parks D. H. et al. (2018), A standardized bacterial taxonomy based on genome phylogeny, Nature Biotechnology|https://doi.org/10.1038/nbt.4229|Résumé lu (PubMed). Découpe les protéobactéries en six ensembles.
+xW7|Williams T. A. et al. (2017), Integrative modeling roots the archaeal tree of life, PNAS|https://doi.org/10.1073/pnas.1618463114|Résumé lu (PubMed).
+xRI|Rinke C. et al. (2021), A standardized archaeal taxonomy, Nature Microbiology|https://pubmed.ncbi.nlm.nih.gov/34155373/|Résumé lu (PubMed). Découpe les anciennes euryarchées.
+xPN|Arthropod phylotranscriptomics with a special focus on the basal phylogeny of the Myriapoda|https://pubmed.ncbi.nlm.nih.gov/39219333/|Résumé lu (PubMed).
+xOK|Phylotranscriptomics to bring the understudied into the fold : monophyletic Ostracoda and pancrustacean phylogeny|https://pubmed.ncbi.nlm.nih.gov/22977117/|Résumé lu (PubMed).
+xWI|Wipfler B. et al. (2019), Evolutionary history of Polyneoptera, PNAS|https://doi.org/10.1073/pnas.1817794116|Résumé lu (PubMed).
+xLE|Legendre F. et al. (2015), Phylogeny of Dictyoptera, PLoS ONE|https://doi.org/10.1371/journal.pone.0130127|Texte intégral consulté par recherche de mots.
+xMK|McKenna D. D. et al. (2019), The evolution and genomic basis of beetle diversity, PNAS|https://doi.org/10.1073/pnas.1909655116|Texte intégral consulté par recherche de mots.
+xDL|Delsuc F. et al. (2008), Additional molecular support for the new chordate phylogeny, Genesis|https://doi.org/10.1002/dvg.20450|Résumé lu (PubMed).
+xKO|Kocot K. M. et al. (2018), Phylogenomics offers resolution of major tunicate relationships, Molecular Phylogenetics and Evolution|https://doi.org/10.1016/j.ympev.2018.01.005|Résumé lu (PubMed).
+xBE|Betancur-R R. et al. (2017), Phylogenetic classification of bony fishes, BMC Evolutionary Biology|https://doi.org/10.1186/s12862-017-0958-3|Texte intégral consulté par recherche de mots. Soutien statistique donné pour chaque groupe.
+xHI|Hime P. M. et al. (2021), Phylogenomics reveals ancient gene tree discordance in the amphibian tree of life, Systematic Biology|https://doi.org/10.1093/sysbio/syaa034|Texte intégral consulté par recherche de mots.
+xFE|Feng Y.-J. et al. (2017), Phylogenomics reveals rapid diversification of three major clades of Gondwanan frogs, PNAS|https://doi.org/10.1073/pnas.1704632114|Résumé lu (PubMed).
+xVE|Veith M. et al. (2018), The changing views on the evolutionary relationships of extant Salamandridae, PLoS ONE|https://doi.org/10.1371/journal.pone.0198237|Texte intégral consulté par recherche de mots. Traite la famille comme un groupe, sans en discuter la monophylie dans ce que j'ai lu.
+xPY|Pyron R. A. et al. (2013), A phylogeny and revised classification of Squamata, BMC Evolutionary Biology|https://doi.org/10.1186/1471-2148-13-93|Texte intégral consulté par recherche de mots.
+xCR|Crawford N. G. et al. (2012), More than 1000 ultraconserved elements, Biology Letters|https://doi.org/10.1098/rsbl.2012.0331|Résumé lu (PubMed).
+xHA|Harshman J. et al., True and false gharials : a nuclear gene phylogeny of Crocodylia, Systematic Biology|https://pubmed.ncbi.nlm.nih.gov/12775527/|Article lu (recherche ciblée). Crée et définit le nom Longirostres.
+xST|Stiller J. et al. (2024), Complexity of avian evolution revealed by family-level genomes, Nature|https://doi.org/10.1038/s41586-024-07323-1|Texte intégral consulté par recherche de mots.
+xOL|Oliveros C. H. et al. (2019), Earth history and the passerine superradiation, PNAS|https://doi.org/10.1073/pnas.1813206116|Texte intégral consulté par recherche de mots.
+xFO|Foley N. M. et al. (2023), A genomic timescale for placental mammal evolution, Science|https://doi.org/10.1126/science.abl8189|Texte intégral consulté par recherche de mots.
+xUP|Upham N. S. et al. (2019), Inferring the mammal tree, PLoS Biology|https://doi.org/10.1371/journal.pbio.3000494|Texte intégral consulté par recherche de mots.
+xDO|Douady C. J. et al., Molecular phylogenetic evidence confirming the Eulipotyphla concept, Molecular Phylogenetics and Evolution|https://pubmed.ncbi.nlm.nih.gov/12383761/|Article lu (recherche ciblée). Les tenrecs n'ont pas de cæcum non plus.
+xPO|Poux C. et al., Molecular phylogeny and divergence times of Malagasy tenrecs, BMC Evolutionary Biology|https://pubmed.ncbi.nlm.nih.gov/18377639/|Résumé lu (PubMed).
+xMG|McGowen M. R. et al. (2020), Phylogenomic resolution of the cetacean tree of life, Systematic Biology|https://doi.org/10.1093/sysbio/syz068|Texte intégral consulté par recherche de mots. Cétancodontes y est nommé Whippomorpha.
+xGI|Mitochondrial and nuclear phylogenies of Cervidae, Molecular Phylogenetics and Evolution|https://pubmed.ncbi.nlm.nih.gov/16584894/|Article lu (recherche ciblée). L'état des capréolinés serait le plus ancien.
+xBI|Bibi F. (2013), A multi-calibrated mitochondrial phylogeny of extant Bovidae, BMC Evolutionary Biology|https://doi.org/10.1186/1471-2148-13-166|Texte intégral consulté par recherche de mots.
+xFL|Flynn J. J. et al. (2005), Molecular phylogeny of the Carnivora, Systematic Biology|https://doi.org/10.1080/10635150590923326|Article lu (recherche ciblée).
+xFU|Fulton T. L. et al. (2006), Molecular phylogeny of the Arctoidea, Molecular Phylogenetics and Evolution|https://doi.org/10.1016/j.ympev.2006.05.025|Article lu (recherche ciblée).
+xPT|Patou M.-L. et al. (2009), Molecular phylogeny of the Herpestidae, Molecular Phylogenetics and Evolution|https://doi.org/10.1016/j.ympev.2009.05.038|Article lu (recherche ciblée).
+xPE|Perelman P. et al. (2011), A molecular phylogeny of living primates, PLoS Genetics|https://doi.org/10.1371/journal.pgen.1001342|Texte intégral consulté par recherche de mots.
+xAL|Adl S. M. et al. (2019), Revisions to the classification, nomenclature, and diversity of eukaryotes|https://doi.org/10.1111/jeu.12691|Texte intégral consulté par recherche de mots.
+xOR|Orosz F. (2023), p25alpha domain-containing proteins of apicomplexans and related taxa, Microorganisms|https://doi.org/10.3390/microorganisms11061528|Résumé lu (PubMed). Donne la composition du groupe.
+xvBE|Understanding Evolution, université de Californie à Berkeley, Homologies: cellular/molecular evidence|https://evolution.berkeley.edu/lines-of-evidence/homologies/homologies-cellular-molecular-evidence|Lu par extrait.
+xvTH|Theobald D. L. (2010), A formal test of the theory of universal common ancestry, Nature|https://doi.org/10.1038/nature09014|Résumé lu (PubMed). Ce test statistique a été discuté par Yonezawa et Hasegawa (2010), https://doi.org/10.1038/nature09482
+xvMO|Montana State University, Thermal Biology RCN, fiche Crenarchaeota|https://rcn.montana.edu/Organisms/Detail.aspx?id=11|Lu par extrait.
+xvLI|Liu Y. et Li M. (2022), The unstable evolutionary position of Korarchaeota, mLife|https://doi.org/10.1002/mlf2.12020|Résumé lu (PubMed). Traite les crénarchées comme une des quatre lignées du groupe TACK.
+xvGT|Georgia Tech, Biological Principles, Fungi|https://organismalbio.biosci.gatech.edu/biodiversity/fungi-2/|Lu par extrait.
+xvRI|Richards T. A. et al. (2006), Evolution of filamentous plant pathogens, Current Biology|https://doi.org/10.1016/j.cub.2006.07.052|Résumé lu (PubMed). Hyphes des champignons et des oomycètes : convergence.
+xvWA|Wang et al. (2025), Comparative analysis of mitochondrial genomes in Lycoperdaceae fungi, BMC Genomics|https://doi.org/10.1186/s12864-025-11911-4|Texte intégral consulté par recherche de mots. Place les vesses-de-loup à l'intérieur des agaricacées.
+xvKO|Kooij P. W. et al. (2024), Disentangling the basidiomycete family Agaricaceae|https://repositorio.unesp.br/entities/publication/afcc78c3-bf0c-4557-a3e5-21e09c8794ab|Lu par extrait. Garde les formes en boule dans les agaricacées.
+xvWO|Wolfe J. M. et al. (2021), How to become a crab, BioEssays|https://doi.org/10.1002/bies.202100020|Résumé lu (PubMed). Au moins cinq apparitions de la forme crabe.
+xvSZ|Schweitzer C. E. et Karasawa H., Evolutionary history of decapod groups: Anomura, Treatise Online 186|https://doi.org/10.17161/to.vi.23766|Lu par extrait. Anomoures et brachyoures groupes frères ; abdomen réduit de nombreux pagures.
+xvUA|UCMP Berkeley, Archosauria: morphology|https://ucmp.berkeley.edu/diapsids/archomm.html|Lu par extrait.
+xvNB|Nesbitt S. J. et al. (2017), The earliest bird-line archosaurs and the assembly of the dinosaur body plan, Nature|https://doi.org/10.1038/nature22037|Résumé lu (PubMed). Les plus anciens parents des ornithodires avaient encore une cheville de type crocodile.
+xvDM|Delacour J. et Mayr E. (1945), The family Anatidae, The Wilson Bulletin 57|https://sora.unm.edu/sites/default/files/journals/wilson/v057n01/p0008-p0011.pdf|Lu par extrait.
+xvAN|Animal Diversity Web, université du Michigan, Anatidae|https://animaldiversity.org/accounts/anatidae/|Lu par extrait.
+xvSG|Sangster G. et al. (2010), Multi-locus phylogenetic analysis of Old World chats and flycatchers, Molecular Phylogenetics and Evolution|https://doi.org/10.1016/j.ympev.2010.07.008|Article lu (recherche ciblée). Rouge-gorge placé parmi les muscicapidés.
+xvJE|Jetz W. et al. (2012), The global diversity of birds in space and time, Nature|https://pubmed.ncbi.nlm.nih.gov/23123857/|Arbre publié, téléchargé ; le groupe y a été vérifié par calcul.
+xvAC|Animal Diversity Web, université du Michigan, Accipitridae|https://animaldiversity.org/accounts/Accipitridae/|Lu par extrait.
+xvGB|Gibb G. C. et al. (2013), Beyond phylogeny: pelecaniform and ciconiiform birds, Molecular Phylogenetics and Evolution|https://doi.org/10.1016/j.ympev.2013.03.021|Article lu (recherche ciblée). Réunit pélicans, cigognes, hérons et ibis, sans les phaétons.
+xvXE|Université du Maryland, cours BSCI 338M, Superorder Xenarthra|https://science.umd.edu/classroom/bsci338m/Lectures/Xenarthra2.html|Page lue.
+xvSH|Shimamura M. et al. (1999), Genealogy of families of SINEs in cetaceans and artiodactyls, Molecular Biology and Evolution|https://doi.org/10.1093/oxfordjournals.molbev.a026194|Résumé lu (PubMed). Une famille de séquences répétées commune aux cochons, ruminants et cétacés, absente des chameaux.
+xvUP|Upham N. S. et al. (2019), Inferring the mammal tree, PLOS Biology|https://doi.org/10.1371/journal.pbio.3000494|Arbre publié, téléchargé ; le groupe y a été vérifié par calcul.
+xvAR|Animal Diversity Web, université du Michigan, Artiodactyla|https://animaldiversity.org/accounts/Artiodactyla|Page lue. Y range aussi les hippopotames dans les suiformes.
+xvTY|Animal Diversity Web, université du Michigan, Tayassuidae|https://animaldiversity.org/accounts/Tayassuidae|Page lue.
+xvBU|Animal Diversity Web, université du Michigan, Bubalus bubalis|https://animaldiversity.org/accounts/Bubalus_bubalis|Lu par extrait.
+xvNG|National Geographic, Water Buffalo|https://www.nationalgeographic.com/animals/mammals/facts/water-buffalo|Lu par extrait.
+xvTO|Toljagić O. et al. (2017), Millions of years behind: slow adaptation of ruminants to grasslands, Systematic Biology|https://pubmed.ncbi.nlm.nih.gov/28637223/|Arbre publié, téléchargé ; le groupe y a été vérifié par calcul.
+xvBA|Bai B. et al. (2020), The origin of Rhinocerotoidea and phylogeny of Ceratomorpha, Communications Biology|https://doi.org/10.1038/s42003-020-01205-8|Texte intégral consulté par recherche de mots. Un correctif a été publié en 2021.
+xvJO|Johnson W. E. et al. (2006), The late Miocene radiation of modern Felidae, Science|https://doi.org/10.1126/science.1122277|Résumé lu (PubMed). Le résumé annonce huit lignées sans les nommer.
+xvNY|Nyakatura K. et Bininda-Emonds O. R. P. (2012), Updating the evolutionary history of Carnivora, BMC Biology 10:12|https://pubmed.ncbi.nlm.nih.gov/22369503/|Arbre publié, téléchargé ; le groupe y a été vérifié par calcul.
+xvGO|Gopalakrishnan S. et al. (2018), Interspecific gene flow shaped the evolution of the genus Canis, Current Biology|https://doi.org/10.1016/j.cub.2018.08.041|Texte intégral consulté par recherche de mots. Un correctif a été publié en 2019.
+xvVU|Animal Diversity Web, université du Michigan, Vulpes|https://animaldiversity.org/accounts/vulpes/|Page lue.
+xvMU|Encyclopædia Britannica, weasel|https://eb.com/animal/weasel|Lu par extrait.
+xvBK|Blanga-Kanfi S. et al. (2009), Rodent phylogeny revised, BMC Evolutionary Biology|https://doi.org/10.1186/1471-2148-9-71|Texte intégral consulté par recherche de mots. Clade « proche des écureuils » : écureuils et loirs.
+xvBR|Burki F. et al. (2012), phylogénomique des haptophytes et des cryptophytes|https://pmc.ncbi.nlm.nih.gov/articles/PMC3321700|Lu par extrait. Dit que straménopiles et alvéolés sont régulièrement retrouvés ensemble.
+xvHE|He D. et al. (2016), Reducing long-branch effects in multi-protein data, Molecular Phylogenetics and Evolution|https://doi.org/10.1016/j.ympev.2016.04.033|Résumé lu (PubMed). Résultat contraire : alvéolés et rhizariens ensemble.
+xwBE|Beck R. M. D., Voss R. S. et Jansa S. A. (2022), Craniodental morphology and phylogeny of marsupials, Bulletin of the American Museum of Natural History 457|https://publication.plazi.org/GgServer/html/03EFDD5DF6F668E7DAD7FC641E66FA67|Lu par extrait. Groupe fortement soutenu par les données moléculaires, pas retrouvé par la morphologie seule.
+xwHE|Hershkovitz P. (1992), Ankle bones: the Chilean opossum Dromiciops gliroides Thomas, and marsupial phylogeny, Bonner zoologische Beiträge 43|https://www.biodiversitylibrary.org/part/120078|Résumé lu. Conteste la valeur du caractère de la cheville.
+vPE|Peltier G. et al. (2016), NDH-1 and NDH-2 plastoquinone reductases in oxygenic photosynthesis, Annual Review of Plant Biology|https://doi.org/10.1146/annurev-arplant-043014-114752|Résumé lu (PubMed).
+vME|Megrian D. et al. (2020), One or two membranes? Diderm Firmicutes challenge the Gram-positive/Gram-negative divide, Molecular Microbiology|https://doi.org/10.1111/mmi.14469|Résumé lu (PubMed). Certaines firmicutes ont deux membranes : ce serait l'état ancien.
+vTO|Tree of Life Web Project, Agaricales|https://tolweb.org/Agaricales|Page lue. Lamelles chez la grande majorité des espèces, mais apparues plusieurs fois chez les agaricomycètes.
+vMI|Miyashita T. et al. (2019), Hagfish from the Cretaceous Tethys Sea and a reconciliation of the morphological-molecular conflict in early vertebrate phylogeny, PNAS|https://knowledge.uchicago.edu/records/5nae8-gfa85|Page lue. Plaques de dents en kératine : un des deux caractères qui réunissent lamproies et myxines. Les branchies en poches n'y figurent pas.
+vGR|Grohganz M. et al. (2025), Morphogenesis and replacement of lamprey toothlets, Journal of Morphology|https://doi.org/10.1002/jmor.70094|Texte intégral consulté par recherche de mots. Dents de kératine, sans dentine, chez les lamproies et les myxines.
+vRE|Reisz R. R. et Smith M. M. (2001), Lungfish dental pattern conserved for 360 Myr, Nature|https://doi.org/10.1038/35079187|Résumé lu (PubMed).
+vTH|Thiery A. P. et al. (2017), Spatially restricted dental regeneration drives pufferfish beak development, PNAS|https://doi.org/10.1073/pnas.1702909114|Résumé lu (PubMed). Le bec concerne plusieurs familles de l'ordre, pas toutes.
+vCO|Cooper W. E. (1994), Chemical discrimination by tongue-flicking in lizards, Journal of Chemical Ecology|https://doi.org/10.1007/BF02064449|Résumé lu (PubMed). Prise des proies avec la langue chez les iguaniens et le sphénodon.
+vSC|Schwenk K. (2025), Lizard and snake tongues as muscular hydrostats, Integrative and Comparative Biology|https://doi.org/10.1093/icb/icaf080|Résumé lu (PubMed). Un scinque, Tiliqua, attrape aussi ses proies avec la langue.
+vFO|Fowler D. W. et al. (2009), Predatory functional morphology in raptors, PLoS ONE|https://doi.org/10.1371/journal.pone.0007999|Texte intégral consulté par recherche de mots. Dent du bec chez les faucons ; absente chez les aigles et les buses.
+vSE|Sears K. E. et al. (2006), Development of bat flight, PNAS|https://doi.org/10.1073/pnas.0509716103|Résumé lu (PubMed).
+vFA|Faye B. et al. (2013), Hump biopsy on large camelids, Journal of Camel Practice and Research|https://hal.inrae.fr/hal-01561654|Lu par extrait.
+vSO|Solounias N. et al. (2018), The evolution and anatomy of the horse manus, Royal Society Open Science|https://doi.org/10.1098/rsos.171782|Résumé lu (PubMed). Un doigt complet, le troisième. Pour les auteurs, des traces des quatre autres subsistent.
+vMA|MacLaren J. A. et McHorse B. K. (2020), Comparative forelimb myology and muscular architecture of a juvenile Malayan tapir, Journal of Anatomy|https://doi.org/10.1111/joa.13087|Résumé lu (PubMed). Les équidés n'ont gardé que le doigt central.
+vWI|Wible J., Carnegie Museum of Natural History (2023), World Pangolin Day: the mysterious brain bone|https://carnegiemnh.org/world-pangolin-day-2023-the-mysterious-brain-bone/|Page lue. Selon l'auteur, peu de caractères anatomiques relient les deux groupes. La fusion des os du poignet n'y est pas citée.
+vAH|Animal Diversity Web, University of Michigan, Hyaenidae|https://animaldiversity.org/accounts/Hyaenidae|Page lue.
+vFL|Flower W. H. (1869), On the value of the characters of the base of the cranium in the classification of the order Carnivora|https://collections.lib.utah.edu/details?id=243449|Lu par extrait. Étude fondatrice : bulle divisée par une cloison chez les félidés et les viverridés, autre plan chez l'ours.
+vBE|Benton M. J. et al. (2015), Constraints on the timescale of animal evolutionary history, Palaeontologia Electronica, nœud Carnivora|https://tb.plazi.org/GgServer/html/F445A601FFE69D5F500E5A7DFBBFFA2A|Lu par extrait. Cloison partielle chez un canidé fossile, Hesperocyon.
+vAL|Animal Diversity Web, University of Michigan, Lemuridae|https://animaldiversity.org/accounts/Lemuridae/|Lu par extrait.
+vAP|Animal Diversity Web, University of Michigan, Primates|https://animaldiversity.org/site/accounts/information/Primates.html|Lu par extrait.
+vBL|Blackman L. M. et al. (2011), Identification of a mastigoneme protein from Phytophthora nicotianae, Protist|https://doi.org/10.1016/j.protis.2010.01.005|Résumé lu (PubMed).
+uGO|Gould S. B. et al. (2008), Alveolins, a new family of cortical proteins that define the protist infrakingdom Alveolata, Molecular Biology and Evolution|https://doi.org/10.1093/molbev/msn070|Résumé lu (PubMed).
+uNA|Nagashima H. et al. (2009), Evolution of the turtle body plan by the folding and creation of new muscle connections, Science|https://doi.org/10.1126/science.1173826|Résumé lu (PubMed). Le résumé parle des côtes ; il ne cite pas les vertèbres.
+uKI|Kimura K. et Tanimura T. (1992), Mutants with delayed cell death of the ptilinal head muscles in Drosophila, Journal of Neurogenetics|https://doi.org/10.3109/01677069209084152|Résumé lu (PubMed). Décrit la vésicule chez la drosophile.
+uPE|Peterková R. et al. (1998), Correlation between apoptosis distribution and BMP-2 and BMP-4 expression in vestigial tooth primordia in mice, European Journal of Oral Sciences|https://pubmed.ncbi.nlm.nih.gov/9584914/|Résumé lu (PubMed). Une incisive et trois molaires chez les muroïdes.
+uSW|Swartz S. M. et al. (1989), Telemetered in vivo strain analysis of locomotor mechanics of brachiating gibbons, Nature|https://doi.org/10.1038/342270a0|Résumé lu (PubMed).
+uMA|Malkemper E. P. et al. (2020), Functional anatomy of the middle and inner ears of the red fox, in comparison to domestic dogs and cats, Journal of Anatomy|https://doi.org/10.1111/joa.13159|Résumé lu (PubMed). Pas de cloison complète chez le renard, à la différence du chat.
+uEL|El Fassi El Fehri A. et al. (2025), A new origin of the 'modern' lungfish dentition, PeerJ|https://doi.org/10.7717/peerj.19389|Résumé lu (PubMed).
+uES|ESRF et CNRS (2013), communiqué sur l'évolution de la mastication des murinés|https://www.eurekalert.org/pub_releases/2013-10/esrf-ctw102813.php|Lu par extrait. Trois rangées chez les murinés, deux chez les hamsters et les gerbilles.
+uPS|Animal Diversity Web, université du Michigan, Perissodactyla|https://animaldiversity.org/accounts/Perissodactyla/|Lu par extrait.
+uHI|Witmer L., Ohio University, page sur Hieronymus et al. (2006), Journal of Morphology|https://people.ohio.edu/witmerl/2006_rhino_horn.htm|Lu par extrait. Corne sans axe osseux.
+uTP|Museum of New Zealand Te Papa Tongarewa, Elasmobranchii|https://collections.tepapa.govt.nz/topic/2776|Lu par extrait.
+uFA|FAO, guide des requins, raies et chimères, terminologie|https://www.fao.org/4/a0212e/A0212E07.htm|Lu par extrait. Une seule ouverture branchiale chez les chimères.
+uVO|Animal Diversity Web, université du Michigan, Vombatidae|https://animaldiversity.org/accounts/Vombatidae/|Lu par extrait. Liste les caractères communs au koala et aux wombats.
+uCA|Animal Diversity Web, université du Michigan, Camelidae|https://animaldiversity.org/accounts/Camelidae/|Lu par extrait.
+uNG|National Geographic, Llama|https://www.nationalgeographic.com/animals/mammals/l/llama/|Lu par extrait. Pas de bosse chez le lama.
+uSI|Smithsonian, Q?rius, fiche sur les fougères|https://qrius.si.edu/taxonomy/term/12204|Lu par extrait.
+uJO|Jonniaux P. et Kumazawa Y. (2008), Molecular phylogenetic and dating analyses of eyelid geckos (Eublepharidae), Gene|https://doi.org/10.1016/j.gene.2007.09.023|Résumé lu (PubMed). Les geckos à paupières (eublépharidés) forment une famille à part.
+uMBW|Wikipedia en anglais, Methanobacteriati (page indiquée par Pierre Kerner)|https://en.wikipedia.org/wiki/Methanobacteriati|Page lue. Règne nommé en 2024 par Oren et Göker, auparavant « Euryarchaeota ».
+uPA|Porto D. S. et Almeida E. A. B. (2026), Comparative skeletal morphology of the bees: a phylogenetic perspective, Bulletin of the American Museum of Natural History, 483|https://doi.org/10.1206/0003-0090.483.1.1|Passage sur les apidés lu. Synapomorphie Ap10, retrouvée comme transformation unique.
+uGG|Gongora J., Groves C. et Meijaard E. (2017), Evolutionary relationships and taxonomy of Suidae and Tayassuidae, dans Ecology, Conservation and Management of Wild Pigs and Peccaries, Cambridge University Press|https://researchportalplus.anu.edu.au/en/publications/evolutionary-relationships-and-taxonomy-of-suidae-and-tayassuidae/|Lu par extrait. Le disque du groin y est donné comme apomorphie des Suoidea.
+uSCW|Function, size and form of the gastrointestinal tract of the collared and white-lipped peccary, archive ouverte de l'université de Zurich|https://www.zora.uzh.ch/server/api/core/bitstreams/0b7f6de2-719e-4c02-af0f-420ed0ff7f15/content|Lu par extrait. Préestomac des pécaris, estomac simple des suidés.
+uDT|Dayrat B. et Tillier S. (2002), Evolutionary relationships of euthyneuran gastropods, Zoological Journal of the Linnean Society, 135|https://academic.oup.com/zoolinnean/article/135/4/403/2624178|Lu par extrait. Tentacules rétractiles et longue glande pédieuse donnés comme synapomorphies.
+uSTE|Stewart T. A., Smith W. L. et Coates M. I. (2014), The origins of adipose fins, Proceedings of the Royal Society B|https://pubmed.ncbi.nlm.nih.gov/24598422/|Résumé lu. La nageoire adipeuse est apparue plusieurs fois.
+uEG|Egan A. N. et al. (2016), Parsing polyphyletic Pueraria, Molecular Phylogenetics and Evolution|https://www.sciencedirect.com/science/article/abs/pii/S1055790316301865|Lu par extrait. Phaséolées paraphylétiques au sens classique.
+uFC|Flora of China, tribu Phaseoleae, eFloras|http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=20840|Lu par extrait. Feuilles à trois folioles, tiges souvent volubiles.
+uSNT|Santini F. et al. (2013), A new phylogeny of tetraodontiform fishes based on 22 loci, Molecular Phylogenetics and Evolution|https://www.sciencedirect.com/science/article/abs/pii/S1055790313002145|Lu par extrait. Bec et cuirasse dans une partie du groupe.
+uMT|Matsuura K. (2015), Taxonomy and systematics of tetraodontiform fishes, Ichthyological Research|https://doi.org/10.1007/s10228-014-0444-5|Lu par extrait.
+uBW|Birds of the World, Cornell Lab of Ornithology, Falconidae|https://birdsoftheworld.org/bow/species/falcon1/cur/introduction|Lu par extrait. Dent tomiale chez presque tous les faucons au sens strict.
+uSU|Article en accès libre sur la mise à mort des proies par les pies-grièches, PMC6170751|https://pmc.ncbi.nlm.nih.gov/articles/PMC6170751|Lu par extrait. Projections du bec comparables à celles des faucons.
+uTOL|Tree of Life Web Project, Pezizomycotina|https://tolweb.org/Pezizomycotina/29296|Lu par extrait. Cloisons à un pore, corps de Woronin.
+uLA|Law C. J., Slater G. J. et Mehta R. S. (2019), Shared extremes by ectotherms and endotherms: body elongation in mustelids, Evolution, 73|https://doi.org/10.1111/evo.13702|Lu par extrait. Corps allongé, petite taille et pattes avant réduites.
+w01|Vannier J. et al. (2018), Waptia fieldensis Walcott, a mandibulate arthropod from the middle Cambrian Burgess Shale, Royal Society Open Science|https://doi.org/10.1098/rsos.172206|Lu par extrait. Cône à quatre parties donné comme diagnostique des Tetraconata, c'est-à-dire des pancrustacés.
+w02|Müller C. H. G. et al. (2003), The compound eye of Scutigera coleoptrata, Zoomorphology|https://doi.org/10.1007/s00435-003-0085-0|Article lu (recherche ciblée). Quatre cellules au cône chez la scutigère ; selon les auteurs, cela ne remet pas sérieusement en cause le groupe.
+w03|Wipfler B. et al. (2019), Evolutionary history of Polyneoptera, PNAS|https://doi.org/10.1073/pnas.1817794116|Résumé lu (PubMed). Ailes avant durcies et structures d'accrochage des tarses chez l'ancêtre.
+w04|Sabree Z. L. et al. (2012), Genome shrinkage and loss of nutrient-providing potential in the obligate symbiont of the primitive termite Mastotermes darwiniensis, Applied and Environmental Microbiology|https://doi.org/10.1128/AEM.06540-11|Résumé lu (PubMed). Présence chez presque toutes les blattes et chez Mastotermes, perte chez les autres termites.
+w05|Beutel R. G. et Haas F. (2000), Phylogenetic relationships of the suborders of Coleoptera, Cladistics|https://www.zin.ru/ANIMALIA/COLEOPTERA/pdf/beutel_et_hass_2000.pdf|Lu par extrait. Tubes de Malpighi cryptonéphridiens, caractère des Cucujiformia (avec les Bostrichoidea).
+w06|Peters R. S. et al. (2014), The evolutionary history of holometabolous insects inferred from transcriptome-based phylogeny and comprehensive morphological data, BMC Evolutionary Biology|https://doi.org/10.1186/1471-2148-14-52|Tableau 4 lu. Antennes des larves à moins de trois articles.
+w07|Wikipedia en anglais, Batrachia|https://en.wikipedia.org/wiki/Batrachia|Lu par extrait. Mobilité verticale des yeux.
+w08|Zaher H. et al. (2009), Molecular phylogeny of advanced snakes, Papéis Avulsos de Zoologia|https://doi.org/10.1590/S0031-10492009001100001|Article lu. Diagnose de Colubroides : perte de la carotide droite, parmi au moins huit synapomorphies supposées.
+w09|Conrad J. L. (2008), Phylogeny and systematics of Squamata based on morphology, Bulletin of the American Museum of Natural History, 310|https://tb.plazi.org/GgServer/html/BF23879DD13CFFD5FF1CAF9D4BF2D274|Diagnose des anguiformes lue. Dents de remplacement en arrière et du côté de la langue.
+w10|Borsuk-Bialynicka M. (1983), The early phylogeny of Anguimorpha as implicated by craniological data, Acta Palaeontologica Polonica, 28|https://www.app.pan.pl/archive/published/app28/app28-031.pdf|Lu par extrait. Le remplacement des dents y est donné comme probable seule autapomorphie.
+w11|Taphonomic damage obfuscates interpretation of the retroarticular region of the Asteriornis mandible, bioRxiv (2023)|https://doi.org/10.1101/2023.06.13.544555|Lu par extrait. Long processus rétroarticulaire des Galloanserae actuels.
+w12|Mayr G. (2004), Morphological evidence for sister group relationship between flamingos and grebes, Zoological Journal of the Linnean Society, 140|https://zenodo.org/records/5439171|Lu par extrait ; liste des synapomorphies reprise par Wikipedia, Mirandornithes.
+w13|Ericson P. G. P. et al. (2000), Major divisions in oscines revealed by insertions in the nuclear gene c-myc, The Auk, 117|https://sora.unm.edu/sites/default/files/journals/auk/v117n04/p01069-p01078.pdf|Lu par extrait. L'insertion est dite synapomorphie des Passerida par Ericson et al. (2002).
+w14|Oiseaux-birds.com, famille des Muscicapidae|https://oiseaux-birds.com/page-family-muscicapidae.html|Lu par extrait. Caractère partagé avec les turdidés.
+w15|Asher R. J. et Lehmann T. (2008), Dental eruption in afrotherian mammals, BMC Biology, 6|https://doi.org/10.1186/1741-7007-6-14|Résumé et extraits lus.
+w16|Animal Diversity Web, université du Michigan, Tenrecidae et Chrysochloridae|https://animaldiversity.org/accounts/Tenrecidae/|Pages lues. Cloaque chez les tenrecs et les taupes dorées.
+w17|Roston R. A. et al. (2023), Evolution and development of the cetacean skull roof, Philosophical Transactions of the Royal Society B|https://doi.org/10.1098/rstb.2022.0086|Résumé lu (PubMed). Interpariétal très agrandi chez les Delphinida.
+w18|Mennecart B. et al. (2017), Bony labyrinth morphology clarifies the origin and evolution of deer, Scientific Reports|https://pmc.ncbi.nlm.nih.gov/articles/PMC5640792|Lu par extrait. Cerfs plésiométacarpiens et télémétacarpiens.
+w19|Animal Diversity Web, université du Michigan, Felidae|https://animaldiversity.org/accounts/Felidae/|Page lue.
+w20|Pocock R. I. (1916), On the external characters of the mongooses, Proceedings of the Zoological Society of London|https://archive.org/download/biostor-107348/biostor-107348.pdf|Chapitre lu. Anus au fond de la poche ; poche présente chez tous les spécimens examinés, mangoustes et suricate.
+w21|ZooGalaxy, Herpestidae|https://zoogalaxy.net/photos/mammalia/carnivora/herpestidae|Lu par extrait. Poche anale chez la plupart des espèces.
+w22|An arctomorph carnivoran skull, Acta Palaeontologica Polonica, 41 (1996)|https://app.pan.pl/archive/published/app41/app41-277.pdf|Lu par extrait. Fosse suprameatale, caractère dérivé commun aux ours, pinnipèdes et mustéloïdes.
+w23|Poux C. et al. (2002), Sequence gaps join mice and men: phylogenetic evidence from deletions in two proteins, Molecular Biology and Evolution, 19|https://doi.org/10.1093/oxfordjournals.molbev.a004028|Titre et citations lus. Délétion du gène PRNP vue aussi dans Genome Research (2007).
+w24|Article en accès libre sur la mâchoire des rongeurs, Proceedings of the Royal Society B (2019), PMC6532498|https://pmc.ncbi.nlm.nih.gov/articles/PMC6532498|Lu par extrait. Quatre dispositions du masséter.
+w25|Balzeau A. et al. (2022), Frontal sinuses and human evolution, Science Advances|https://doi.org/10.1126/sciadv.abp9767|Lu par extrait. Sinus frontaux d'origine ethmoïdale chez Gorilla, Pan et Homo seulement, parmi les primates actuels.
+w26|Article en accès libre sur les sinus de Proconsul, PMC123088|https://pmc.ncbi.nlm.nih.gov/articles/PMC123088|Lu par extrait. Le caractère est discuté chez les fossiles.
+w27|Okamoto N. et Keeling P. J. (2014), The 3D structure of the apical complex and association with the flagellar apparatus, PLoS ONE|https://pmc.ncbi.nlm.nih.gov/articles/PMC3879320|Lu par extrait. Complexe apical ramené à l'ancêtre commun des apicomplexes et des dinoflagellés.
+w28|LPSN, phylum Thermoproteota|https://lpsn.dsmz.de/phylum/thermoproteota|Fiche lue. Nom correct ; Crenarchaeota en est un synonyme.
+zPH|Étude des fruits des Asparagales (baies et capsules), CORE 84114557|https://core.ac.uk/download/84114557.pdf|Lu par extrait. Les graines à phytomélane ne sont pas une synapomorphie évidente de l'ordre.
+w29|Witzmann F., Brainerd E. L. et Konow N. (2019), Eye movements in frogs and salamanders, Integrative Organismal Biology|https://doi.org/10.1093/iob/obz011|Article lu. Muscles qui abaissent et relèvent les yeux chez grenouilles et salamandres ; chez les cécilies, ils ne tiennent plus aux yeux mais au tentacule.
+w30|Pocock R. I. (1919), The classification of the mongooses, Annals and Magazine of Natural History|https://zenodo.org/records/2235543|Diagnose lue. Glandes anales débouchant dans une poche cutanée qui peut se fermer.
+w31|Scholtz G. et Richter S. (1995), Phylogenetic systematics of the reptantian Decapoda, Zoological Journal of the Linnean Society 113|https://doi.org/10.1006/zjls.1995.0011|Article lu (recherche ciblée). Apomorphies de Reptantia et de Meiura. Trois paires de pinces : état ancestral. Homards et écrevisses n'y forment pas un groupe.
+w32|Mayr G. (2010), Metaves, Mirandornithes, Strisores and other novelties, Journal of Zoological Systematics and Evolutionary Research 49|https://doi.org/10.1111/j.1439-0469.2010.00586.x|Article lu (recherche ciblée). Réduction du pénis, apomorphie de Neoaves. Crée le nom Aequornithes.
+w33|Mayr G. (2007), Avian higher-level phylogeny, Journal of Zoological Systematics and Evolutionary Research 46|https://doi.org/10.1111/j.1439-0469.2007.00433.x|Article lu (recherche ciblée). Coquille crayeuse des flamants et grèbes ; absence de pénis chez Neoaves.
+w34|Gauthier J. A. et al. (2012), Assembling the squamate tree of life, Bulletin of the Peabody Museum of Natural History 53|https://doi.org/10.3374/014.053.0101|Annexe 4 lue. Hémipénis : synapomorphie des squamates. Serpents : mandibules sans symphyse nette, langue fourchue et rétractile.
+w35|Beutel R. G. et al. (2010), Robust phylogeny of the megadiverse Holometabola, Cladistics 27|https://doi.org/10.1111/j.1096-0031.2010.00338.x|Article lu (recherche ciblée). Antliophores : labre immobile, palpes labiaux réduits ; pompe à sperme écartée.
+w36|Cantino P. D. et al. (2007), Towards a phylogenetic nomenclature of Tracheophyta, Taxon 56|https://doi.org/10.2307/25065864|Article lu (recherche ciblée). Création et définition du nom ; composition.
+w37|Mayr G. et Clarke J. (2003), The deep divergences of neornithine birds, Cladistics 19|https://doi.org/10.1111/j.1096-0031.2003.tb00387.x|Article lu (recherche ciblée). Synapomorphies de Paléognathes, Néognathes et Galloansérés.
+w38|Sangster G. (2005), A name for the flamingo-grebe clade, Ibis 147|https://doi.org/10.1111/j.1474-919X.2005.00432.x|Article lu (recherche ciblée). Crée le nom Mirandornithes, du latin miranda, merveilleuse. Œufs à couche crayeuse.
+w39|Langer M. C. et Benton M. J. (2006), Early dinosaurs : a phylogenetic study, Journal of Systematic Palaeontology 4|https://doi.org/10.1017/S1477201906001970|Article lu (recherche ciblée). Hanche percée seulement en partie chez les premiers dinosaures. Caractères des saurischiens et tête courte des sauropodomorphes.
+w40|Butler R. J., Upchurch P. et Norman D. B. (2008), The phylogeny of the ornithischian dinosaurs, Journal of Systematic Palaeontology 6|https://doi.org/10.1017/S1477201907002271|Article lu (recherche ciblée). Prédentaire et pubis vers l'arrière parmi les caractères du groupe.
+w41|Joyce W. G. (2007), Phylogenetic relationships of Mesozoic turtles, Bulletin of the Peabody Museum of Natural History 48|https://doi.org/10.3374/0079-032X(2007)48[3:PROMT]2.0.CO;2|Article lu (recherche ciblée). Carapace des tortues ; longues palettes, synapomorphie des tortues marines.
+w42|Evans S. E. et Jones M. E. H. (2010), The origin, early history and diversification of lepidosauromorph reptiles, Springer|https://doi.org/10.1007/978-3-642-10311-7_2|Les 14 premières pages lues. Os du crâne moins liés entre eux chez les squamates ; morsure et dents des rhynchocéphales.
+w43|Gatesy J. et al. (2013), A phylogenetic blueprint for a modern whale, Molecular Phylogenetics and Evolution 66|https://doi.org/10.1016/j.ympev.2012.10.012|Article lu (recherche ciblée). Tableau 1 lu : caractères placés sur l'arbre, de l'astragale à double poulie aux fanons.
+w44|Deméré T. A. et al. (2008), Evidence for a stepwise evolutionary transition from teeth to baleen, Systematic Biology 57|https://doi.org/10.1080/10635150701884632|Article lu (recherche ciblée). Des mysticètes fossiles avaient des dents, et sans doute aussi des fanons.
+w45|Hassanin A. et Douzery E. J. P. (2003), Molecular and morphological phylogenies of Ruminantia, Systematic Biology 52|https://doi.org/10.1080/10635150390192726|Article lu (recherche ciblée). Caractères des ruminants ; ornements propres à chaque famille.
+w46|Gaudin T. J., Emry R. J. et Wible J. R. (2009), The phylogeny of living and extinct pangolins, Journal of Mammalian Evolution 16|https://doi.org/10.1007/s10914-009-9119-9|Article lu (recherche ciblée). Les écailles, trait le plus reconnaissable des pangolins actuels.
+w47|Sánchez-Villagra M. R., Narita Y. et Kuratani S. (2007), Thoracolumbar vertebral number, Systematics and Biodiversity 5|https://doi.org/10.1017/S1477200006002258|Article lu (recherche ciblée). Hausse du nombre de vertèbres du tronc : synapomorphie des afrothériens.
+w48|Horovitz I. et Sánchez-Villagra M. R. (2003), Marsupial mammal higher-level phylogenetic relationships, Cladistics 19|https://doi.org/10.1111/j.1096-0031.2003.tb00363.x|Article lu (recherche ciblée). Deux incisives du bas vers l'avant : caractère diagnostique des diprotodontes. Orteils soudés apparus séparément chez les bandicoots.
+w49|Shoshani J. et al. (1996), Primate phylogeny : morphological vs molecular results, Molecular Phylogenetics and Evolution 5|https://doi.org/10.1006/mpev.1996.0009|Article lu (recherche ciblée). Synapomorphies des haplorhiniens et des catarhiniens.
+w50|Maisey J. G. (2012), What is an « elasmobranch » ?, Journal of Fish Biology 80|https://doi.org/10.1111/j.1095-8649.2012.03245.x|Article lu (recherche ciblée). Les branchies en lames existent aussi chez les chimères : sans doute un état ancien.
+w51|Santini F. et Tyler J. C. (2003), A phylogeny of the families of fossil and extant tetraodontiform fishes, Zoological Journal of the Linnean Society 139|https://doi.org/10.1111/j.1096-3642.2003.00088.x|Article lu (recherche ciblée). Synapomorphies de l'ordre : petite fente branchiale, os pariétaux et nasaux absents.
+w52|Dixon C. J., Ahyong S. T. et Schram F. R. (2003), A new hypothesis of decapod phylogeny, Crustaceana 76|https://doi.org/10.1163/156854003771997846|Article lu (recherche ciblée). Synapomorphies de Reptantia, Meiura, Brachyoures ; prolongement à la base des pinces chez homards et écrevisses.
+w53|Lindgren A. R., Giribet G. et Nishiguchi M. K. (2004), A combined approach to the phylogeny of Cephalopoda, Cladistics 20|https://doi.org/10.1111/j.1096-0031.2004.00032.x|Article lu (recherche ciblée). Poche à encre propre aux coléoïdes ; tentacules des décapodiformes ; coquille externe ancestrale.
+w54|Smith A. B. (1997), Echinoderm larvae and phylogeny, Annual Review of Ecology and Systematics 28|https://doi.org/10.1146/annurev.ecolsys.28.1.219|Article lu (recherche ciblée). Crinoïdes à part, oursins et concombres de mer réunis ; place des ophiures non tranchée.
+w55|Spatafora J. W. et al. (2006), A five-gene phylogeny of Pezizomycotina, Mycologia 98|https://doi.org/10.1080/15572536.2006.11832630|Article lu (recherche ciblée). Asques à couvercle : caractère diagnostique des pézizales, perdu chez les truffes.
+w56|Gibbons N. E. et Murray R. G. E. (1978), Proposals concerning the higher taxa of Bacteria, International Journal of Systematic Bacteriology 28|https://doi.org/10.1099/00207713-28-1-1|Article lu (recherche ciblée). Crée Gracilicutes (gracilis, mince) et Firmacutes, aujourd'hui Firmicutes (firmus, solide), d'après la paroi.
+w57|Cavalier-Smith T. et Chao E. E. (2004), Protalveolate phylogeny and systematics, European Journal of Protistology 40|https://doi.org/10.1016/j.ejop.2004.01.002|Article lu (recherche ciblée). Crée le nom Myzozoa, d'après la façon de se nourrir en aspirant la proie.
+w58|Kress W. J. et al. (2001), Unraveling the evolutionary radiation of the families of the Zingiberales, Systematic Biology 50|https://doi.org/10.1080/106351501753462885|Article lu (recherche ciblée). Tableau 2 lu : ovaire infère et étamine perdue pour l'ordre ; staminodes pour les familles du gingembre.
+w59|Grass Phylogeny Working Group (2001), Phylogeny and subfamilial classification of the grasses, Annals of the Missouri Botanical Garden 88|https://doi.org/10.2307/3298585|Article lu (recherche ciblée). Caryopse et embryon propres aux graminées ; vrais épillets apparus juste après ; clade BOP incertain à cette date.
+w60|Potter D. et al. (2007), Phylogeny and classification of Rosaceae, Plant Systematics and Evolution 266|https://doi.org/10.1007/s00606-007-0539-9|Article lu (recherche ciblée). Pas de synapomorphie visible sûre pour la famille ; 17 chromosomes et ovaire soudé à la coupe chez les malées.
+w61|Alverson W. S. et al. (1999), Phylogeny of the core Malvales, American Journal of Botany 86|https://doi.org/10.2307/2656928|Article lu (recherche ciblée). Les anthères à une loge seraient apparues au moins deux fois chez les malvathèques.
+w62|Wojciechowski M. F., Lavin M. et Sanderson M. J. (2004), A phylogeny of legumes, American Journal of Botany 91|https://doi.org/10.3732/ajb.91.11.1846|Article lu (recherche ciblée). Composition du clade IRLC ; les phaséolées, au sens classique, ne sont pas monophylétiques.
+w63|Schaefer H. et Renner S. S. (2011), Phylogenetic relationships in the order Cucurbitales and a new classification of the gourd family, Taxon 60|https://doi.org/10.1002/tax.601011|Article lu (recherche ciblée). Descriptions des bénincasées et des cucurbitées lues : pollen réticulé d'un côté, à épines de l'autre.
+w64|Clement W. L. et Weiblen G. D. (2009), Morphological evolution in the mulberry family, Systematic Botany 34|https://doi.org/10.1600/036364409789271155|Article lu (recherche ciblée). Seule une combinaison de caractères, dont le latex, reconnaît la famille.
+w65|Chase M. W. (2004), Monocot relationships : an overview, American Journal of Botany 91|https://doi.org/10.3732/ajb.91.10.1645|Article lu (recherche ciblée). Caractères des monocotylédones, liliales, asparagales et commélinidées.
+w66|Soltis P. S. et Soltis D. E. (2004), The origin and diversification of angiosperms, American Journal of Botany 91|https://doi.org/10.3732/ajb.91.10.1614|Article lu (recherche ciblée). Carpelle et double fécondation ; pollen à trois ouvertures, seule synapomorphie visible des eudicotylédones.
+w67|Crawford N. G. et al. (2015), A phylogenomic analysis of turtles, Molecular Phylogenetics and Evolution 83|https://doi.org/10.1016/j.ympev.2014.10.021|Article lu (recherche ciblée). Crée et définit le nom Archelosauria.
+w68|D'Elía G., Fabre P.-H. et Lessa E. P. (2019), Rodent systematics in an age of discovery, Journal of Mammalogy 100|https://doi.org/10.1093/jmammal/gyy179|Article lu (recherche ciblée). Crée le sous-ordre Supramyomorpha.
+w69|Sharma P. P. et al. (2014), Phylogenomic interrogation of Arachnida, Molecular Biology and Evolution 31|https://doi.org/10.1093/molbev/msu235|Article lu (recherche ciblée). Crée le nom Arachnopulmonata ; poumons en feuillets : une seule origine possible.
+w70|Regier J. C. et al. (2010), Arthropod relationships revealed by phylogenomic analysis, Nature 463|https://doi.org/10.1038/nature08742|Article lu (recherche ciblée). Crée le nom Multicrustacea, « nombreux crustacés ».

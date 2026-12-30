@@ -1,0 +1,52 @@
+Eubactéries|absence de noyau|A|Les archées sans noyau n'en ont pas non plus : c'est l'état ancestral.|Peptidoglycane : la cotte de mailles des eubactéries.
+Eucaryotes|membrane plasmique|A|Tous les êtres vivants en ont une.|Eu-caryote : « vrai noyau ».
+Amœbozoaires|noyau|A|Tous les eucaryotes en ont un.|Une amibe avance un faux pied (pseudo-pode) et avale.
+Opisthocontes|mitochondries|A|Héritées de l'ancêtre des eucaryotes.|Opistho- = derrière : le flagelle pousse, comme chez le spermatozoïde.
+Dicaryomycètes|paroi de chitine|A|D'après le poly, la chitine est une synapomorphie des opisthocontes.|Di-caryon : deux noyaux par cellule.
+Ascomycètes|hyphes à dicaryons|A|Partagées avec les basidiomycètes.|Asque = outre : les spores sont dans un sac.
+Basidiomycètes|hyphes à dicaryons|A|Partagées avec les ascomycètes.|Baside = petit socle : les spores sont posées dessus.
+Choano-organismes|flagelle propulseur|A|Déjà présent chez l'ancêtre des opisthocontes.|Choane = entonnoir : la collerette autour du flagelle.
+Métazoaires|cellule à collerette|A|Déjà présente chez les choano-organismes.|Collagène : la colle des animaux.
+Porifères|collagène|A|Partagé par tous les métazoaires.|Pori-fère : qui porte des pores.
+Eumétazoaires|desmosomes|A|Partagés avec les éponges.|Des vrais tissus posés sur une lame basale.
+Cnidaires|cellules nerveuses|A|Déjà présentes chez l'ancêtre des eumétazoaires.|Cnidé = ortie : ça pique.
+Bilatériens|symétrie radiaire|G|C'est celle des cnidaires. Celle des étoiles de mer est apparue secondairement.|Bi-latéral : deux côtés, une gauche et une droite.
+Protostomiens|mésoderme|A|Partagé par tous les bilatériens.|Orthogonal : un système nerveux en échelle, à angles droits.
+Ecdysozoaires|corps segmenté|C|Les nématodes ne sont pas segmentés et les annélides le sont.|Ecdysiaste : qui se déshabille. Ils muent.
+Nématodes|mue de la cuticule|A|Partagée par tous les ecdysozoaires.|C. elegans : toujours le même nombre de cellules.
+Panarthropodes|mue de la cuticule|A|Partagée avec les nématodes.|Tardigrade, péripate, mouche : des pattes par paires.
+Euarthropodes|appendices pairs|A|Partagés avec les tardigrades et les onychophores.|Arthro-pode : pied articulé.
+Chélicérates|appendices articulés|A|Partagés par tous les euarthropodes.|Chélicère : une pince devant la bouche, pas d'antennes.
+Arachnides|huit yeux|G|Leur nombre varie, et les scorpions en ont souvent d'autres nombres.|Quatre paires de pattes : on compte jusqu'à huit.
+Scorpionides|quatre paires de pattes marcheuses|A|Partagées par tous les arachnides.|Des pinces devant, un aiguillon derrière.
+Aranéides|chélicères|A|Partagées par tous les chélicérates.|Venin, soie : la trousse de l'araignée.
+Antennates|yeux composés|A|Déjà présents chez l'ancêtre des euarthropodes.|Antennates : ils ont des antennes. Les araignées, non.
+Hexapodes|antennes|A|Partagées avec les myriapodes et les crustacés.|Hexa-pode : six pattes.
+Insectes|trois paires de pattes|A|Partagées avec les collemboles.|Insecte : pièces buccales au grand jour.
+Ptérygotes|six pattes|A|Partagées par tous les hexapodes.|Ptéro- = aile, comme dans ptérodactyle.
+Spiraliens|système nerveux de type orthogonal|A|Partagé par tous les protostomiens.|L'œuf se divise en spirale.
+Plathelminthes|symétrie bilatérale|A|Partagée par les bilatériens.|Plat-helminthe : ver plat. Une seule porte pour entrer et sortir.
+Annélides|corps allongé en forme de ver|C|Les nématodes et les plathelminthes ont aussi cette forme.|Annelé : des anneaux et un circuit sanguin fermé.
+Mollusques|coquille|G|Absente du poly comme synapomorphie, et perdue chez la pieuvre.|Un manteau sur le dos et une râpe (radula) dans la bouche.
+Échinodermes|symétrie bilatérale de la larve|A|Héritée de l'ancêtre des bilatériens.|Échino-derme : peau de hérisson, en calcite.
+Chordés|vertèbres|G|Propres aux vertébrés : l'amphioxus et l'ascidie n'en ont pas.|Chordé : une corde dans le dos.
+Céphalocordés|corde dorsale|A|Partagée par tous les chordés.|Céphalo-cordé : la corde va jusque dans la tête.
+Urochordés|corde dorsale|A|Partagée par tous les chordés.|L'ascidie porte une tunique.
+Vertébrés|mâchoire|G|Propre aux gnathostomes : la lamproie n'en a pas.|Vertèbres et crâne vont ensemble.
+Gnathostomes|crâne|A|Partagé avec la lamproie et la myxine.|Gnatho-stome : bouche à mâchoire.
+Chondrichthyens|mâchoire|A|Partagée par tous les gnathostomes.|Chondro- = cartilage.
+Ostéichthyens|nageoires paires|A|Partagées avec les requins.|Ostéo- = os.
+Actinoptérygiens|écailles|A|Beaucoup d'autres vertébrés en ont : elles ne définissent pas ce groupe.|Une dent coiffée d'un capuchon d'acrodine.
+Sarcoptérygiens|os enchondral|A|Partagé avec les actinoptérygiens.|Sarco- = chair : une nageoire charnue, un seul os à la base.
+Cœlacanthes|nageoires charnues|A|Partagées par tous les sarcoptérygiens.|Cœl-acanthe : épine creuse.
+Rhipidistiens|sac aérien|A|Déjà présent chez l'ancêtre des ostéichthyens.|Poumon à alvéoles et cœur à deux oreillettes : on respire.
+Tétrapodes|poumons à alvéoles|A|Partagés avec les dipneustes.|Tétra-pode : quatre pieds, même chez le serpent qui les a perdus.
+Lissamphibiens|absence d'amnios|A|C'est l'état ancestral : les dipneustes non plus n'en ont pas.|Lis-amphibien : des côtes courtes, presque lisses.
+Amniotes|membre chiridien|A|Partagé par tous les tétrapodes.|L'amnios : une mare privée pour l'embryon.
+Mammifères|température interne élevée|C|Les oiseaux aussi, de façon indépendante.|Du lait, des poils et trois petits os dans l'oreille.
+Thériens|poils|A|Partagés avec l'ornithorynque.|Le lait sort par un téton. Chez l'ornithorynque, non.
+Euthériens|tétons|A|Partagés avec les marsupiaux.|Un corps calleux relie les deux cerveaux.
+Sauropsidés|amnios|A|Partagé avec les mammifères.|Sauro- : lézard, tortue, oiseau. De la β-kératine.
+Archosaures|β-kératine|A|Partagée par tous les sauropsidés.|Le gésier : une meule dans le ventre du crocodile et de la poule.
+Crocodiles|gésier|A|Partagé avec les oiseaux.|Le secret du crocodile est dans sa cheville.
+Oiseaux|ailes|C|Chauves-souris et insectes en ont aussi, de façon indépendante.|Rémige : la plume qui rame dans l'air.

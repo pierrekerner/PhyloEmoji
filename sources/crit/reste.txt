@@ -1,0 +1,324 @@
+Tout le vivant|||Cyanobactérie, Bourdon, † Sauropode, Beluga, Kelp géant
+Eubactéries|Eubacteria|Organismes unicellulaires sans noyau, présents dans tous les milieux.|Cyanobactérie, Staphylocoque doré, Streptocoque, Spirochète, Salmonelle
+Terrabactéries|Terrabacteria|Grande lignée réunissant notamment cyanobactéries et firmicutes.|Cyanobactérie, Staphylocoque doré, Streptocoque
+Cyanobactéries|Cyanobacteria|Bactéries réalisant la photosynthèse oxygénique, à l'origine de l'oxygène atmosphérique.|Cyanobactérie
+Firmicutes||Bactéries à paroi le plus souvent épaisse (Gram positif) : lactobacilles, staphylocoques, clostridies. Aussi nommées Bacillota.|Staphylocoque doré, Streptocoque
+Gracilicutes||Grande lignée de bactéries le plus souvent entourées de deux membranes, comme les spirochètes et les protéobactéries.|Spirochète, Bactérie, Salmonelle
+Spirochètes|Spirochaetes|Bactéries spiralées et mobiles, dont les agents de la syphilis et de la maladie de Lyme.|Spirochète
+Protéobactéries|Proteobacteria|Vaste groupe de bactéries à Gram négatif : E. coli, salmonelles, et des rhizobiums fixateurs d'azote. Aussi nommées Pseudomonadota.|Bactérie, Salmonelle
+Archées|Archaea|Micro-organismes sans noyau, distincts des eubactéries. Beaucoup vivent dans les sols et les océans, certains dans des milieux extrêmes.|Archée méthanogène, Archée halophile, Archée thermophile
+Methanobacteriati|Methanobacteriati|Archées comprenant les méthanogènes et les halophiles des milieux très salés.|Archée méthanogène, Archée halophile
+Thermoproteota|Thermoproteota|Archées dont beaucoup vivent dans des sources chaudes et acides.|Archée thermophile
+Eucaryotes|Eukaryota|Organismes dont les cellules possèdent un noyau : plantes, champignons, animaux et de nombreux unicellulaires.|Amibe, Bombyx du mûrier, Poule domestique, Girafe, Kelp géant
+Amorphea||Groupe réunissant les amœbozoaires et les opisthocontes (animaux et champignons).|Amibe, Doryphore, † Tyrannosaure, Baleine bleue, Bonobo
+Amœbozoaires|Amoebozoa|Amibes et organismes apparentés à pseudopodes lobés. Incluent les amibes libres, les myxomycètes et des parasites comme Entamoeba.|Amibe
+Opisthocontes|Opisthokonta|Groupe réunissant notamment animaux et champignons, dont les cellules mobiles portent un flagelle postérieur.|Mucor, Doryphore, † Tyrannosaure, Baleine bleue, Bonobo
+Eumycètes|Fungi|Champignons : organismes hétérotrophes à paroi contenant de la chitine. Décomposeurs, symbiotes ou parasites, ils sont plus proches des animaux que des plantes.|Mucor, Bolet, Vesse-de-loup, Morille, Aspergillus
+Mucoromycètes|Mucoromycota|Champignons dont les filaments sont le plus souvent sans cloisons : mucors et champignons des mycorhizes à arbuscules.|Mucor
+Dicaryomycètes|Dikarya|Champignons dont une phase du cycle comporte des cellules à deux noyaux. Ils réunissent ascomycètes et basidiomycètes.|Rouille du blé, Amanite tue-mouches, Levure de bière, Ergot du seigle, Aspergillus
+Basidiomycètes|Basidiomycota|Champignons dont les spores se forment sur des basides : bolets, amanites, rouilles.|Rouille du blé, Chanterelle, Bolet, Amanite tue-mouches, Vesse-de-loup
+Agaricomycètes|Agaricomycetes|Champignons à grandes fructifications : bolets, amanites, chanterelles, polypores…|Chanterelle, Bolet, Amanite tue-mouches, Champignon de Paris, Vesse-de-loup
+Agaricales||Ordre de champignons, le plus souvent à lamelles.|Amanite tue-mouches, Champignon de Paris, Vesse-de-loup
+Agaricacées|Agaricaceae|Famille du champignon de Paris et des vesses-de-loup.|Champignon de Paris, Vesse-de-loup
+Ascomycètes|Ascomycota|Champignons dont les spores se forment dans des asques : levures, morilles, truffes et la plupart des lichens.|Levure de bière, Truffe noire, Ergot du seigle, Lichen, Aspergillus
+Pézizomycotina|Pezizomycotina|Ascomycètes filamenteux, dont tous ceux qui forment des fructifications visibles.|Truffe noire, Morille, Ergot du seigle, Lichen, Aspergillus
+Pézizales|Pezizales|Ordre des morilles, des pézizes et des truffes.|Truffe noire, Morille
+Aspergillacées|Aspergillaceae|Famille des Aspergillus et des Penicillium.|Penicillium, Aspergillus
+Métazoaires|Metazoa|Animaux : organismes pluricellulaires hétérotrophes, dont les cellules communiquent et produisent du collagène.|Éponge de mer, Oursin, Faisan doré, Beluga, Bonobo
+Porifères|Porifera|Éponges : animaux fixés qui filtrent l'eau à travers un réseau de canaux tapissés de choanocytes.|Éponge de mer
+Eumétazoaires|Eumetazoa|Animaux à vrais tissus, dont des cellules nerveuses et musculaires.|Corail rouge, Oursin diadème, Canard colvert, Dauphin, Bonobo
+Cnidaires|Cnidaria|Animaux dotés de cellules urticantes, les cnidocytes : méduses, coraux, anémones.|Corail rouge, Anémone de mer, Méduse lune, Hydre d'eau douce, Physalie
+Anthozoaires|Anthozoa|Cnidaires sans phase méduse : coraux, anémones de mer, gorgones.|Corail rouge, Anémone de mer
+Médusozoaires|Medusozoa|Cnidaires dont le cycle comprend le plus souvent une méduse.|Méduse lune, Hydre d'eau douce, Physalie
+Scyphozoaires|Scyphozoa|Cnidaires dont la phase méduse domine le cycle de vie.|Méduse lune
+Hydrozoaires|Hydrozoa|Cnidaires souvent coloniaux, alternant dans bien des cas polype et méduse : hydres, physalie.|Hydre d'eau douce, Physalie
+Bilatériens|Bilateria|Animaux à symétrie bilatérale, avec un axe tête-queue et un axe dos-ventre. Ils forment l'immense majorité des animaux.|Rotifère, Ascidie, Oie cendrée, Orque, Bonobo
+Protostomiens|Protostomia|Bilatériens dont la bouche dérive classiquement du premier orifice de l'embryon. Leur chaîne nerveuse est généralement ventrale.|Rotifère, Ascaris, Tourteau, Fourmi rousse, Puce
+Spiraliens|Spiralia|Protostomiens comprenant mollusques, annélides et plathelminthes. Beaucoup ont un embryon à segmentation spirale.|Rotifère, Calmar, Huître creuse, Escargot de Bourgogne, Sangsue
+Rotifères|Rotifera|Animaux microscopiques à couronne de cils, surtout d'eau douce. Certains survivent à la dessiccation.|Rotifère
+Mollusques|Mollusca|Animaux à corps mou, souvent protégés par une coquille : escargots, huîtres, pieuvres.|Chiton, Calmar, Pieuvre commune, Moule, Limace
+Polyplacophores|Polyplacophora|Mollusques marins à huit plaques dorsales articulées, qui broutent les rochers.|Chiton
+Conchifères|Conchifera|Mollusques à coquille d'une ou deux pièces, parfois réduite ou perdue.|Nautile, Seiche, Huître creuse, Cône, Limace
+Céphalopodes|Cephalopoda|Mollusques marins à bras ou tentacules entourant la bouche et à cerveau développé.|Nautile, Calmar, Seiche, Pieuvre commune
+Nautiles|Nautiloidea|Céphalopodes à coquille externe cloisonnée.|Nautile
+Coléoïdes|Coleoidea|Céphalopodes à coquille interne, réduite ou absente : pieuvres, calmars, seiches.|Calmar, Seiche, Pieuvre commune
+Décapodiformes|Decapodiformes|Céphalopodes à huit bras et deux tentacules : calmars et seiches.|Calmar, Seiche
+Octopodes|Octopoda|Céphalopodes à huit bras : les pieuvres.|Pieuvre commune
+Bivalves|Bivalvia|Mollusques à coquille en deux valves, le plus souvent filtreurs.|Huître creuse, Moule
+Gastéropodes|Gastropoda|Mollusques comprenant escargots, limaces et cônes. Leur corps subit une torsion au cours du développement.|Cône, Escargot de Bourgogne, Limace
+Stylommatophores|Stylommatophora|Gastéropodes terrestres, escargots et limaces, aux yeux portés par des tentacules.|Escargot de Bourgogne, Limace
+Annélides|Annelida|Vers au corps segmenté : vers de terre, sangsues et de nombreux vers marins.|Ver de terre, Sangsue
+Ecdysozoaires|Ecdysozoa|Protostomiens qui grandissent par mues : nématodes, arthropodes et groupes voisins.|Nématode, Cloporte, Phasme, Ver luisant, Puce
+Nématodes|Nematoda|Vers ronds non segmentés, libres ou parasites, extrêmement abondants dans les sols et les sédiments.|Nématode, Ascaris
+Panarthropodes|Panarthropoda|Groupe réunissant arthropodes, onychophores et tardigrades, au corps segmenté et portant des pattes.|Tardigrade, Homard américain, Mante religieuse, Ver luisant, Puce
+Tardigrades|Tardigrada|Animaux microscopiques à huit pattes. Beaucoup supportent la dessiccation en suspendant leur activité.|Tardigrade
+Euarthropodes|Euarthropoda|Animaux à squelette externe articulé : arachnides, myriapodes, crustacés, insectes.|Tique, Écrevisse, Cafard, Scarabée sacré, Puce
+Chélicérates|Chelicerata|Arthropodes sans antennes, dont les premiers appendices sont des chélicères : araignées, scorpions, limules.|Tique, Araignée épeire, Scorpion, Limule
+Arachnides|Arachnida|Chélicérates à huit pattes : araignées, scorpions, acariens, opilions.|Tique, Araignée épeire, Scorpion
+Arachnopulmonés|Arachnopulmonata|Arachnides respirant par des poumons en feuillets, au moins à l'origine.|Araignée épeire, Scorpion
+Xiphosures|Xiphosura|Arthropodes marins à bouclier, représentés aujourd'hui par quatre espèces de limules.|Limule
+Antennates|Antennata|Arthropodes à antennes et à mandibules : myriapodes, crustacés, insectes. On les nomme aussi mandibulates.|Scolopendre, Crabe araignée japonais, Puceron, Lucane cerf-volant, Puce
+Myriapodes|Myriapoda|Arthropodes terrestres à nombreuses pattes : scolopendres, lithobies, iules.|Scolopendre, Iule
+Pancrustacés|Pancrustacea|Groupe réunissant hexapodes et crustacés : les insectes sont nichés parmi les crustacés.|Balane, Libellule, Punaise de lit, Lucane cerf-volant, Puce
+Multicrustacés|Multicrustacea|Une partie des crustacés : crabes, crevettes, cloportes, balanes, copépodes. L'ensemble des « crustacés » est paraphylétique si l'on en exclut les insectes.|Balane, Cloporte, Homard américain, Bernard-l'ermite, Crabe araignée japonais
+Malacostracés|Malacostraca|Grand groupe de crustacés : crabes, crevettes, cloportes…|Cloporte, Crevette, Écrevisse, Bernard-l'ermite, Crabe araignée japonais
+Décapodes|Decapoda|Crustacés à cinq paires de pattes thoraciques : crabes, homards, crevettes.|Crevette, Homard américain, Écrevisse, Bernard-l'ermite, Crabe araignée japonais
+Reptantia||Décapodes marcheurs : homards, langoustes, crabes, bernard-l'ermite.|Homard américain, Écrevisse, Bernard-l'ermite, Tourteau, Crabe araignée japonais
+Astacidés|Astacidea|Homards, langoustines et écrevisses.|Homard américain, Écrevisse
+Meiura||Groupe réunissant les bernard-l'ermite et les vrais crabes.|Bernard-l'ermite, Tourteau, Crabe araignée japonais
+Brachyoures|Brachyura|Crabes, à abdomen court replié sous le corps.|Tourteau, Crabe araignée japonais
+Hexapodes|Hexapoda|Arthropodes au corps en trois parties et à trois paires de pattes : insectes, collemboles et groupes proches.|Libellule, Cafard, Abeille domestique, Doryphore, Puce
+Insectes|Insecta|Hexapodes à pièces buccales externes, à trois paires de pattes et souvent ailés. Environ un million d'espèces décrites.|Libellule, Cafard, Abeille domestique, Doryphore, Puce
+Ptérygotes|Pterygota|Insectes ailés, y compris ceux qui ont perdu leurs ailes, comme les puces.|Libellule, Cafard, Abeille domestique, Doryphore, Puce
+Odonates|Odonata|Libellules et demoiselles, prédatrices en vol. Larves aquatiques.|Libellule
+Néoptères|Neoptera|Insectes capables de replier leurs ailes à plat sur l'abdomen.|Perce-oreille, Termite, Abeille domestique, Doryphore, Puce
+Polynéoptères|Polyneoptera|Grillons, sauterelles, mantes, phasmes, blattes, termites, perce-oreilles…|Perce-oreille, Grillon, Phasme, Mante religieuse, Termite
+Dermaptères|Dermaptera|Perce-oreilles, à abdomen terminé par une pince.|Perce-oreille
+Orthoptères|Orthoptera|Grillons, criquets et sauterelles, à pattes postérieures adaptées au saut.|Grillon, Sauterelle
+Phasmes|Phasmatodea|Insectes imitant des branches ou des feuilles.|Phasme
+Dictyoptères|Dictyoptera|Mantes, blattes et termites. Les œufs sont pondus dans une oothèque, sauf chez la plupart des termites.|Mante religieuse, Cafard, Termite
+Mantes|Mantodea|Mantes : insectes prédateurs à pattes avant ravisseuses.|Mante religieuse
+Blattes et termites|Blattodea|Blattes et termites. Les termites sont des blattes sociales.|Cafard, Termite
+Hémiptères|Hemiptera|Insectes à rostre piqueur-suceur : punaises, cigales, pucerons.|Puceron, Punaise de lit, Cigale
+Holométaboles|Holometabola|Insectes à métamorphose complète, avec larve, nymphe et adulte.|Guêpe, Bourdon, Coccinelle, Phrygane (porte-bois), Puce
+Hyménoptères|Hymenoptera|Abeilles, fourmis, guêpes et de nombreuses espèces parasitoïdes. Certaines sont sociales.|Guêpe, Fourmi rousse, Abeille domestique, Bourdon
+Apidés|Apidae|Famille des abeilles domestiques et des bourdons.|Abeille domestique, Bourdon
+Coléoptères|Coleoptera|Insectes à élytres rigides. C'est l'ordre qui compte le plus d'espèces décrites.|Ver luisant, Scarabée sacré, Lucane cerf-volant, Coccinelle, Doryphore
+Scarabéoïdes|Scarabaeoidea|Scarabées, hannetons et lucanes, aux antennes terminées en lamelles.|Scarabée sacré, Lucane cerf-volant
+Cucujiformes|Cucujiformia|Très grand groupe de coléoptères : coccinelles, chrysomèles, charançons, longicornes.|Coccinelle, Doryphore
+Panorpides|Panorpida|Groupe réunissant papillons, phryganes, mouches et puces.|Papillon Monarque, Bombyx du mûrier, Moustique, Mouche, Puce
+Amphiesménoptères|Amphiesmenoptera|Groupe réunissant les papillons et les phryganes.|Papillon Monarque, Bombyx du mûrier, Phrygane (porte-bois)
+Lépidoptères|Lepidoptera|Papillons, aux ailes couvertes d'écailles.|Papillon Monarque, Bombyx du mûrier
+Trichoptères|Trichoptera|Insectes à ailes velues, groupe frère des papillons. Beaucoup de larves aquatiques se construisent un fourreau.|Phrygane (porte-bois)
+Antliophores|Antliophora|Groupe réunissant les mouches, les moustiques et les puces.|Moustique, Mouche, Drosophile, Puce
+Diptères|Diptera|Mouches et moustiques : une seule paire d'ailes, la seconde étant réduite à des balanciers.|Moustique, Mouche, Drosophile
+Schizophores|Schizophora|Mouches qui sortent de leur puparium à l'aide d'une vésicule gonflable sur la tête.|Mouche, Drosophile
+Siphonaptères|Siphonaptera|Puces : insectes sans ailes, parasites externes, aux pattes postérieures sauteuses.|Puce
+Deutérostomiens|Deuterostomia|Bilatériens dont l'anus dérive classiquement du premier orifice de l'embryon : échinodermes et chordés.|Crinoïde, Iguane vert, Ornithorynque, Chèvre, Bonobo
+Échinodermes|Echinodermata|Animaux marins à squelette calcaire interne et à symétrie d'ordre cinq chez l'adulte.|Crinoïde, Étoile de mer, Ophiure, Oursin, Holothurie (concombre de mer)
+Crinoïdes|Crinoidea|Lis de mer et comatules : échinodermes filtreurs à bras plumeux.|Crinoïde
+Éleuthérozoaires|Eleutherozoa|Tous les échinodermes actuels sauf les crinoïdes.|Étoile de mer, Ophiure, Oursin, Oursin diadème, Holothurie (concombre de mer)
+Astérozoaires|Asterozoa|Groupe réunissant étoiles de mer et ophiures.|Étoile de mer, Ophiure
+Astéroïdes|Asteroidea|Étoiles de mer.|Étoile de mer
+Ophiuroïdes|Ophiuroidea|Échinodermes à bras fins et souples, bien distincts du disque central.|Ophiure
+Échinozoaires|Echinozoa|Groupe réunissant oursins et holothuries.|Oursin, Oursin diadème, Holothurie (concombre de mer)
+Échinoïdes|Echinoidea|Oursins, au corps enfermé dans un test couvert de piquants.|Oursin, Oursin diadème
+Holothuroïdes|Holothuroidea|Concombres de mer, au corps mou et allongé.|Holothurie (concombre de mer)
+Chordés|Chordata|Animaux possédant une chorde à un stade de leur vie, et un tube nerveux dorsal : urochordés, amphioxus, vertébrés.|Amphioxus, Tortue-luth, Kangourou roux, Zèbre des plaines, Bonobo
+Céphalocordés|Cephalochordata|Amphioxus : petits chordés marins sans vertèbres ni crâne, dont la chorde persiste toute la vie.|Amphioxus
+Olfactoriens|Olfactores|Groupe réunissant les urochordés et les vertébrés.|Ascidie, Tortue-luth, Kangourou roux, Zèbre des plaines, Bonobo
+Urochordés|Urochordata|Chordés marins entourés d'une tunique. La chorde est présente dans la queue de la larve.|Ascidie
+Vertébrés|Vertebrata|Chordés à crâne, et le plus souvent à vertèbres.|Myxine, Alligator, Koala, Zèbre des plaines, Bonobo
+Cyclostomes|Cyclostomata|Lamproies et myxines : vertébrés actuels sans mâchoires.|Myxine, Lamproie
+Myxinoïdes|Myxinoidea|Vertébrés marins sans mâchoires, aux yeux très réduits. Ils sécrètent un mucus abondant.|Myxine
+Lamproies|Petromyzontida|Vertébrés sans mâchoires, à bouche en ventouse. Certaines espèces se nourrissent sur d'autres poissons ; la larve est filtreuse.|Lamproie
+Gnathostomes|Gnathostomata|Vertébrés à mâchoires : l'immense majorité des vertébrés actuels.|Chimère, Gavial, Wombat, Âne, Bonobo
+Chondrichthyens|Chondrichthyes|Vertébrés à squelette cartilagineux : requins, raies et chimères.|Chimère, Grand requin blanc, Requin-marteau, Raie manta
+Holocéphales|Holocephali|Chimères : leur mâchoire supérieure est soudée au crâne.|Chimère
+Élasmobranches|Elasmobranchii|Requins et raies, à cinq à sept paires de fentes branchiales.|Grand requin blanc, Requin-marteau, Raie manta
+Sélaciens|Selachii|Les requins.|Grand requin blanc, Requin-marteau
+Raies|Batoidea|Les raies, au corps aplati et aux fentes branchiales ventrales.|Raie manta
+Ostéichthyens|Osteichthyes|Vertébrés à os endochondral et à poumons ou vessie natatoire. Le groupe comprend les tétrapodes.|Esturgeon, † Sauropode, Éléphant de savane d'Afrique, Tapir, Bonobo
+Actinoptérygiens|Actinopterygii|Poissons à nageoires soutenues par des rayons : environ la moitié des espèces de vertébrés.|Esturgeon, Piranha, Morue, Sole, Poisson-lune
+Téléostéens|Teleostei|Plus de 95 % des actinoptérygiens actuels. Leur mâchoire supérieure mobile se projette vers l'avant.|Anguille, Poisson-chat, Morue, Sole, Poisson-lune
+Clupéocéphales|Clupeocephala|Immense majorité des téléostéens, sans les anguilles ni quelques lignées anciennes.|Carpe commune, Brochet, Hippocampe, Espadon, Poisson-lune
+Ostariophyses|Ostariophysi|Poissons surtout d'eau douce : carpes, silures, piranhas. De petits os relient en général la vessie natatoire à l'oreille interne.|Carpe commune, Poisson-zèbre, Piranha, Poisson-chat
+Cypriniformes||Ordre des carpes, des loches et des poissons-zèbres.|Carpe commune, Poisson-zèbre
+Eutéléostéens|Euteleostei|Grand groupe de téléostéens : saumons, brochets, morues, perches…|Brochet, Morue, Poisson-clown, Perche, Poisson-lune
+Salmoniformes||Saumons, truites et ombles, à petite nageoire adipeuse.|Truite, Saumon de l'Atlantique
+Acanthomorphes|Acanthomorpha|Poissons à vraies épines dans les nageoires, et leurs parents comme la morue.|Morue, Thon rouge, Sole, Perche, Poisson-lune
+Acanthoptérygiens|Acanthopterygii|Vaste groupe de téléostéens à rayons épineux dans les nageoires : perche, thons, hippocampes.|Hippocampe, Poisson-clown, Espadon, Poisson-ange, Poisson-lune
+Carangaires|Carangaria|Groupe réunissant notamment carangues, espadons et poissons plats.|Sole, Espadon
+Eupercaires|Eupercaria|Très grand groupe de poissons : perches, poissons-anges, poissons-ballons…|Perche, Poisson-ange, Poisson-porc-épic, Poisson-lune
+Tétraodontiformes|Tetraodontiformes|Ordre des poissons-ballons, des poissons-porcs-épics et des poissons-lunes.|Poisson-porc-épic, Poisson-lune
+Sarcoptérygiens|Sarcopterygii|Vertébrés à membres charnus, rattachés au corps par un seul os : cœlacanthes, dipneustes, tétrapodes.|Cœlacanthe, Coucou gris, Fourmilier géant, Panthère des neiges, Bonobo
+Rhipidistiens|Rhipidistia|Groupe réunissant les dipneustes et les tétrapodes.|Dipneuste, Pigeon biset, Taupe, Lion, Bonobo
+Dipneustes|Dipnoi|Poissons à nageoires charnues, capables de respirer avec un ou deux poumons. Ils vivent en Afrique, en Australie et en Amérique du Sud.|Dipneuste
+Tétrapodes|Tetrapoda|Vertébrés à quatre membres munis de doigts, ou descendant d'ancêtres qui en avaient, comme les serpents.|Cécilie, Pigeon biset, Taupe, Lion, Bonobo
+Lissamphibiens|Lissamphibia|Amphibiens actuels, à peau nue et perméable : anoures, urodèles et gymnophiones.|Cécilie, Grenouille rousse, Rainette verte, Axolotl, Triton crêté
+Gymnophiones|Gymnophiona|Amphibiens sans pattes au corps annelé, le plus souvent fouisseurs et tropicaux.|Cécilie
+Batraciens|Batrachia|Groupe réunissant les anoures et les urodèles.|Grenouille rousse, Crapaud commun, Rainette verte, Axolotl, Triton crêté
+Anoures|Anura|Grenouilles et crapauds : amphibiens sans queue à l'âge adulte.|Grenouille rousse, Crapaud commun, Rainette verte
+Hyloïdes|Hyloidea|Grand groupe réunissant crapauds et rainettes.|Crapaud commun, Rainette verte
+Urodèles|Urodela|Salamandres et tritons : amphibiens à queue.|Axolotl, Salamandre tachetée, Triton crêté
+Salamandridés|Salamandridae|Famille des salamandres vraies et des tritons.|Salamandre tachetée, Triton crêté
+Amniotes|Amniota|Vertébrés dont l'embryon se développe dans une poche de liquide, l'amnios : mammifères et sauropsidés.|Tuatara, Corbeau freux, Roussette, Serval, Bonobo
+Sauropsidés|Sauropsida|Groupe réunissant tortues, lézards, serpents, crocodiles et oiseaux.|Tuatara, Alligator, Cygne, Moineau domestique, Colibri
+Lépidosaures|Lepidosauria|Lézards, serpents et sphénodon.|Tuatara, Lézard des murailles, Mamba noir, Caméléon, Orvet
+Rhynchocéphales|Rhynchocephalia|Une seule espèce actuelle, le tuatara. Groupe frère des squamates, il était diversifié au Mésozoïque.|Tuatara
+Squamates|Squamata|Lézards et serpents : plus de 10 000 espèces.|Gecko, Python réticulé, Mamba noir, Caméléon, Orvet
+Geckos|Gekkota|Geckos et espèces proches, souvent nocturnes et dotés de doigts adhésifs.|Gecko
+Lacertoïdes|Lacertoidea|Lézards, téjus et amphisbènes.|Lézard des murailles
+Toxicofères|Toxicofera|Groupe réunissant serpents, iguaniens et anguimorphes, établi par les données moléculaires.|Python réticulé, Cobra royal, Vipère aspic, Iguane vert, Orvet
+Serpents|Serpentes|Squamates sans pattes, aux mâchoires très mobiles. Leurs ancêtres avaient quatre membres.|Python réticulé, Cobra royal, Mamba noir, Vipère aspic
+Pythonidés|Pythonidae|Serpents constricteurs sans venin, d'Afrique, d'Asie et d'Australie.|Python réticulé
+Colubroïdes|Colubroidea|Vaste groupe de serpents comprenant vipères, cobras et couleuvres.|Cobra royal, Mamba noir, Vipère aspic
+Élapidés|Elapidae|Serpents venimeux à crochets fixes à l'avant de la mâchoire : cobras, mambas, serpents marins.|Cobra royal, Mamba noir
+Vipéridés|Viperidae|Serpents venimeux à longs crochets repliables.|Vipère aspic
+Iguaniens|Iguania|Iguanes, caméléons et agames.|Caméléon, Iguane vert
+Anguimorphes|Anguimorpha|Varans, orvets et héloderme.|Varan de Komodo, Orvet
+Archélosaures|Archelosauria|Groupe réunissant tortues, crocodiles et oiseaux, établi par les données moléculaires.|Tortue, Autruche, Pigeon biset, Hibou grand-duc, Colibri
+Chéloniens|Testudines|Tortues, à carapace formée notamment par les côtes et les vertèbres.|Tortue, Tortue marine, Tortue-luth
+Testudinidés|Testudinidae|Tortues terrestres.|Tortue
+Tortues marines|Chelonioidea|Tortues à pattes en palettes natatoires.|Tortue marine, Tortue-luth
+Archosaures|Archosauria|Groupe réunissant crocodiliens, ptérosaures et dinosaures, dont les oiseaux.|Alligator, Paon, Faucon pèlerin, Aigle royal, Colibri
+Crocodiliens|Crocodylia|Crocodiles, alligators et gavials. Ce sont les plus proches parents actuels des oiseaux.|Alligator, Crocodile du Nil, Gavial
+Longirostres||Groupe réunissant crocodiles et gavials, d'après les données moléculaires. La forme du museau suggérait autrefois un autre regroupement.|Crocodile du Nil, Gavial
+Ornithodires|Ornithodira|Lignée des ptérosaures et des dinosaures, oiseaux compris.|† Ptéranodon, Faisan doré, Cacatoès, Aigle royal, Colibri
+Ptérosaures|Pterosauria|Reptiles volants du Mésozoïque, les premiers vertébrés à vol battu. Ce ne sont pas des dinosaures.|† Ptéranodon
+Dinosaures|Dinosauria|Ornithischiens et saurischiens. Les oiseaux en sont les seuls représentants actuels.|† Tricératops, Canard colvert, Inséparable, Vautour fauve, Colibri
+Ornithischiens|Ornithischia|Dinosaures surtout herbivores, au pubis dirigé vers l'arrière : tricératops, stégosaure. Les oiseaux n'en font pas partie.|† Tricératops
+Saurischiens|Saurischia|Groupe réunissant sauropodomorphes et théropodes, dont les oiseaux.|† Sauropode, Canard colvert, Inséparable, Vautour fauve, Colibri
+Sauropodomorphes|Sauropodomorpha|Dinosaures herbivores à long cou et petite tête.|† Sauropode
+Théropodes|Theropoda|Dinosaures bipèdes, dont font partie les oiseaux actuels.|† Tyrannosaure, Cygne, Ara bleu, Vautour fauve, Colibri
+Maniraptoriens|Maniraptora|Dinosaures à plumes proches des oiseaux, et oiseaux eux-mêmes.|† Vélociraptor, Oie cendrée, Ara bleu, Vautour fauve, Colibri
+Oiseaux|Aves|Dinosaures théropodes à plumes et à bec, dont environ 11 000 espèces vivent aujourd'hui.|Autruche, Flamant rose, Corbeau freux, Martin-pêcheur, Colibri
+Paléognathes|Palaeognathae|Autruches, émeus, kiwis et tinamous. La plupart ne volent pas.|Autruche, Kiwi austral
+Néognathes|Neognathae|Tous les oiseaux actuels sauf les paléognathes : galloansérés et néoaves.|Poule domestique, Grèbe huppé, Hirondelle rustique, Martin-pêcheur, Colibri
+Galloansérés|Galloanserae|Groupe réunissant galliformes et ansériformes.|Poule domestique, Paon, Faisan doré, Canard colvert, Oie cendrée
+Galliformes||Poules, paons, faisans, dindons, cailles et pintades.|Poule domestique, Paon, Dindon, Faisan doré
+Phasianidés|Phasianidae|Famille des poules, paons, faisans, dindons et perdrix. Les mâles sont souvent plus colorés.|Poule domestique, Paon, Dindon, Faisan doré
+Ansériformes|Anseriformes|Canards, oies, cygnes et kamichis.|Canard colvert, Cygne, Oie cendrée
+Anatidés|Anatidae|Canards, oies et cygnes.|Canard colvert, Cygne, Oie cendrée
+Ansérinés|Anserinae|Oies et cygnes.|Cygne, Oie cendrée
+Néoaves|Neoaves|Environ 95 % des oiseaux actuels. Ses grandes lignées se sont séparées en peu de temps, autour de la crise Crétacé-Paléogène.|Flamant rose, Cacatoès, Rossignol, Pic vert, Colibri
+Mirandornithes||Groupe réunissant flamants et grèbes, première lignée à se séparer des autres néoaves.|Flamant rose, Grèbe huppé
+Columbaves||Groupe réunissant pigeons, gangas, coucous, outardes et touracos.|Coucou gris, Pigeon biset, † Dodo
+Cuculiformes||Ordre des coucous. Certaines espèces pondent dans le nid d'autres oiseaux.|Coucou gris
+Columbiformes||Pigeons, tourterelles et dodo.|Pigeon biset, † Dodo
+Telluraves||Groupe réunissant Afroaves (rapaces, chouettes, pics) et Australaves (faucons, perroquets, passereaux).|Faucon pèlerin, Ara bleu, Moineau domestique, Aigle royal, Pic vert
+Australaves||Groupe réunissant cariamas, faucons, perroquets et passereaux.|Faucon pèlerin, Inséparable, Corbeau freux, Mésange bleue, Rouge-gorge
+Falconiformes||Faucons et caracaras, plus proches des perroquets et des passereaux que des aigles.|Faucon pèlerin
+Psittaciformes||Perroquets : bec crochu, et deux doigts dirigés vers l'arrière.|Cacatoès, Inséparable, Ara bleu
+Passériformes|Passeriformes|Moineaux, corbeaux, mésanges, hirondelles… : plus de la moitié des espèces d'oiseaux.|Corbeau freux, Hirondelle rustique, Mésange bleue, Moineau domestique, Rouge-gorge
+Passérides|Passerides|Vaste groupe de passereaux : moineaux, mésanges, hirondelles, rossignols… Les corbeaux n'en font pas partie.|Hirondelle rustique, Mésange bleue, Moineau domestique, Rossignol, Rouge-gorge
+Sylviides|Sylviida|Passereaux comprenant mésanges, hirondelles, fauvettes et alouettes.|Hirondelle rustique, Mésange bleue
+Muscicapidés|Muscicapidae|Famille du rouge-gorge, du rossignol, des gobemouches et des traquets.|Rossignol, Rouge-gorge
+Afroaves||Groupe réunissant notamment aigles, vautours, chouettes, pics, toucans et martins-pêcheurs.|Hibou grand-duc, Aigle royal, Vautour fauve, Martin-pêcheur, Pic vert
+Strigiformes||Hiboux et chouettes : rapaces au vol silencieux et à l'ouïe fine.|Hibou grand-duc
+Accipitriformes||Aigles, buses, milans, éperviers et vautours de l'Ancien Monde.|Aigle royal, Vautour fauve
+Coraciiformes||Martins-pêcheurs, guêpiers et rolliers, qui nichent dans des cavités.|Martin-pêcheur
+Piciformes||Pics, toucans et barbus. Deux doigts sont dirigés vers l'arrière.|Toucan, Pic vert
+Élémentaves|Elementaves|Groupe proposé en 2024 à partir de génomes complets : oiseaux d'eau, colibris, martinets, grues, goélands, hoazin.|Cigogne blanche, Cormoran, Pélican blanc, Manchot empereur, Colibri
+Aequornithes||Oiseaux surtout aquatiques : manchots, hérons, pélicans, cigognes, albatros, cormorans.|Cigogne blanche, Cormoran, Héron cendré, Pélican blanc, Albatros hurleur
+Pélécaniformes|Pelecaniformes|Pris ici au sens large : pélicans, hérons, ibis, cormorans, fous et cigognes.|Cigogne blanche, Cormoran, Héron cendré, Pélican blanc
+Apodiformes||Martinets et colibris.|Colibri
+Mammifères|Mammalia|Vertébrés à poils, qui allaitent leurs petits.|Ornithorynque, Alpaga, Chèvre, Phoque, Bonobo
+Monotrèmes|Monotremata|Mammifères qui pondent des œufs et allaitent sans mamelons : ornithorynque et échidnés.|Ornithorynque, Échidné
+Thériens|Theria|Mammifères vivipares, à mamelons : marsupiaux et placentaires.|Opossum de Virginie, Pécari, Cheval, Morse, Bonobo
+Marsupiaux|Marsupialia|Mammifères dont les petits naissent très peu développés et poursuivent leur croissance accrochés à une mamelle, souvent dans une poche.|Opossum de Virginie, Kangourou roux, Koala, Wombat, Diable de Tasmanie
+Didelphimorphes|Didelphimorphia|Opossums d'Amérique.|Opossum de Virginie
+Australidelphes|Australidelphia|Groupe réunissant les marsupiaux d'Australie et un petit marsupial d'Amérique du Sud, le monito del monte.|Kangourou roux, Koala, Wombat, Diable de Tasmanie
+Diprotodontes|Diprotodontia|Marsupiaux à deux grandes incisives inférieures : kangourous, koala, wombats.|Kangourou roux, Koala, Wombat
+Vombatiformes||Groupe réunissant le koala et les wombats.|Koala, Wombat
+Dasyuromorphes|Dasyuromorphia|Marsupiaux carnivores d'Australie et de Nouvelle-Guinée.|Diable de Tasmanie
+Euthériens|Eutheria|Placentaires : mammifères dont le petit se développe longtemps dans l'utérus, relié par un placenta complexe.|Éléphant de savane d'Afrique, Hippopotame, Tapir, Mouffette, Bonobo
+Atlantogénates|Atlantogenata|Groupe réunissant afrothériens et xénarthres.|Éléphant de savane d'Afrique, Éléphant d'Asie, Dugong, Tenrec, Fourmilier géant
+Afrothériens|Afrotheria|Groupe établi par les données moléculaires : éléphants, siréniens, damans, oryctérope, tenrecs, taupes dorées.|Éléphant de savane d'Afrique, † Mammouth, Lamantin, Dugong, Tenrec
+Pénongulés|Paenungulata|Groupe réunissant éléphants, siréniens et damans.|Éléphant de savane d'Afrique, † Mammouth, Éléphant d'Asie, Lamantin, Dugong
+Proboscidiens|Proboscidea|Éléphants et mammouths, à trompe. Leurs défenses sont des incisives.|Éléphant de savane d'Afrique, † Mammouth, Éléphant d'Asie
+Siréniens|Sirenia|Lamantins et dugong : mammifères aquatiques herbivores.|Lamantin, Dugong
+Tubulidentés|Tubulidentata|Une seule espèce actuelle, l'oryctérope, aux dents formées de fins tubes accolés.|Oryctérope
+Afrosoricides|Afrosoricida|Tenrecs et taupes dorées.|Tenrec
+Xénarthres|Xenarthra|Paresseux, tatous et fourmiliers d'Amérique, à articulations supplémentaires entre les vertèbres.|Tatou, Paresseux, Fourmilier géant
+Pilosiens|Pilosa|Groupe réunissant paresseux et fourmiliers.|Paresseux, Fourmilier géant
+Boréoeuthériens|Boreoeutheria|Groupe réunissant laurasiathériens et euarchontoglires.|Taupe, Okapi, Lion, Loutre, Bonobo
+Laurasiathériens|Laurasiatheria|Groupe réunissant chauves-souris, carnivores, pangolins, ongulés, cétacés, hérissons et taupes. Il a été établi à partir de données moléculaires.|Taupe, Narval, Mouton, Hyène tachetée, Furet
+Eulipotyphles|Eulipotyphla|Hérissons, taupes et musaraignes.|Taupe, Hérisson, Musaraigne
+Scrotifères|Scrotifera|Tous les laurasiathériens sauf les eulipotyphles.|Chauve-souris, Dauphin, Cheval, Suricate, Furet
+Chiroptères|Chiroptera|Chauves-souris : les seuls mammifères au vol battu. La plupart utilisent l'écholocation.|Chauve-souris, Roussette
+Féréongulés|Fereuungulata|Carnivores, pangolins, périssodactyles et cétartiodactyles.|Dromadaire, Girafe, Zèbre des plaines, Mangouste, Furet
+Cétartiodactyles|Cetartiodactyla|Ongulés à nombre pair de doigts et cétacés : les baleines sont nichées parmi eux.|Dromadaire, Sanglier, Orque, Buffle d'eau, Chèvre
+Camélidés|Camelidae|Dromadaire, chameau, lama, alpaga, guanaco et vigogne.|Dromadaire, Chameau, Lama, Alpaga
+Camelus (chameaux)|Camelus|Dromadaire (une bosse) et chameaux (deux bosses). Les bosses contiennent de la graisse.|Dromadaire, Chameau
+Lama (lamas et alpagas)|Lama|Camélidés d'Amérique du Sud.|Lama, Alpaga
+Artiofabules|Artiofabula|Tous les cétartiodactyles sauf les camélidés.|Pécari, Cachalot, Okapi, Vache, Chèvre
+Suiformes|Suina|Sangliers, porcs, phacochères et pécaris.|Pécari, Phacochère, Cochon domestique, Sanglier
+Suidés|Suidae|Sangliers, porcs et phacochères. Leurs canines forment des défenses.|Phacochère, Cochon domestique, Sanglier
+Cétruminants|Cetruminantia|Groupe réunissant ruminants, hippopotames et cétacés.|Hippopotame, Dauphin, Daim, Bison, Chèvre
+Cétancodontes|Cetancodonta|Groupe réunissant hippopotames et cétacés, établi par les données moléculaires.|Hippopotame, Baleine bleue, Narval, Beluga, Orque
+Cétacés|Cetacea|Baleines, dauphins et marsouins : mammifères entièrement aquatiques.|Baleine bleue, Cachalot, Narval, Beluga, Orque
+Mysticètes|Mysticeti|Baleines à fanons, qui filtrent l'eau.|Baleine bleue
+Odontocètes|Odontoceti|Cétacés à dents, qui chassent par écholocation.|Cachalot, Narval, Beluga, Dauphin, Orque
+Physétéroïdes|Physeteroidea|Cachalots.|Cachalot
+Delphinides|Delphinida|Dauphins, marsouins, narval et béluga.|Narval, Beluga, Dauphin, Orque
+Monodontidés|Monodontidae|Narval et béluga.|Narval, Beluga
+Delphinidés|Delphinidae|Dauphins océaniques, dont l'orque.|Dauphin, Orque
+Ruminants|Ruminantia|Ongulés qui ruminent, à estomac le plus souvent en quatre poches : bovidés, cervidés, girafes.|Girafe, Daim, Buffle d'eau, Yack, Chèvre
+Pécores|Pecora|Ruminants dont beaucoup portent cornes ou bois : bovidés, cervidés, girafes.|Girafe, Daim, Buffle d'eau, Yack, Chèvre
+Giraffidés|Giraffidae|Girafes et okapi.|Girafe, Okapi
+Cervidés|Cervidae|Cerfs, élans et rennes. Les bois tombent et repoussent chaque année.|Cerf, Daim, Élan, Renne
+Cervinés|Cervinae|Sous-famille des cerfs et des daims.|Cerf, Daim
+Capréolinés|Capreolinae|Sous-famille des élans, des rennes et des chevreuils.|Élan, Renne
+Bovidés|Bovidae|Bœufs, moutons, chèvres et antilopes, à cornes permanentes, creuses et non ramifiées.|Buffle d'eau, Vache, Yack, Gnou, Chèvre
+Bovinés|Bovinae|Bœufs, buffles, bisons et antilopes à cornes en spirale.|Buffle d'eau, Vache, Bison, Yack
+Bubalines|Bubalini|Les buffles.|Buffle d'eau
+Bovines|Bovini|Bœufs, bisons et yacks.|Vache, Bison, Yack
+Antilopinés|Antilopinae|Gazelles, gnous, moutons et chèvres, au sens large.|Gazelle de Thomson, Gnou, Mouton, Chèvre
+Caprinés|Caprinae|Moutons, chèvres, chamois et bouquetins.|Mouton, Chèvre
+Zooamata||Groupe réunissant périssodactyles, pangolins et carnivores (Foley et al., 2023). D'autres études rapprochent plutôt les périssodactyles des cétartiodactyles.|Cheval, Panthère des neiges, Suricate, Ours polaire, Furet
+Périssodactyles|Perissodactyla|Ongulés dont le doigt central porte l'essentiel du poids : chevaux, rhinocéros, tapirs.|Cheval, Zèbre des plaines, Âne, Tapir, Rhinocéros blanc
+Équidés|Equidae|Chevaux, ânes et zèbres : un seul doigt par membre.|Cheval, Zèbre des plaines, Âne
+Equus (chevaux)|Equus|Genre des chevaux, ânes et zèbres.|Cheval, Zèbre des plaines, Âne
+Cératomorphes|Ceratomorpha|Groupe réunissant rhinocéros et tapirs.|Tapir, Rhinocéros blanc
+Rhinocérotidés|Rhinocerotidae|Rhinocéros, à trois doigts par membre et à cornes de kératine.|Rhinocéros blanc
+Ferae||Groupe réunissant les pangolins et les carnivores.|Pangolin, Guépard, Loup gris, Phoque, Furet
+Pholidotes|Pholidota|Pangolins d'Afrique et d'Asie, couverts d'écailles de kératine et menacés par le braconnage.|Pangolin
+Carnivores|Carnivora|Ordre de mammifères à dents carnassières : chats, chiens, ours, loutres, phoques. Certains, comme le panda, sont végétariens.|Tigre, Chat, Loup gris, Phoque, Furet
+Féliformes|Feliformia|Carnivores comprenant félins, hyènes, mangoustes et civettes.|Tigre, Lion, Guépard, Civette, Mangouste
+Félidés|Felidae|Prédateurs à griffes le plus souvent rétractiles et à longues canines.|Tigre, Panthère des neiges, Léopard, Serval, Chat
+Panthérinés|Pantherinae|Lion, tigre, léopard, jaguar, panthère des neiges et panthères nébuleuses. La plupart peuvent rugir.|Tigre, Panthère des neiges, Lion, Léopard
+Félinés|Felinae|Chats, lynx, serval, puma et guépard.|Serval, Guépard, Chat
+Felis (chats)|Felis|Genre des chats.|Chat
+Viverridés|Viverridae|Civettes et genettes, souvent nocturnes, dotées de glandes odorantes.|Civette
+Hyénidés|Hyaenidae|Quatre espèces actuelles, dont la hyène tachetée. Elles sont plus proches des chats que des chiens.|Hyène tachetée
+Herpestidés|Herpestidae|Mangoustes et suricates : petits carnivores d'Afrique et d'Eurasie.|Suricate, Mangouste
+Caniformes|Caniformia|Carnivores comprenant chiens, ours, phoques et loutres.|Chien domestique, Renard polaire, Phoque, Raton laveur, Furet
+Canidés|Canidae|Loups, chiens, renards et chacals.|Chien domestique, Loup gris, Renard roux, Renard polaire
+Canis (loups)|Canis|Loup gris, chien, coyote et chacal doré, capables de s'hybrider.|Chien domestique, Loup gris
+Vulpes (renards)|Vulpes|Genre du renard roux et du renard polaire.|Renard roux, Renard polaire
+Arctoïdes|Arctoidea|Groupe réunissant ours, phoques, mustélidés et ratons laveurs.|Panda géant, Ours polaire, Mouffette, Blaireau, Furet
+Ursidés|Ursidae|Ours, dont le panda géant.|Panda géant, Ours brun, Ours polaire
+Ursus (ours)|Ursus|Genre des ours bruns, noirs et polaires.|Ours brun, Ours polaire
+Pinnipèdes|Pinnipedia|Phoques, otaries et morse, aux membres en forme de nageoires.|Phoque, Morse
+Mustéloïdes|Musteloidea|Mustélidés, mouffettes, ratons laveurs et panda roux.|Mouffette, Raton laveur, Blaireau, Loutre, Furet
+Mustélidés|Mustelidae|Loutres, blaireaux, belettes, martres et furet.|Blaireau, Loutre, Hermine, Furet
+Mustela (belettes)|Mustela|Genre des hermines, des belettes, des putois et du furet.|Hermine, Furet
+Euarchontoglires||Groupe réunissant rongeurs, lapins et primates, établi par les données moléculaires.|Lapin, Gerbille, Ouistiti, Gibbon, Bonobo
+Glires||Rongeurs et lagomorphes, à incisives à croissance continue.|Lapin, Écureuil, Hamster, Gerbille, Souris
+Lagomorphes|Lagomorpha|Lapins, lièvres et pikas. Ils ont deux paires d'incisives supérieures, l'une derrière l'autre.|Lapin
+Rongeurs|Rodentia|Environ 40 % des espèces de mammifères. Une seule paire d'incisives à chaque mâchoire, à croissance continue.|Écureuil, Castor, Hamster, Gerbille, Souris
+Sciuromorphes|Sciuromorpha|Écureuils, marmottes et loirs.|Écureuil
+Supramyomorphes|Supramyomorpha|Groupe réunissant les castors et les rongeurs proches des souris.|Castor, Hamster, Gerbille, Rat, Souris
+Myomorphes|Myomorpha|Souris, rats, hamsters et gerboises.|Hamster, Gerbille, Rat, Souris
+Muridés|Muridae|Rats, souris et gerbilles : l'une des plus grandes familles de mammifères.|Gerbille, Rat, Souris
+Murinés|Murinae|Sous-famille des rats et des souris.|Rat, Souris
+Primates||Lémuriens, tarsiers et singes, dont l'humain.|Lémur catta, Ouistiti, Mandrill, Gorille, Bonobo
+Lémuridés|Lemuridae|Lémuriens de Madagascar, souvent à longue queue.|Lémur catta
+Haplorhiniens|Haplorhini|Primates à nez sec : tarsiers et simiens. Ils ne synthétisent pas la vitamine C.|Tarsier spectre, Macaque, Gibbon, Gorille, Bonobo
+Tarsiidés|Tarsiidae|Petits primates nocturnes d'Asie du Sud-Est, entièrement carnivores.|Tarsier spectre
+Simiens|Simiiformes|Les singes, dont l'humain fait partie.|Ouistiti, Babouin, Gibbon, Gorille, Bonobo
+Callitrichidés|Callitrichidae|Ouistitis et tamarins : petits singes d'Amérique, à griffes sur la plupart des doigts.|Ouistiti
+Catarhiniens|Catarrhini|Singes à narines rapprochées, d'Afrique et d'Asie, dont l'humain fait partie.|Macaque, Mandrill, Orang-outan, Humain, Bonobo
+Cercopithécidés|Cercopithecidae|Singes à queue d'Afrique et d'Asie : babouins, macaques, mandrills, colobes.|Macaque, Babouin, Mandrill
+Hominoïdes|Hominoidea|Gibbons et grands singes, humain compris. Ils n'ont pas de queue.|Gibbon, Orang-outan, Gorille, Humain, Bonobo
+Hylobatidés|Hylobatidae|Gibbons : singes d'Asie du Sud-Est qui se déplacent suspendus par les bras.|Gibbon
+Hominidés|Hominidae|Orangs-outans, gorilles, chimpanzés et humains.|Orang-outan, Gorille, Humain, Chimpanzé, Bonobo
+Ponginés|Ponginae|Orangs-outans de Bornéo et de Sumatra.|Orang-outan
+Homininés|Homininae|Gorilles, chimpanzés, bonobos et humains.|Gorille, Humain, Chimpanzé, Bonobo
+Hominines|Hominini|Groupe réunissant l'humain, le chimpanzé et le bonobo, à l'exclusion du gorille.|Humain, Chimpanzé, Bonobo
+Pan (chimpanzés)|Pan|Genre du chimpanzé et du bonobo.|Chimpanzé, Bonobo
+Diaphorétiques|Diaphoretickes|Vaste groupe réunissant l'essentiel des eucaryotes photosynthétiques et de nombreux autres unicellulaires.|Foraminifère, Radiolaire, Plasmodium, Diatomée, Kelp géant
+SAR||Groupe désigné par les initiales de ses trois lignées : straménopiles, alvéolés et rhizariens.|Foraminifère, Radiolaire, Plasmodium, Diatomée, Kelp géant
+Rhizariens|Rhizaria|Unicellulaires à pseudopodes fins, comprenant foraminifères et radiolaires.|Foraminifère, Radiolaire
+Foraminifères|Foraminifera|Unicellulaires surtout marins, à coquille souvent calcaire. Leurs fossiles servent à dater les roches.|Foraminifère
+Radiolaires|Radiolaria|Unicellulaires du plancton marin, à squelette le plus souvent siliceux et ajouré.|Radiolaire
+Halvaria||Groupe réunissant alvéolés et straménopiles.|Paramécie, Plasmodium, Dinoflagellé, Diatomée, Kelp géant
+Alvéolés|Alveolata|Unicellulaires à vésicules (alvéoles) sous la membrane : ciliés, dinoflagellés et apicomplexés.|Paramécie, Plasmodium, Dinoflagellé
+Ciliés|Ciliophora|Unicellulaires couverts de cils, à deux types de noyaux : paramécies, stentors, vorticelles.|Paramécie
+Myzozoaires|Myzozoa|Groupe réunissant les apicomplexés, tous parasites ou presque, et les dinoflagellés.|Plasmodium, Dinoflagellé
+Apicomplexés|Apicomplexa|Unicellulaires parasites, dont les agents du paludisme et de la toxoplasmose.|Plasmodium
+Dinoflagellés|Dinoflagellata|Unicellulaires à deux flagelles. Certains vivent en symbiose avec les coraux, d'autres provoquent des marées rouges.|Dinoflagellé
+Straménopiles|Stramenopiles|Groupe réunissant diatomées, algues brunes et oomycètes. Un de leurs flagelles porte de fins poils tubulaires.|Diatomée, Algue brune, Kelp géant
+Diatomées|Bacillariophyta|Algues unicellulaires à coque de silice (frustule). Elles assurent environ 20 % de la photosynthèse mondiale.|Diatomée
+Algues brunes|Phaeophyceae|Algues pluricellulaires surtout marines, brunes à cause de la fucoxanthine : fucus, laminaires, kelp.|Algue brune, Kelp géant

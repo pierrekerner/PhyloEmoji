@@ -1,0 +1,181 @@
+Dipneustes|Dents soudées en plaques broyeuses.|S|Avoir des poumons est plus ancien : ce n'est pas leur critère.|Di-pneuste : qui respire de deux façons.|vRE,uEL|O
+Gymnophiones|Sans pattes ; corps annelé ; yeux très réduits ; petit tentacule entre l'œil et la narine.|S|Serpent, orvet et ver de terre lui ressemblent : convergence.|Gymn-ophione : serpent nu.|OC|O
+Batraciens|Yeux que l'animal peut lever et abaisser dans leur orbite.|R|La salamandre ressemble à un lézard, mais sa peau est nue.|Grenouille et salamandre, sans la cécilie.|w29,w07,xHI|O
+Anoures|Pas de queue chez l'adulte ; longues pattes arrière ; corps court.|S|Le têtard a une queue : regarde l'adulte.|An-oure : sans queue.|OC|O
+Hyloïdes|@|N|Crapaud et grenouille ne sont pas deux groupes naturels.|Crapaud et rainette ensemble, grenouille rousse à part.|xFE|O
+Urodèles|Queue conservée chez l'adulte ; quatre pattes de taille semblable.|R|C'est plutôt l'état ancestral. Le lézard a des écailles.|Uro-dèle : queue visible.|OC|O
+Salamandridés|@|N|L'axolotl est un urodèle d'une autre famille.|Salamandre et triton : la terre et la mare.|xVE|O
+Lépidosaures|Os longs à extrémités ossifiées à part (épiphyses), croissance limitée.|S|Le crocodile ressemble à un lézard, mais il est plus proche des oiseaux. Les deux hémipénis ne caractérisent que les squamates : le tuatara n'en a pas.|Lépido-saure : lézard à écailles.|w34,NH,UL|O
+Rhynchocéphales|Double rangée de dents en haut, qui encadre celle du bas ; dents qui prolongent l'os de la mâchoire et ne sont pas remplacées.|S|Ce n'est pas un lézard malgré son allure.|Rhyncho-céphale : tête à bec.|w42,zLT|O
+Squamates|Deux hémipénis entièrement retournables ; crâne très mobile.|S|Le tuatara a un crâne plus rigide.|Squama = écaille ; mâchoires souples.|w42,w34,UL|O
+Geckos|Souvent des doigts à lamelles adhésives ; pas de paupières mobiles chez la plupart.|R|D'autres lézards, comme les anolis, ont des doigts adhésifs : convergence. Même chez les geckos, ils seraient apparus plusieurs fois.|Le gecko lèche son œil et colle au plafond.|yGK,uJO|O
+Lacertoïdes|@|N|L'orvet et l'iguane ressemblent à des lézards, mais sont plus proches des serpents.|Lacerta = lézard : celui des murailles.|xPY|O
+Toxicofères|Groupe établi surtout par les données moléculaires ; glandes à venin proposées, mais discutées.|N|Le python est inoffensif et pourtant dans le groupe.|Toxico-fère : qui porte du poison.|xPY|O
+Serpents|Mâchoires du bas non soudées à l'avant ; langue très fourchue, qui se rétracte entièrement ; pas de pattes ni de paupières mobiles.|S|L'orvet n'a pas de pattes, mais il cligne des yeux : convergence.|Un serpent ne cligne jamais.|w34,zPS|O
+Pythonidés|Ils pondent, et la plupart des mères s'enroulent autour de leurs œufs.|R|Le boa étouffe aussi ses proies, mais il est d'une autre famille.|Python : des œufs et une étreinte.|zGU|O
+Colubroïdes|L'artère carotide droite a disparu.|S|Tous ne sont pas venimeux.|Cobra, mamba, vipère : les serpents à venin du jeu.|w08,xPY|O
+Élapidés|Crochets à venin fixes, à l'avant de la mâchoire.|S|La vipère a des crochets qui se replient.|Cobra : crochets fixes, comme son regard.|zBM|O
+Vipéridés|Longs crochets à venin repliables.|S|Une pupille verticale n'est pas un critère sûr.|La vipère range ses couteaux.|zBM|O
+Iguaniens|Capture des proies avec la langue chez beaucoup d'entre eux.|R|Le caméléon et l'iguane ne se ressemblent guère. Le sphénodon attrape aussi ses proies avec la langue : ce serait un état ancien. Un scinque le fait aussi.|Iguane et caméléon : la langue d'abord.|w34,vCO,vSC|O
+Anguimorphes|Dents de remplacement qui poussent en arrière des dents en place.|S|L'orvet n'est pas un serpent.|Du varan de 3 mètres à l'orvet du jardin.|w09,w10,xPY|O
+Archélosaures|@|N|La tortue paraît « primitive » et à part : elle est pourtant plus proche des oiseaux que des lézards.|Chélo(nien) + archosaure.|w67,xCR|O
+Chéloniens|Carapace formée des côtes et des vertèbres.|S|Le tatou a aussi une carapace, faite d'os de la peau : convergence.|La tortue ne peut pas quitter sa maison : c'est son dos.|w41,uNA|O
+Testudinidés|Pattes arrière en colonne, comme celles d'un éléphant.|S|Une tortue d'eau douce a les doigts palmés.|Tortue terrestre : pattes d'éléphant.|zEB|O
+Tortues marines|Pattes antérieures en longues palettes.|S|Le manchot a aussi des palettes : convergence.|Elle vole sous l'eau.|w41,zUT|O
+Archosaures|Ouverture du crâne devant l'œil (fenêtre antéorbitaire) ; dents dans des alvéoles ; gésier (poly).|S|Le crocodile n'est pas un gros lézard : son plus proche parent actuel est l'oiseau.|Archo-saure : reptile souverain, un trou devant l'œil.|UC,PL|O
+Crocodiliens|Cheville modifiée (poly) ; palais secondaire qui permet de respirer gueule dans l'eau.|S|Le mode de vie amphibie n'est pas un critère.|Le secret du crocodile est dans sa cheville.|PL|O
+Longirostres|@|N|Le museau fin du gavial trompe : il est plus proche du crocodile que ne l'est l'alligator. L'anatomie suggère un autre arbre : c'est l'ADN qui rapproche les deux gavials des crocodiles.|Longi-rostre : long museau.|xHA|O
+Ornithodires|Cheville qui plie comme une charnière ; pattes dressées sous le corps.|R|Les ptérosaures ne sont pas des dinosaures. Leurs plus anciens parents fossiles avaient encore une cheville de crocodile.|Ornitho-dire : cou d'oiseau.|xvUA,xvNB|O
+Ptérosaures|Aile portée par un seul doigt, le quatrième, très allongé.|S|Oiseau et chauve-souris volent autrement : convergence.|Ptéro-saure : il vole du petit doigt… ou presque.|zEZ|O
+Dinosaures|Cavité de la hanche percée.|S|Grand reptile éteint ne veut pas dire dinosaure : le ptéranodon n'en est pas un. Chez les tout premiers dinosaures, la cavité n'était percée qu'en partie.|Le dinosaure a la hanche trouée.|w39,UC1,HO|O
+Ornithischiens|Os supplémentaire au bout de la mâchoire inférieure (prédentaire) ; pubis vers l'arrière.|S|« Bassin d'oiseau » : pourtant les oiseaux n'en font pas partie. Leur pubis est une convergence.|Tricératops : un bec en plus à la mâchoire du bas.|w40,HO|O
+Saurischiens|Cou allongé ; vertèbres du cou creusées par des sacs aériens ; grande griffe au pouce.|S|Le bassin « de lézard » est un état ancestral.|Du sauropode au colibri.|w39,zH2|O
+Sauropodomorphes|Petite tête ; dents en forme de feuille, à gros denticules.|S|Un cou allongé ne suffit pas : c'est déjà un caractère de tous les saurischiens. La girafe a aussi un long cou : convergence.|Petite tête pour le plus long cou du jeu.|w39,zH1,zH2|O
+Théropodes|Bipèdes ; os creux.|S|Les pattes arrière ne suffisent pas : les premiers dinosaures étaient déjà bipèdes.|Théro-pode : pied de bête sauvage, sur deux pattes.|EV|O
+Maniraptoriens|Os du poignet en demi-lune, qui permet de replier la main comme une aile.|S|Les plumes sont plus anciennes que ce groupe. D'autres théropodes ont un os semblable, formé parfois d'autres éléments.|Mani-raptor : la main qui saisit.|xXU,xSU|O
+Paléognathes|Palais d'un type particulier (paléognathe) ; deux sillons bien marqués sous la pointe du bec inférieur.|S|Ne pas voler n'est pas le critère : les tinamous volent, et le manchot ne vole pas.|Autruche et kiwi : la grande et la petite.|w37,BI|O
+Néognathes|Palatin et ptérygoïde, deux os du palais, séparés l'un de l'autre.|S|Invisible de l'extérieur.|Néo-gnathe : mâchoire nouvelle.|w37,yAU|O
+Galloansérés|Mâchoire inférieure prolongée en arrière de son articulation par une longue pointe d'os.|S|Canard et poule vivent différemment, mais sont proches parents.|Gallus + anser : la poule et l'oie, la basse-cour.|w37,w11,xST|O
+Galliformes|Oiseaux de forme « poule », à pattes solides qui grattent le sol.|R|L'autruche court aussi, mais elle est loin dans l'arbre.|Gallus = coq.|CE|O
+Phasianidés|Souvent un ergot sur la patte des mâles.|R|Les couleurs vives des mâles existent dans bien des familles.|Le faisan, le paon, le coq : des mâles en costume.|xWE|O
+Ansériformes|Bec à lamelles ; trois doigts palmés.|S|Le cormoran et le manchot ont aussi les pieds palmés : convergence.|Le canard filtre avec son peigne.|CE|O
+Anatidés|Bec large à lamelles ; pieds palmés.|S|La foulque ressemble à un canard, mais n'a pas ce bec.|Anas = canard.|CE|O
+Ansérinés|Long cou ; mâle et femelle de même plumage.|R|Le héron a aussi un long cou.|Anser = oie. Oie et cygne : le cou.|xvDM,xvAN|O
+Néoaves|Pénis perdu ou très réduit chez le mâle.|S|Ordre de séparation encore discuté. Le pénis s'est aussi réduit, de façon indépendante, chez d'autres oiseaux.|Tout sauf autruches, poules et canards.|w32,w33,xST|O
+Mirandornithes|Œufs couverts d'une couche crayeuse de phosphate de calcium.|S|Le flamant ressemble à un échassier et le grèbe à un canard : aucun des deux n'en est un.|Miranda = merveilleuse : flamant et grèbe, le couple surprise.|w38,w33,w12,xST|O
+Columbaves|@|N|Pigeon et coucou n'ont pas de caractère visible commun évident.|Pigeon et coucou : ils chantent « ou ».|xST|O
+Cuculiformes|Deux doigts vers l'avant, deux vers l'arrière ; longue queue.|R|Pics et perroquets ont les mêmes pieds : convergence.|Coucou : longue queue, œuf chez les autres.|CE|O
+Columbiformes|Lait de jabot pour nourrir les petits.|R|Le flamant et le manchot empereur produisent aussi une sécrétion nourricière : convergence.|Le dodo était un gros pigeon.|xAC,xPP|O
+Telluraves|@|N|Aigle et faucon ne sont pas proches parents dans ce groupe.|Tellus = terre : les oiseaux terrestres.|xST|O
+Australaves|@|N|Le faucon est plus proche du moineau que de l'aigle.|Faucon, perroquet, moineau : le trio inattendu.|xST|O
+Falconiformes|Encoche en forme de dent sur le bec chez les faucons.|R|Aigle et faucon : bec crochu et serres par convergence. Les pies-grièches ont aussi une « dent » au bec.|Le faucon a une dent contre l'aigle.|vFO,uBW,uSU|O
+Psittaciformes|Bec crochu et fort ; deux doigts devant, deux derrière.|S|Le bec crochu des rapaces est une convergence.|Le perroquet grimpe avec son bec.|CE|O
+Passériformes|Trois doigts devant, un derrière : pied fait pour se percher.|S|Le martinet ressemble à l'hirondelle, mais ce n'est pas un passereau.|Passer = moineau. 3 + 1.|CE|O
+Passérides|Un acide aminé de plus dans la protéine c-Myc.|S|Le corbeau est un passereau, mais hors de ce groupe. Ce caractère se lit dans l'ADN, pas sur l'oiseau.|Les petits chanteurs, sans le corbeau.|w13,xST,xOL|O
+Sylviides|@|N|L'hirondelle ressemble au martinet : convergence.|Mésange et hirondelle.|xOL,xST|O
+Muscicapidés|Jeunes au plumage tacheté, différent de celui des adultes.|R|Le rouge-gorge et la mésange ont la même taille, mais ne sont pas de la même famille. Les jeunes merles et les jeunes grives sont tachetés aussi : ils sont d'une famille voisine.|Rossignol et rouge-gorge : les chanteurs du soir.|w14,xvSG,xvJE|O
+Afroaves|@|N|Hibou et aigle sont dans le même grand groupe, mais pas le faucon. D'autres études ne retrouvent pas ce groupe.|Hibou, aigle, pic, martin-pêcheur.|xST|O
+Strigiformes|Grands yeux vers l'avant ; vol silencieux ; disque de plumes autour de la face.|S|Les autres rapaces ont les yeux plus sur les côtés.|Le hibou a une parabole sur la figure.|CE|O
+Accipitriformes|Bec crochu et serres puissantes, chasse de jour.|R|Le faucon a la même allure : convergence.|Aigle, buse, vautour. Le faucon n'est pas invité.|xvAC|O
+Coraciiformes|Bec fort ; doigts avant en partie soudés.|S|Le pic a deux doigts vers l'arrière.|Le martin-pêcheur a les doigts collés.|CE|O
+Piciformes|Le plus souvent deux doigts devant et deux derrière ; nid dans une cavité.|S|Coucous et perroquets ont le même type de pied : convergence.|Pic et toucan : drôle de bec, pied en X.|CE|O
+Élémentaves|@|N|Groupe proposé en 2024 : toutes les données ne le soutiennent pas, il peut encore bouger.|Les éléments : l'eau du manchot, l'air du colibri.|xST|O
+Aequornithes|@|N|Mouettes, canards et flamants vivent aussi près de l'eau, mais n'en font pas partie.|Aequor = la mer : manchot, héron, pélican, albatros.|xST|O
+Pélécaniformes|Aucun caractère commun à toutes les espèces, au sens large du jeu. Cormorans et pélicans : quatre doigts palmés.|N|Le héron n'a pas les pieds palmés.|Pélican, héron, cormoran, cigogne.|xvGB|O
+Apodiformes|Petits oiseaux à pattes faibles ; os du bras très court, longue main.|S|L'hirondelle a la même silhouette que le martinet : convergence.|A-pode : sans pieds, ou presque.|CE|O
+Monotrèmes|Pas de mamelons : le lait suinte de la peau ; aiguillon sur la patte arrière des mâles d'ornithorynque.|R|Pondre et avoir un cloaque est ancestral : ce n'est pas leur critère.|Mono-trème : un seul orifice.|PL|O
+Marsupiaux|Le petit finit sa croissance fixé à une mamelle, souvent dans une poche.|R|Toutes les espèces n'ont pas de poche.|Marsupium = bourse.|zUM|O
+Didelphimorphes|Cinquante dents ; gros orteil opposable et sans griffe.|R|L'opossum n'est pas un rat.|Di-delphe : deux utérus.|zUM|O
+Australidelphes|Articulation particulière de la cheville.|S|L'opossum d'Amérique n'en fait pas partie, mais le monito del monte, oui. La cheville est un indice discuté : Hershkovitz (1992) trouve les deux types d'articulation en Amérique et en Australie. L'ADN, lui, soutient fortement le groupe (Beck et al., 2022).|Austral : l'Australie.|xwBE,xwHE,zPM|O
+Diprotodontes|Deux grandes incisives en bas ; deuxième et troisième orteils soudés.|S|Les rongeurs ont aussi de grandes incisives : convergence. Les bandicoots ont aussi ces deux orteils soudés, mais ce caractère serait apparu séparément.|Di-proto-donte : deux dents devant.|w48,zAD,zSY|O
+Vombatiformes|Queue très réduite ; poche ouverte vers l'arrière.|S|Le koala n'est pas un ours. Les bandicoots ont aussi une poche ouverte vers l'arrière.|Koala et wombat : sans queue.|uVO,xAF|O
+Dasyuromorphes|Nombreuses petites incisives en bas ; orteils séparés.|R|Le diable de Tasmanie n'est pas un carnivore au sens de l'ordre Carnivora : convergence.|Dasy-ure : queue velue.|zAM|O
+Atlantogénates|@|N|La position de la racine des placentaires reste discutée.|Atlantique : l'Afrique et l'Amérique du Sud.|xFO,xUP|O
+Afrothériens|Dents définitives qui percent tard, souvent après la fin de la croissance ; au moins vingt vertèbres entre le cou et le bassin, contre dix-neuf à l'origine chez les mammifères.|S|Le tenrec ressemble à un hérisson : convergence. Le groupe a d'abord été établi par les données moléculaires. Chevaux et rhinocéros ont aussi des vertèbres en plus : convergence.|Afro-thérien : bêtes d'Afrique.|w47,w15,WA|O
+Pénongulés|Au moins vingt-trois vertèbres entre le cou et le bassin ; incisives souvent en défenses ; pas de clavicule.|S|Le dugong ressemble à un phoque : convergence. Garder les testicules dans l'abdomen ne leur est pas propre : d'autres afrothériens font de même.|L'éléphant est le cousin du lamantin.|w47,WA|O
+Proboscidiens|Incisives supérieures transformées en défenses.|S|Le tapir a une petite trompe : convergence. Les défenses du morse sont des canines.|Proboscis = trompe.|zUS,zEV|O
+Siréniens|Membres avant en palettes ; pas de membres arrière ; queue aplatie à l'horizontale.|S|Baleines et phoques leur ressemblent : convergence.|La sirène broute.|zUS|O
+Tubulidentés|Dents faites de petits tubes accolés, sans émail.|S|Le fourmilier mange aussi des insectes : convergence.|Tubuli-denté : dents en tubes.|zAT,zUA|O
+Afrosoricides|Un seul orifice pour l'urine, les excréments et la reproduction (cloaque).|R|Le tenrec a des piquants comme le hérisson : convergence. La plupart des mammifères placentaires n'ont plus de cloaque. L'ornithorynque en a un aussi, mais chez lui c'est l'état ancestral.|Afro-soricide : musaraigne d'Afrique… qui n'en est pas une.|w16,xDO,xPO|O
+Xénarthres|Articulations supplémentaires entre les vertèbres lombaires, dans le bas du dos.|S|Le pangolin mange aussi des fourmis, mais il est proche des carnivores.|Xén-arthre : articulation étrange.|zAX|O
+Pilosiens|Des poils et pas de carapace ; ni incisives ni canines.|R|Le tatou est un xénarthre à carapace. Lui non plus n'a ni incisives ni canines.|Pilosus = poilu : paresseux et fourmilier.|xvXE,xvUP|O
+Boréoeuthériens|@|N|Réunit le chien et l'humain : l'éléphant est en dehors.|Borée = vent du nord.|xFO|O
+Laurasiathériens|@|N|La chauve-souris est plus proche du cheval que de la souris.|Laurasia : l'ancien continent du nord.|xFO|O
+Eulipotyphles|Museau long et pointu, dents pointues, petits yeux ; pas de cæcum.|R|Le tenrec leur ressemble : convergence. Lui non plus n'a pas de cæcum.|Taupe, hérisson, musaraigne : de longs nez.|xDO,xNH,xGL|O
+Scrotifères|@|N|Le scrotum existe aussi chez d'autres mammifères : le nom n'est pas un critère.|Tous les laurasiathériens, sauf taupe et hérisson.|xFO|O
+Chiroptères|Aile de peau tendue entre les doigts allongés.|S|L'oiseau vole avec des plumes, le ptérosaure avec un seul doigt : convergence.|Chiro-ptère : la main-aile.|vSE|O
+Féréongulés|@|N|Carnivores et ongulés semblent opposés.|Fera + ongulé : la bête et le sabot.|xFO|O
+Cétartiodactyles|Os de la cheville (astragale) en double poulie ; appui entre le troisième et le quatrième doigt.|S|Les cétacés actuels n'ont plus de pattes arrière : ce sont leurs fossiles qui montrent cet os.|Une vache a une double poulie à la cheville.|w43,UT|O
+Camélidés|Os du pied soudés en Y ; coussinets plutôt que sabots.|S|Ils ruminent, mais ne sont pas des ruminants : convergence probable de l'estomac.|Chameau, lama : un crachat et deux doigts.|AD|O
+Camelus (chameaux)|Bosse de graisse.|S|Le lama n'a pas de bosse, mais c'est bien un camélidé.|D comme dromadaire : une bosse. B comme Bactriane : deux.|vFA|O
+Lama (lamas et alpagas)|Camélidés sans bosse, d'Amérique du Sud.|R|L'alpaga ressemble à un mouton : regarde la tête.|Le chameau des Andes, sans bosse.|uCA,uNG,xUS|O
+Artiofabules|@|N|Le cochon est plus proche de la baleine que du chameau. Une étude de l'ADN mitochondrial fait apparaître cochons, ruminants-cétacés et chameaux presque en même temps.|Tous les artiodactyles du jeu, sauf les chameaux et les lamas.|xvSH,xvUP|O
+Suiformes|Groin : bout du museau aplati en disque, soutenu par du cartilage et percé par les narines.|S|Un estomac simple n'est pas propre au groupe : beaucoup d'autres mammifères en ont un, et les pécaris ont un préestomac. L'hippopotame leur ressemble, mais il est plus proche des baleines. D'autres classifications le rangent encore ici.|Sus = porc : ceux qui ont un groin.|uGG,uSCW,xvTY|O
+Suidés|Groin en disque ; canines supérieures recourbées vers le haut.|S|Le pécari a des canines droites : il est d'une autre famille.|Le sanglier retrousse ses crocs.|yAS,yBK|O
+Cétruminants|@|N|Le dauphin est plus proche de la vache que du cheval.|Cét(acé) + ruminant.|xMG|O
+Cétancodontes|Poils très rares ; ni glandes sébacées ni scrotum ; les petits peuvent naître et téter sous l'eau.|S|Le groupe a d'abord été établi par l'ADN, et ces caractères sont replacés sur l'arbre après coup. Certains pourraient être apparus séparément, avec la vie dans l'eau.|L'hippopotame : « cheval du fleuve », mais cousin de la baleine.|w43,xMG|O
+Cétacés|Presque pas de poils ; corps fuselé ; bras en palettes ; narines sur le dessus de la tête (évents).|S|Le requin a la queue verticale, le cétacé l'a horizontale.|La baleine bat de la queue de haut en bas, comme un chien au galop.|w43,UW|O
+Mysticètes|Fanons à la place des dents.|S|Le requin-baleine filtre aussi : convergence. Avoir deux évents est l'état ancestral. Les plus anciens mysticètes fossiles avaient encore des dents.|Mysti-cète : la baleine à moustache.|w43,w44,TO,UW|O
+Odontocètes|Un seul évent ; écholocation ; dents.|S|Avoir des dents est ancestral : ce n'est pas la nouveauté. La chauve-souris a aussi un sonar : convergence.|Odonto-cète : à dents, un seul trou.|w43,TO,FA|O
+Physétéroïdes|Organe à spermaceti dans une tête énorme.|S|Ce n'est pas une baleine à fanons malgré sa taille.|Le cachalot a un réservoir de cire dans la tête.|FA|O
+Delphinides|Os interpariétal, au sommet du crâne, très agrandi.|S|Le béluga et l'orque n'ont pas la même allure.|Dauphin, orque, narval, béluga.|w17,xMG|O
+Monodontidés|Pas de nageoire sur le dos.|R|La « corne » du narval est une dent. Le narval a quand même une crête le long du dos.|Les blancs de l'Arctique : béluga et narval.|yAM|O
+Delphinidés|Dents coniques ; souvent un aileron recourbé et un bec net.|R|L'orque n'est pas une baleine : c'est un dauphin.|L'orque est le plus gros dauphin.|FA|O
+Ruminants|Pas d'incisives en haut ; deux os de la cheville soudés (cuboïde et naviculaire).|S|Le chameau rumine sans être un ruminant.|La vache n'a pas de dents devant, en haut.|w45,ZI|O
+Pécores|Rumination avec quatre poches ; souvent des cornes, des bois ou des ossicônes.|S|Chaque famille a son type d'ornement : ils ne sont pas identiques.|Pecus = bétail.|w45,ZI,DA|O
+Giraffidés|Ossicônes : petites cornes couvertes de peau.|S|L'okapi a des rayures comme le zèbre, mais c'est un cousin de la girafe.|La girafe porte des cornes en velours.|w45,DA|O
+Cervidés|Bois en os, qui tombent et repoussent.|S|Les cornes des bovidés ne tombent pas. L'hydropote, un petit cerf d'Asie, les a perdus.|Le bois tombe, comme les feuilles.|w45,DA|O
+Cervinés|Des métacarpiens latéraux, il ne reste que le haut, près du poignet.|R|Cerf et élan ont tous deux des bois : cela ne départage pas les deux sous-familles. Ce reste du haut serait la nouveauté ; celui du bas, l'état ancien des cervidés.|Cerf et daim.|w18,xGI|O
+Capréolinés|Des métacarpiens latéraux, il ne reste que le bas, près des sabots.|R|Le renne est le seul cervidé dont les femelles portent d'ordinaire des bois. Ce reste du bas serait l'état ancien des cervidés : il aide à reconnaître le groupe, sans prouver la parenté.|Élan et renne : le grand Nord.|w18,xGI|O
+Bovidés|Cornes permanentes, creuses, sur un support osseux, non ramifiées.|S|Les bois des cerfs sont ramifiés et tombent.|La corne reste, le bois tombe.|w45,DA|O
+Bovinés|@|N|Le gnou ressemble à un bœuf, mais c'est une antilope.|Bœuf, bison, buffle, yack.|xBI|O
+Bubalines|Cornes épaisses à la base, à section triangulaire, dirigées vers l'arrière.|R|Le bison n'est pas un buffle, malgré « Buffalo Bill ».|Le buffle d'eau.|xvBU,xvNG|O
+Bovines|@|N|Dans le jeu, le buffle d'eau est en dehors.|Vache, bison, yack.|xvUP,xvTO|O
+Antilopinés|@|N|La chèvre est ici plus proche de la gazelle que de la vache.|Gazelle, gnou, mouton, chèvre.|xBI|O
+Caprinés|@|N|Mouton et chèvre : la barbiche est propre aux boucs.|Capra = chèvre.|xBI|O
+Zooamata|@|N|Position discutée : d'autres études placent le cheval avec la vache.|Zoo-amata : « bêtes aimées », le cheval, le chat, le chien.|xFO|O
+Périssodactyles|Doigt central qui porte l'essentiel du poids.|S|La vache s'appuie sur deux doigts.|Périsso- = impair.|UT|O
+Équidés|Un seul doigt par patte chez les espèces actuelles.|R|L'âne et le zèbre sont dans le même genre que le cheval.|Le cheval marche sur un ongle.|vMA,vSO|O
+Equus (chevaux)|Un seul doigt par patte : dans le jeu, même critère que les équidés.|R|Les rayures ne séparent pas le zèbre des autres.|Cheval, âne, zèbre : un seul genre.|vSO|O
+Cératomorphes|@|N|Le tapir ressemble à un cochon : regarde ses doigts.|Rhinocéros et tapir : les lourds.|xvBA,xvUP|O
+Rhinocérotidés|Une ou deux cornes de kératine sur le nez ; trois doigts par patte.|S|Les cornes des bovidés ont un support osseux. Le tapir a trois doigts à l'arrière, mais quatre à l'avant.|Rhino-céros : nez-corne.|yAH,uPS,uHI|O
+Ferae|Cloison osseuse entre cerveau et cervelet.|S|Le pangolin ressemble au tatou et au fourmilier : convergence. Le cheval a une cloison semblable, mais plus réduite et apparue à part.|Fera = bête sauvage : le pangolin est le cousin du lion.|vWI|O
+Pholidotes|Écailles de kératine sur le corps.|S|La carapace du tatou est en os : convergence.|Pholido- = écaille. Un artichaut qui marche.|w46,UK|O
+Carnivores|Dents carnassières : quatrième prémolaire du haut et première molaire du bas.|S|Manger de la viande n'est pas le critère : le panda est un carnivore, pas le diable de Tasmanie.|Une paire de ciseaux au fond de la bouche.|MU|O
+Féliformes|Bulle de l'oreille en deux chambres, séparées par une cloison.|S|La hyène ressemble à un chien : elle est plus proche du chat.|Félin, hyène, mangouste : oreille à deux pièces.|vFL,vAH|O
+Félidés|Griffes rétractiles chez la plupart ; face courte.|R|Le guépard a des griffes peu rétractiles : c'est pourtant un félin.|Le chat range ses griffes.|UT2|O
+Panthérinés|Larynx qui permet de rugir chez la plupart.|R|La panthère des neiges ne rugit pas. Le puma est un féliné.|Panthère : elle rugit.|xWK,xDE|O
+Félinés|Ronronnent et ne savent pas rugir.|R|La taille trompe : guépard et puma sont des félinés.|Ils ronronnent : chat, guépard, serval.|w19,xDE|O
+Felis (chats)|@|N|Le serval est tacheté comme un petit chat, mais d'un autre genre.|Felis = chat.|xvJO,xvUP|O
+Viverridés|Glandes odorantes près de l'anus ; corps long.|R|La mouffette sent aussi, mais c'est une caniforme.|La civette a donné son musc aux parfums.|yAV|O
+Hyénidés|Dos en pente : les pattes avant sont plus longues que les pattes arrière.|S|Ce n'est pas un chien : convergence.|La hyène descend vers l'arrière.|vAH,zGB|O
+Herpestidés|Anus au fond d'une poche où s'ouvrent des glandes odorantes.|R|La mangouste ressemble à une belette : convergence. Les mangoustes de Madagascar sont classées ailleurs.|Mangouste et suricate : les chasseurs de serpents.|w20,w30,xFL,xPT|O
+Caniformes|Bulle de l'oreille d'une seule pièce, sans cloison complète.|R|Griffes non rétractiles chez la plupart.|Chien, ours, phoque, loutre : oreille d'un bloc.|uMA,vFL,vBE|O
+Canidés|Pattes longues, quatre doigts à l'arrière ; museau long.|R|La hyène a la même allure : convergence.|Canis = chien.|yAC|O
+Canis (loups)|@|N|Le renard est un canidé, mais pas un Canis. Dans deux arbres publiés, le dhole (Cuon) se place au milieu des Canis.|Chien et loup : presque la même bête.|xvGO,xvUP,xvNY|O
+Vulpes (renards)|Longue queue touffue, museau pointu, pattes courtes.|R|Le renard polaire est aussi un Vulpes.|Vulpes a donné goupil, l'ancien nom du renard.|xvVU|O
+Arctoïdes|Petite fosse creusée dans le plafond du conduit de l'oreille.|S|Le phoque est plus proche de l'ours que du chien.|Arcto- = ours, comme l'Arctique.|w22,xFL,xFU|O
+Ursidés|Marche sur toute la plante du pied.|R|Le koala et le panda roux ne sont pas des ours.|L'ours marche à plat, comme nous.|zOU|O
+Ursus (ours)|@|N|Le panda géant est un ours, mais d'un autre genre.|Ours brun et ours polaire : frères de couleurs.|xvUP,xvNY|O
+Pinnipèdes|Quatre membres en nageoires.|S|Le dugong et la baleine n'ont plus de membres arrière visibles.|Pinni-pède : pieds en nageoires.|UK|O
+Mustéloïdes|@|N|La mouffette et le raton laveur ne sont pas des mustélidés.|Loutre, raton laveur, mouffette.|xFL,xFU|O
+Mustélidés|Corps souvent long et pattes courtes ; glandes odorantes.|R|La mangouste a la même silhouette : convergence.|Mustela = belette : longue et basse.|yAT|O
+Mustela (belettes)|Petits, très allongés, pattes courtes.|R|Loutre et blaireau sont de la même famille, mais d'autres genres.|Hermine et furet.|uLA|O
+Euarchontoglires|Un même petit morceau manque dans deux protéines, dont celle du prion.|S|La souris est plus proche de nous que le chien. Ce caractère se lit dans l'ADN, pas sur l'animal.|Nous sommes cousins du lapin.|w23,xFO|O
+Glires|Grandes incisives qui poussent toute la vie.|S|Le wombat aussi : convergence.|Glis = loir : ça ronge.|MG|O
+Lagomorphes|Deux paires d'incisives en haut, l'une derrière l'autre.|S|Le lapin n'est pas un rongeur.|Lago-morphe : forme de lièvre, dents doublées.|MG|O
+Rongeurs|Une seule paire d'incisives en haut et en bas.|S|Le lapin a quatre incisives en haut.|Une paire en haut, une en bas : 1 + 1.|zEP,zUO|O
+Sciuromorphes|@|N|Un loir ressemble à une souris, mais il est plus proche de l'écureuil.|Sciurus = écureuil, « ombre de la queue ».|xvBK|O
+Supramyomorphes|@|N|Le castor ne ressemble pas à une souris.|Le castor passe du côté des souris.|w68,xUP|O
+Myomorphes|Muscle de la mâchoire avancé sur le museau par deux chemins : sous la pommette et à travers un trou devant l'orbite.|S|Souris et hamster ne sont pas de la même famille.|Myo- = souris.|w24,xUP|O
+Muridés|Ni canines ni prémolaires ; trois molaires au plus de chaque côté.|R|La queue varie trop pour servir de critère. Le hamster n'est pas un muridé, mais il n'a pas non plus de prémolaires.|Mus = souris. Avec la gerbille, sans le hamster.|yAU2,uPE|O
+Murinés|Molaires du haut à trois rangées de bosses.|S|La gerbille est un muridé, mais pas un muriné.|Rat et souris.|uES,yAN|O
+Primates|Ongles plats au lieu de griffes ; yeux cerclés d'os.|S|L'écureuil aussi a des mains agiles, mais des griffes.|Des ongles, donc des primates.|w49,BR|O
+Lémuridés|Dents du bas en peigne pour la toilette ; nez humide.|R|Ce peigne est partagé avec d'autres lémuriens et les loris. Le nez humide est ancestral.|Le lémur se coiffe avec les dents.|vAL,vAP|O
+Haplorhiniens|Nez sec ; lèvre du haut non fendue ; pas de couche réfléchissante au fond de l'œil.|S|Le chien a le nez humide, le lémur aussi : c'est l'état ancestral.|Haplo-rhinien : nez simple, nez sec.|w49,BR|O
+Tarsiidés|Yeux énormes : chacun est à peu près aussi gros que le cerveau ; longues pattes arrière.|R|Il ressemble à un lémurien, mais il est plus proche de nous.|Tarsier : un long tarse pour bondir.|zMN|O
+Simiens|Orbite entièrement fermée en arrière par de l'os.|S|Chez le tarsier, la fermeture n'est que partielle.|Le singe a l'œil dans une coupe.|BR|O
+Callitrichidés|Petits singes à griffes au lieu d'ongles.|S|Avoir des griffes n'est pas ancestral ici : elles sont réapparues.|Le ouistiti, petit singe à griffes.|yEM|O
+Catarhiniens|Narines rapprochées et tournées vers le bas ; deux prémolaires au lieu de trois.|S|Le ouistiti a les narines écartées et trois prémolaires.|Cata-rhinien : nez vers le bas.|w49,AP2|O
+Cercopithécidés|Molaires à deux crêtes ; coussinets sur les fesses.|S|La queue est ancestrale : ce n'est pas leur critère. Les gibbons ont aussi de petits coussinets.|Cerco-pithèque : singe à queue.|BR|O
+Hominoïdes|Pas de queue.|S|Le magot n'a presque pas de queue, mais c'est un macaque.|Compte la queue : zéro, c'est un hominoïde.|LS|O
+Hylobatidés|Bras extrêmement longs, déplacement suspendu.|S|L'atèle se suspend aussi, avec l'aide de sa queue : convergence.|Hylo-bate : qui parcourt la forêt.|uSW,xPA|O
+Hominidés|Pas de callosités sur les fesses.|R|« Grands singes » sans l'humain n'est pas un groupe monophylétique. Ne pas avoir de queue ne suffit pas : les gibbons n'en ont pas non plus.|Un grand singe s'assoit sans coussin.|yAO,yEM|O
+Ponginés|Pelage roux ; disques de peau sur les joues des grands mâles.|R|Le poil roux n'est pas un critère sûr en général.|Orang-outan : homme de la forêt, en roux.|xAP,xSD|O
+Homininés|Sinus frontaux : cavités pleines d'air dans l'os du front, issues de l'ethmoïde.|S|La marche sur les phalanges du gorille et du chimpanzé a peut-être deux origines. Des singes fossiles plus anciens ont peut-être eu eux aussi ces sinus.|L'Afrique : gorille, chimpanzé, humain.|w25,w26,xPE|O
+Hominines|Groupe établi surtout par les données moléculaires.|N|Le chimpanzé ressemble au gorille, mais il est plus proche de nous.|Le chimpanzé préfère ses cousins humains.|xPE|O
+Pan (chimpanzés)|@|N|Le bonobo n'est pas un petit chimpanzé, mais une autre espèce.|Pan, le dieu des bois, a deux enfants.|xPE|O
+Diaphorétiques|@|N|Réunit les plantes et la diatomée : la photosynthèse y a été acquise plusieurs fois.|Diaphorétique : « divers ».|xAL|O
+SAR|@|N|Le kelp ressemble à une plante, mais il est plus proche du paludisme.|S, A, R : straménopiles, alvéolés, rhizariens.|AL|O
+Rhizariens|Pseudopodes fins, en fils, en aiguilles ou en racines.|R|L'amibe a des pseudopodes larges : elle est loin dans l'arbre.|Rhiza = racine : des filaments comme des racines.|zLR|O
+Foraminifères|Coquille percée de pores, souvent durcie de calcaire ; les pseudopodes sortent par les pores.|S|Ce n'est pas un petit escargot : c'est une seule cellule.|Foramen + fère : qui porte des trous.|zLR|O
+Radiolaires|Squelette de silice ouvragé, à symétrie radiaire ou bilatérale.|S|La diatomée a aussi une coque de silice : convergence.|Radius = rayon.|zLR|O
+Halvaria|@|N|Paramécie et kelp n'ont rien de visible en commun. Une étude de 2016 rapproche plutôt les alvéolés des rhizariens.|H(étérocontes), l'autre nom des straménopiles, + alv(éolés).|xvBR,xvHE|O
+Alvéolés|Petites vésicules aplaties (alvéoles) sous la membrane.|S|Visible seulement au microscope électronique.|Une cellule doublée de papier bulle.|uGO,PR|O
+Ciliés|Cils sur la cellule ; deux types de noyaux.|S|Les cellules ciliées de nos bronches n'en font pas des ciliés.|La paramécie a un gros noyau et un petit.|xCA,xPC|O
+Myzozoaires|Complexe apical : à l'avant de la cellule, un appareil qui sert à percer une proie ou un hôte.|S|Un parasite du sang et une algue du plancton : on ne le devine pas. Beaucoup de dinoflagellés ont perdu ou modifié cet appareil.|Myzo- = sucer : ils aspirent leur proie.|w57,w27,xOR|O
+Apicomplexés|Complexe apical : outils à l'avant de la cellule pour entrer dans l'hôte.|S|Tous les parasites unicellulaires n'en sont pas : le trypanosome est ailleurs.|Api-complexe : la pointe pour percer.|LU|O
+Dinoflagellés|Deux flagelles dans deux sillons perpendiculaires ; chromosomes toujours condensés.|S|Certains font de la photosynthèse, d'autres non.|Dino- = tournoyer : une toupie.|LU|O
+Straménopiles|Poils en trois parties, le plus souvent sur un flagelle.|S|La couleur brune n'est pas partagée par tous.|Stramen + pile : paille et poil.|vBL|O
+Diatomées|Coque de silice en deux parties emboîtées.|S|Le radiolaire a aussi de la silice : convergence.|Une boîte de verre avec son couvercle.|zSL|O
+Algues brunes|Algues pluricellulaires brunes, à fucoxanthine.|R|La fucoxanthine est partagée avec les diatomées. Ce ne sont pas des plantes.|Le kelp est le cousin de la diatomée, pas du chêne.|xHP|O
