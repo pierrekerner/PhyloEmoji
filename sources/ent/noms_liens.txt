@@ -1,0 +1,42 @@
+# Lien entre le mémo et l'étymologie. « * » : le mémo explique déjà le nom. Sinon « Nom|phrase » : le nom aide, par un autre chemin que le mémo. « id:nom » limite à un jeu.
+* Gracilicutes, Eucaryotes, Cyanobactéries, Firmicutes, Spirochètes, Protéobactéries, Methanobacteriati, Thermoproteota, Terrabactéries, Amorphea, Diaphorétiques, Opisthocontes, SAR, Halvaria, Clade BOP, Archéplastides, Rhizariens, Chlorobiontes, Mucoromycètes, Dicaryomycètes, Porifères, Foraminifères, Radiolaires, Straménopiles, Embryophytes, Basidiomycètes, Ascomycètes, Cnidaires, Bilatériens, Myzozoaires, Trachéophytes, Sétaphytes, Anthozoaires, Médusozoaires, Deutérostomiens, Apicomplexés, Dinoflagellés, Lycophytes, Euphyllophytes, Hépatiques, Scyphozoaires, Spiraliens, Ecdysozoaires, Échinodermes, Chordés, Spermatophytes, Rotifères, Éleuthérozoaires, Céphalocordés, Olfactoriens, Gymnospermes, Angiospermes, Aspergillacées, Annélides, Tardigrades, Euarthropodes, Astérozoaires, Conifères, Polyplacophores, Conchifères, Chélicérates, Antennates, Crinoïdes, Ophiuroïdes, Cyclostomes, Gnathostomes, Céphalopodes, Xiphosures, Myriapodes, Myxinoïdes, Chondrichthyens, Ostéichthyens, Nymphéales, Protéales, Pentapétales, Coléoïdes, Bivalves, Gastéropodes, Arachnopulmonés, Hexapodes, Holocéphales, Élasmobranches, Sarcoptérygiens, Eudicotylédones, Décapodiformes, Octopodes, Stylommatophores, Téléostéens, Décapodes, Ptérygotes, Clupéocéphales, Dipneustes, Tétrapodes, Fabidées, Fabacées, Droséracées, Reptantia, Néoptères, Ostariophyses, Lissamphibiens, Amniotes, Meiura, Acanthomorphes, Gymnophiones, Sauropsidés, Brachyoures, Holométaboles, Acanthoptérygiens, Anoures, Urodèles, Lépidosaures, Archélosaures, Monotrèmes, Andropogonées, Papilionoïdées, Convolvulacées, Chénopodioïdées, Rhynchocéphales, Squamates, o:Archosaures, Marsupiaux, Phasmes, Coléoptères, Eupercaires, Ornithodires, Didelphimorphes, Australidelphes, Atlantogénates, Boréoeuthériens, Malées, Amygdalées, Malvathèques, Capsicum (piments), Amphiesménoptères, Lacertoïdes, Toxicofères, Longirostres, Ptérosaures, Diprotodontes, Dasyuromorphes, Afrothériens, Xénarthres, Laurasiathériens, Lépidoptères, Trichoptères, Diptères, Siphonaptères, Tétraodontiformes, Pilosiens, Glires, Schizophores, Théropodes, Proboscidiens, Siréniens, Tubulidentés, Afrosoricides, Chiroptères, Féréongulés, Lagomorphes, Haplorhiniens, Maniraptoriens, Sciuromorphes, Tarsiidés, Périssodactyles, Ferae, Myomorphes, Catarhiniens, Néognathes, Suiformes, Cétruminants, Pholidotes, Muridés, Cercopithécidés, Galloansérés, Rhinocérotidés, Hylobatidés, Galliformes, Mirandornithes, Pécores, Canidés, Arctoïdes, Anatidés, Ansérinés, Mysticètes, Odontocètes, Vulpes (renards), Telluraves, Élémentaves, Pinnipèdes, Pan (chimpanzés), Aequornithes, Apodiformes, Felis (chats), Mustélidés, Passériformes, Caprinés, Zooamata, Choano-organismes, d:Plathelminthes, d:Cœlacanthes
+Amœbozoaires|il vient du grec pour « changement ». L'amibe change de forme quand elle avance un pseudopode.
+Alvéolés|une alvéole est une petite cavité. Ce sont les petites vésicules rangées sous la membrane.
+Ciliés|il veut dire « porteurs de cils ».
+Diatomées|il veut dire « coupées en deux », comme la boîte et son couvercle.
+Algues rouges|leur nom savant, Rhodophytes, vient du grec pour « rose ».
+Protostomiens|il veut dire « la bouche en premier », à l'inverse des Deutérostomiens, « la bouche en second ».
+Nématodes|il veut dire « en forme de fil ». Leur corps est long et fin.
+Urochordés|il veut dire « corde dans la queue ». C'est là que se trouve la corde de la larve.
+Mollusques|il veut dire « les mous ».
+Astéroïdes|il veut dire « en forme d'étoile ».
+Échinoïdes|il veut dire « en forme de hérisson », à cause des piquants.
+Prêles|le nom savant, Equisetum, veut dire « crin de cheval ». En anglais, la prêle s'appelle horsetail, « queue de cheval ».
+Lamproies|leur nom savant, Petromyzon, veut dire « qui suce la pierre ». Une lamproie se fixe avec sa bouche en ventouse.
+Monocotylédones|« mono » veut dire un seul : c'est le « un » de la formule, un seul cotylédon dans la graine.
+Actinoptérygiens|il veut dire « nageoires à rayons ».
+Insectes|il veut dire « entaillé ». Le corps est découpé en trois : tête, thorax, abdomen.
+Raies|le nom savant, Batoidea, vient d'un mot grec qui désigne la ronce, puis la raie. Toutes deux ont des épines.
+Mammifères|il veut dire « porteurs de mamelles ». C'est de là que vient le lait.
+Dermaptères|il veut dire « ailes de peau ». Les ailes avant sont courtes et ressemblent à du cuir.
+Hémiptères|il veut dire « demi-ailes ». Chez la punaise, l'aile avant est à moitié durcie.
+Orthoptères|il veut dire « ailes droites ».
+Hyménoptères|il veut dire « ailes en membrane ».
+Dictyoptères|il veut dire « ailes en filet ».
+Mantes|il vient du grec pour « devin ». Avec ses pattes jointes, elle a l'air de prier.
+Serpents|il vient du latin pour « ramper ».
+Dinosaures|il veut dire « terribles lézards ». Pourtant, ce ne sont pas des lézards.
+Ornithischiens|il veut dire « hanches d'oiseau ». C'est un piège : les oiseaux sont des Saurischiens.
+Saurischiens|il veut dire « hanches de lézard ». Les oiseaux en font pourtant partie, d'où le colibri.
+Rongeurs|ils rongent, avec ces deux paires d'incisives.
+Cétartiodactyles|il réunit les cétacés et les animaux « à doigts pairs », comme la vache.
+Carnivores|il veut dire « dévoreurs de chair ». Les ciseaux du mémo servent à la couper.
+Paléognathes|il veut dire « mâchoires anciennes ». Les autres oiseaux sont les Néognathes, « mâchoires nouvelles ».
+Ruminants|il le dit : ils ruminent.
+Monodontidés|il vient du narval, Monodon, « une seule dent », à cause de sa longue défense.
+Hyénidés|il vient du grec pour « porc », à cause de la crinière hérissée.
+Geckos|il imite sans doute le cri de l'animal.
+Pythonidés|Python est le serpent tué par Apollon dans la mythologie grecque.
+Muscicapidés|il veut dire « preneurs de mouches ». Ces chanteurs mangent des insectes.
+Astéracées|aster veut dire « étoile ». Les petites fleurs du bouquet rayonnent autour du centre.
+Campanulidées|une campanule est une « petite cloche ».

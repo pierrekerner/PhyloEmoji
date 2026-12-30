@@ -1,0 +1,512 @@
+cyanobactérie \(endosymb|Endosymbiose primaire|Une cellule à noyau a englobé une cyanobactérie sans la digérer. Celle-ci est devenue le chloroplaste, entouré de deux membranes.|!Endosymbiose
+phycoérythrine|Phycoérythrine|Pigment rouge qui capte la lumière bleue et verte, celle qui pénètre le plus profondément dans l'eau.|!Phycoérythrine
+[Ff]lagell[eé]|Flagelle|Long filament mobile qui propulse la cellule ou brasse l'eau, comme la queue d'un spermatozoïde.|!Flagelle
+flagelle propulseur|Flagelle propulseur|Le flagelle est à l'arrière et pousse la cellule vers l'avant, comme une hélice de bateau.|!Flagelle
+[Ee]mbryon retenu|Embryon retenu|Après la fécondation, l'embryon reste fixé à la plante mère, qui le nourrit et le protège, au lieu d'être libéré dans l'eau.|!Embryophyte
+cuticule ;|Cuticule des plantes|Pellicule cireuse qui recouvre la plante et limite les pertes d'eau.|!Cuticule
+sporopollénine|Sporopollénine|Matière très résistante qui enveloppe les spores et les grains de pollen, et les protège du dessèchement.|!Sporopollénine
+trachéides|Trachéides|Cellules mortes, allongées et à paroi renforcée, mises bout à bout pour conduire l'eau et soutenir la plante.|!Trachéide
+sporophyte|Sporophyte|Phase du cycle de vie d'une plante qui produit les spores. Ses cellules ont deux jeux de chromosomes.|!Sporophyte
+soie \(seta\)|Soie (seta)|Petite tige sans feuille qui porte la capsule remplie de spores.|!Sporophyte
+lycophylles|Lycophylle|Petite feuille à une seule nervure, qui grandit par sa base.|!Microphylle
+[Mm]éristème|Méristème|Zone où les cellules se divisent sans cesse et font grandir la plante.|!Méristème
+sporanges|Sporange|Petit sac où se forment les spores.|!Sporange
+inversion de 30 kb|Inversion d'ADN|Un morceau de l'ADN du chloroplaste, long d'environ 30 000 paires de bases, s'est retourné. Un tel accident a peu de chances de se produire deux fois.|!Inversion (génétique)
+Corps huileux|Corps huileux|Petites gouttes d'huile entourées d'une membrane, visibles au microscope dans les cellules.|!en:Oil body
+élatères|Élatères|Cellules allongées en ressort, mêlées aux spores : elles se tortillent en séchant et aident à les disperser.|!en:Elater
+stomates|Stomates|Pores de la surface des plantes, qui s'ouvrent et se ferment pour laisser passer les gaz.|!Stomate
+columelle|Columelle|Colonne de tissu au centre de la capsule à spores.|!en:Columella (botany)
+péristome|Péristome|Couronne de petites dents autour de l'ouverture de la capsule. Elles bougent avec l'humidité et règlent la sortie des spores.|!Péristome
+Graine ;|Graine|Embryon de plante accompagné de réserves et protégé par une enveloppe.|!Graine
+tube pollinique|Tube pollinique|Tube qui pousse depuis le grain de pollen et conduit les cellules mâles jusqu'à l'ovule.|!Tube pollinique
+carpelle|Carpelle|Organe femelle de la fleur, comme une feuille repliée qui enferme les ovules. Il donnera le fruit.|!Carpelle
+[Dd]ouble fécondation|Double fécondation|Deux cellules mâles arrivent ensemble : l'une donne l'embryon, l'autre un tissu de réserve, l'albumen.|!Double fécondation
+cannelée et articulée|Tige articulée|Tige faite de segments emboîtés, creusée de sillons dans la longueur.|!Equisetum
+spores à bras|Spores à bras|Spores munies de quatre rubans qui s'enroulent ou se déroulent selon l'humidité.|!Equisetum
+sans cambium|Cambium|Couche de cellules qui fabrique le bois et fait grossir la tige. Sans elle, pas de vrai tronc.|!Cambium
+opercule|Opercule de la graine|Petit couvercle qui se soulève quand la graine germe.|!Graine
+[Ss]ac embryonnaire|Sac embryonnaire|Petite structure femelle cachée dans l'ovule, qui contient la cellule œuf avant la fécondation.|!Sac embryonnaire
+albumen triploïde|Albumen triploïde|Tissu qui nourrit l'embryon dans la graine. Triploïde : ses cellules ont trois jeux de chromosomes.|!Albumen
+[Ff]euilles souvent en écailles|Feuilles en écailles|Feuilles minuscules, plaquées sur le rameau et qui se recouvrent comme des tuiles.|!Cupressaceae
+étamine|Étamine|Organe mâle de la fleur : un filet qui porte l'anthère, où se forme le pollen.|!Étamine
+[Ff]euilles à bord entier|Bord entier|Feuille dont le bord est lisse, sans dents ni découpures.|!Feuille
+[Cc]otylédon|Cotylédon|Première feuille de l'embryon, déjà présente dans la graine. Une plantule de blé en a une, une plantule de haricot deux.|!Cotylédon
+faisceaux conducteurs|Faisceaux conducteurs|Paquets de tubes qui transportent l'eau et la sève. Dispersés : on les voit en points épars sur une tige coupée.|!Faisceau conducteur
+[Pp]ollen à trois ouvertures|Pollen à trois ouvertures|Le grain de pollen a trois zones amincies, par où peut sortir le tube pollinique. Se voit au microscope.|!Dicotylédones vraies
+glandes aromatiques|Glandes aromatiques|Petites poches d'huile parfumée dans la feuille, libérée quand on la froisse.|!Huile essentielle
+clapets|Anthères à clapets|L'anthère, le sac à pollen, s'ouvre par de petits volets qui se soulèvent.|!Anthère
+[Nn]ectaires|Nectaire|Glande qui produit le nectar, le liquide sucré qui attire les pollinisateurs.|!Nectaire (botanique)
+tépales|Tépales|Pièces de la fleur quand pétales et sépales se ressemblent, comme chez la tulipe.|!Tépale
+ovules pendants|Ovule des plantes|Petit organe contenu dans le carpelle, qui deviendra la graine. Pendant : accroché par le haut.|!Ovule (botanique)
+calice et corolle distincts|Calice et corolle|Le calice est l'ensemble des sépales, souvent verts. La corolle est l'ensemble des pétales, souvent colorés.|!Calice (botanique)
+ovaire supère|Ovaire supère|L'ovaire, future partie du fruit, est posé au-dessus de l'attache des pétales. On le voit en regardant dans la fleur.|!Ovaire (botanique)
+ovaire infère|Ovaire infère|L'ovaire est sous l'attache des pétales : on voit un renflement sous la fleur.|!Ovaire (botanique)
+acides phénoliques|Acides phénoliques de la paroi|Molécules liées à la paroi des cellules, qui brillent sous une lumière ultraviolette.|!Acide férulique
+silic|Silice|Le même matériau que le sable et le verre, déposé par l'être vivant dans ses tissus.|!Silice
+labelle|Labelle|Pièce de la fleur différente des autres, souvent plus grande, qui sert de piste d'atterrissage aux insectes.|!Labelle (botanique)
+colonne\)|Colonne florale|Organe unique où l'étamine et le style sont soudés.|!Gynostème
+pollinies|Pollinies|Paquets de pollen collé, emportés d'un bloc par l'insecte.|!Pollinie
+feuilles à gaine|Gaine de la feuille|Base élargie de la feuille, qui entoure la tige comme un étui.|!Gaine foliaire
+[Vv]rille|Vrille|Organe fin qui s'enroule autour d'un support pour grimper.|!Vrille (botanique)
+Pétales soudés|Pétales soudés|Les pétales sont collés entre eux et forment un tube ou une coupe : la corolle tombe d'une seule pièce.|!Corolle
+seul tégument|Tégument de l'ovule|Enveloppe de l'ovule. La plupart des plantes à fleurs en ont deux.|!Tégument (botanique)
+iridoïdes|Iridoïdes|Famille de molécules amères qui défendent la plante contre ceux qui la mangent.|!Iridoïde
+colonne centrale|Placentation centrale|Les ovules sont fixés sur un pilier au milieu de l'ovaire, et non sur ses parois.|!Placenta (botanique)
+embryon courbé|Embryon courbé|Dans la graine, l'embryon est arqué ou enroulé au lieu d'être droit.|!Embryon
+bétalaïnes|Bétalaïnes|Pigments rouges ou jaunes, comme le rouge de la betterave. Ils remplacent les anthocyanes.|!Bétalaïne
+style souvent en forme|Style|Partie de l'organe femelle qui relie l'ovaire au stigmate, où se dépose le pollen.|!Style (botanique)
+plissées comme un éventail|Feuille plissée|La feuille naît pliée en accordéon, puis se découpe le long des plis.|!Arecaceae
+staminodes|Staminode|Étamine stérile, sans pollen, souvent transformée en pièce colorée.|!Staminode
+raphides|Raphides|Cristaux en forme d'aiguilles dans les cellules, qui irritent la bouche des animaux.|!Raphide
+glandes pédicellées|Glandes pédicellées|Gouttelettes collantes portées par de petits poils, qui retiennent les insectes.|!Plante carnivore
+charnues|Feuilles charnues|Feuilles épaisses qui stockent de l'eau.|!Plante succulente
+[Ll]igule|Ligule des feuilles|Petite languette à la jonction entre la gaine et la feuille.|!Ligule (graminoïdes)
+rosette|Rosette|Feuilles disposées en cercle au ras du sol ou autour d'un point.|!Rosette (botanique)
+écusson|Poils en écusson|Poils plats en forme de petit bouclier, capables d'absorber l'eau de pluie ou la rosée.|!Trichome (botanique)
+[ÉéEe]pillets|Épillet|Petit épi : le plus petit groupe de fleurs d'une graminée, entouré d'écailles.|!Épillet
+caryopse|Caryopse|Fruit sec dont la paroi est soudée à la graine : c'est le grain de blé.|!Caryopse
+composées pennées|Feuille composée pennée|Feuille divisée en folioles rangées des deux côtés d'un axe, comme une plume.|!Feuille
+stipules|Stipules|Deux petites pièces, souvent en forme de feuille, à la base du pétiole.|!Stipule
+disque nectarifère|Disque nectarifère|Anneau au fond de la fleur, qui produit le nectar.|!Nectaire (botanique)
+[Oo]mbelle|Ombelle|Fleurs portées par des tiges qui partent toutes du même point, comme les baleines d'un parapluie.|!Ombelle
+[Bb]ulbe .{1,5}odeur|Bulbe|Organe souterrain fait de feuilles épaisses remplies de réserves, comme l'oignon.|!Bulbe
+gousse|Gousse|Fruit sec issu d'un seul carpelle, qui s'ouvre en deux valves, comme la cosse du petit pois.|!Gousse
+hypanthium|Hypanthium|Coupe formée par la base des sépales, des pétales et des étamines soudés ensemble.|!Hypanthium
+[Pp]étales à appendice|Pétale à appendice|Pétale qui porte sur sa face interne un appendice, souvent une petite écaille.|!Pétale
+Glucosinolates|Glucosinolates|Molécules soufrées. Quand la plante est écrasée, une enzyme les transforme en composés piquants : c'est le goût de la moutarde.|!Glucosinolate
+[Pp]oils en étoile|Poils en étoile|Poils à plusieurs branches partant du même point. Se voient à la loupe.|!Trichome (botanique)
+mucilage|Mucilage|Substance végétale qui gonfle dans l'eau et devient gluante, comme dans la tisane de mauve.|!Mucilage
+poils à tête glanduleuse|Poils glanduleux|Poils terminés par une petite boule qui produit une substance, souvent parfumée.|!Trichome (botanique)
+corolle à deux lèvres|Fleur à deux lèvres|Pétales soudés, partagés en une lèvre du haut et une lèvre du bas.|!Corolle
+fleur à deux lèvres|Fleur à deux lèvres|Pétales soudés, partagés en une lèvre du haut et une lèvre du bas.|!Corolle
+calice qui reste|Calice persistant|Les sépales restent accrochés au fruit mûr, comme la collerette verte de la tomate.|!Calice (botanique)
+Corolle .*plissée|Corolle plissée|Pétales soudés marqués de plis, comme un entonnoir de papier.|!Corolle
+entonnoir à cinq plis|Corolle en entonnoir|Pétales entièrement soudés en cornet, avec cinq plis bien visibles.|!Corolle
+Canaux à huiles|Canaux sécréteurs|Petits tubes qui parcourent la plante et contiennent huiles parfumées ou résines.|!Canal résinifère
+inuline|Inuline|Sucre de réserve à longue chaîne, stocké à la place de l'amidon, comme dans le topinambour.|!Inuline
+pollen à pores|Pollen à pores|Grain de pollen percé de petites ouvertures rondes. Se voit au microscope.|!Pollen
+nœuds renflés|Nœud de la tige|Endroit où s'attachent les feuilles. Ici, il est gonflé comme une articulation.|!Nœud (botanique)
+sans pédicelle|Pédicelle|Petite tige qui porte une fleur ou un épillet.|!Pédicelle (botanique)
+étendard|Étendard, ailes et carène|Le grand pétale du haut est l'étendard, les deux de côté sont les ailes, les deux du bas forment la carène.|!Faboideae
+[Cc]hatons|Chaton|Épi souple de petites fleurs sans pétales, dont le pollen part au vent.|!Chaton (botanique)
+cucurbitacines|Cucurbitacines|Molécules très amères qui protègent la plante. Elles peuvent être toxiques pour nous.|!Cucurbitacine
+Canaux à résine|Canaux à résine|Petits tubes remplis d'un liquide collant qui coule quand on blesse la plante.|!Résine (végétale)
+drupe|Drupe|Fruit charnu à un noyau, comme la cerise.|!Drupe
+poches d'huile|Feuille ponctuée|Tenue face à la lumière, la feuille montre de petits points clairs : des poches d'huile parfumée.|!Huile essentielle
+quartiers|Fruit en quartiers|Fruit dont l'intérieur est divisé en loges remplies de petites poches de jus, comme l'orange.|!Hespéride (botanique)
+silique|Silique|Fruit sec allongé qui s'ouvre en deux et laisse au milieu une cloison portant les graines.|!Silique
+calicule|Calicule|Second petit calice, placé juste sous le vrai.|!Calicule
+Tige carrée|Tige carrée|Roulée entre les doigts, la tige laisse sentir quatre angles.|!Lamiaceae
+feuilles opposées|Feuilles opposées|Feuilles attachées par deux, face à face, au même niveau de la tige.|!Phyllotaxie
+quatre petits fruits|Fruit à quatre parties|L'ovaire se divise en quatre petits fruits secs contenant chacun une graine.|!Akène
+[Bb]aie|Baie|Au sens botanique, fruit entièrement charnu à pépins : la tomate et le raisin en sont.|!Baie (botanique)
+engainante|Feuille engainante|La base de la feuille s'élargit et entoure la tige.|!Gaine foliaire
+[Cc]apitule|Capitule|Nombreuses petites fleurs serrées sur un plateau : l'ensemble ressemble à une seule fleur.|!Capitule (botanique)
+aigrette|Aigrette|Touffe de poils fins qui aide le fruit à s'envoler, comme le parachute du pissenlit.|!Pappus (botanique)
+[Aa]nthères soudées|Anthères soudées|Les sacs à pollen sont collés en un tube que traverse le style.|!Anthère
+inflorescence sur deux rangs|Inflorescence|Façon dont les fleurs sont disposées. Ici, les branches partent alternativement à gauche et à droite.|!Inflorescence
+akènes?|Akène|Petit fruit sec à une seule graine, qui ne s'ouvre pas : les grains à la surface de la fraise en sont.|!Akène
+réceptacle|Réceptacle floral|Sommet de la tige, qui porte toutes les pièces de la fleur.|!Réceptacle
+[Ss]orbitol|Sorbitol|Sucre transporté dans la sève. Il est connu aussi comme édulcorant.|!Sorbitol
+cyanogènes|Composés cyanogènes|Molécules qui libèrent du cyanure quand la plante est broyée. Elles donnent leur goût aux amandes amères.|!Glycoside cyanogène
+[Ll]atex|Latex|Liquide souvent blanc comme du lait, qui coule quand on coupe la plante.|!Latex (botanique)
+Cupule|Cupule|Enveloppe dure qui entoure la base du fruit ou le fruit entier, comme le chapeau du gland.|!Cupule (botanique)
+17 chromosomes|Nombre de base de chromosomes|Nombre de chromosomes différents du jeu de départ. Des espèces parentes partagent souvent le même.|!Chromosome
+en languette|Fleurs en languette|Petites fleurs dont les pétales soudés s'étalent d'un seul côté, comme une langue.|!Asteraceae
+[Éé]tamines soudées en tube|Étamines soudées en tube|Les filets des étamines sont collés et forment un fourreau autour du style.|!Étamine
+peptidoglycane|Peptidoglycane|Filet de sucres et de petits morceaux de protéines qui entoure la bactérie et lui donne sa forme.|!Peptidoglycane
+N-formyl|N-formylméthionine|Forme modifiée d'un acide aminé, la méthionine. C'est la première pièce posée quand une bactérie fabrique une protéine.|!N-Formylméthionine
+liaisons éther|Lipides à liaisons éther|Dans la membrane, la liaison entre glycérol et chaînes grasses est de type éther, alors qu'elle est de type ester chez les autres êtres vivants.|!en:Ether lipid
+enveloppe nucléaire|Noyau|Compartiment entouré d'une double membrane, qui contient l'ADN.|!Noyau (biologie)
+microtubules|Microtubules de tubuline|Petits tubes de protéines qui forment une partie du squelette de la cellule et servent de rails de transport.|!Microtubule
+Phagocytose|Phagocytose|La cellule entoure une proie avec sa membrane, l'avale et la digère à l'intérieur.|!Phagocytose
+pseudopodes|Pseudopodes|Prolongements temporaires de la cellule, qui lui servent à avancer ou à attraper des proies.|!Pseudopode
+chitine|Chitine|Matière solide et souple, présente dans la paroi des champignons et la carapace des insectes.|!Chitine
+[Ff]ilaments sans cloisons|Filaments sans cloisons|Les filaments du champignon, les hyphes, forment de longs tubes continus où circulent de nombreux noyaux.|!Hyphe
+dicaryons|Dicaryon|Cellule de champignon qui garde côte à côte deux noyaux, un de chaque parent, sans les fusionner tout de suite.|!en:Dikaryon
+alvéoles\) sous|Alvéoles corticales|Petits sacs plats rangés sous la membrane de la cellule, comme une doublure.|!Alveolata
+[Pp]oils en trois parties|Poils en trois parties|Poils microscopiques faits d'une base, d'un tube et de fins filaments, qui changent la façon dont le flagelle tire la cellule.|!Mastigonème
+Basides|Baside|Cellule en massue qui porte ses spores à l'extérieur, au bout de petites pointes.|!Baside
+Asques|Asque|Cellule en forme de sac qui contient ses spores, le plus souvent huit.|!Asque (cellule)
+Complexe apical|Complexe apical|Ensemble de structures à la pointe de la cellule, qui lui permet d'entrer dans une cellule hôte.|!Apicomplexa
+deux sillons|Sillons des flagelles|Deux rainures creusées dans la cellule, l'une en ceinture, l'autre en longueur. Chacune loge un flagelle.|!Dinoflagellata
+toujours condensés|Chromosomes condensés|Dans la plupart des cellules, les chromosomes ne se resserrent que pendant la division. Ici, ils le restent en permanence.|!Chromosome
+Collagène|Collagène|Protéine en forme de corde, qui donne sa solidité aux tissus comme la peau et les tendons.|!Collagène
+desmosomes|Desmosomes|Points d'attache qui tiennent deux cellules voisines, comme des boutons-pression.|!Desmosome
+spicules|Spicules|Petites aiguilles minérales qui soutiennent le corps.|!Spicule (invertébrés)
+système aquifère|Système aquifère|Réseau de canaux où l'eau circule : elle entre par des pores, est filtrée, puis ressort par une grande ouverture.|!Porifera
+Lame basale|Lame basale|Fin tapis de protéines sur lequel reposent les cellules d'un tissu.|!Lame basale
+jonctions lacunaires|Jonctions lacunaires|Petits canaux qui relient l'intérieur de deux cellules voisines et laissent passer ions et signaux.|!Jonction communicante
+planula|Larve planula|Petite larve ovale couverte de cils, qui nage avant de se fixer ou de se transformer.|!Planula
+symétrie radiaire|Symétrie radiaire|Le corps est organisé autour d'un axe, comme les parts d'une tarte.|!en:Symmetry in biology
+symétrie bilatérale|Symétrie bilatérale|Un seul plan partage le corps en une gauche et une droite, images l'une de l'autre.|!en:Symmetry in biology
+mésoderme|Mésoderme|Troisième couche de cellules de l'embryon, entre l'extérieur et l'intérieur. Elle donne notamment les muscles.|!Mésoderme
+type orthogonal|Système nerveux orthogonal|Cordons nerveux en longueur, reliés par des cordons en travers, comme les barreaux d'une échelle.|!Système nerveux
+Clivage de l'œuf|Clivage spiral|Lors des premières divisions de l'œuf, les cellules se décalent d'un cran, comme les marches d'un escalier en colimaçon.|!en:Cleavage (embryo)
+mue de la cuticule|Mue|L'animal abandonne son enveloppe extérieure devenue trop étroite et en fabrique une plus grande.|!Mue des arthropodes
+ecdystéroïdes|Ecdystéroïdes|Hormones qui déclenchent la mue.|!Ecdysone
+calcite|Calcite|Minéral, une forme de carbonate de calcium. Ici, il forme les pièces du squelette sous la peau.|!Calcite
+ambulacraire|Système ambulacraire|Réseau de canaux remplis d'eau, qui gonfle de petits pieds et permet de marcher, de s'accrocher ou de se nourrir.|!Système ambulacraire
+notochorde|Notochorde (corde)|Baguette souple qui parcourt le dos de l'embryon et soutient le corps. Chez l'humain, il n'en reste que le centre des disques vertébraux.|!Chorde
+cellules ciliées ;|Cellules ciliées|Cellules couvertes de petits poils mobiles, les cils, qui déplacent un liquide.|!Cil cellulaire
+nombre constant de cellules|Nombre constant de cellules|Tous les adultes d'une espèce ont exactement le même nombre de cellules du corps, hors cellules reproductrices.|!Eutélie
+[Aa]ppendices pairs|Appendices pairs|Prolongements du corps disposés par deux, à droite et à gauche : pattes, antennes, pinces.|!Patte
+gouttières ciliées|Gouttières ciliées|Rainures bordées de cils qui poussent la nourriture jusqu'à la bouche.|!Crinoidea
+musculature segmentée|Musculature segmentée|Muscles rangés en blocs successifs, comme ceux que l'on voit dans un filet de poisson.|!Myomère
+Manteau|Manteau|Repli de peau qui couvre le dos et peut fabriquer une coquille.|!Manteau (mollusque)
+pli palléal|Pli palléal|Bord du manteau qui se replie et ménage une cavité, où se logent souvent les branchies.|!Manteau (mollusque)
+circulatoire entièrement clos|Circulation close|Le sang reste toujours dans des vaisseaux, au lieu de baigner librement les organes.|!Appareil circulatoire
+[Ee]xosquelette|Exosquelette|Squelette extérieur, comme une armure faite de plaques (les sclérites) reliées par des zones souples.|!Exosquelette
+appendices articulés|Appendices articulés|Pattes, antennes ou pinces faites de segments rigides reliés par des articulations.|!Arthropoda
+bras reliés à un disque|Disque central|Partie centrale du corps, qui porte la bouche et d'où partent les bras.|!Asterozoa
+du disque|Disque central|Partie centrale du corps, qui porte la bouche et d'où partent les bras.|!Asterozoa
+Pas de bras ; pieds|Pieds ambulacraires|Petits tubes souples gonflés d'eau, alignés en rangées sur le corps.|!Système ambulacraire
+tunicine|Tunicine|Forme animale de la cellulose, la matière qui compose le bois et le papier.|!Tunicine
+somites|Somites|Blocs répétés de l'embryon, qui donnent d'ordinaire les muscles segmentés et les vertèbres.|!Somite
+plaques dorsales|Plaques dorsales|Huit pièces de coquille articulées, qui permettent à l'animal de s'enrouler ou d'épouser un rocher.|!Polyplacophora
+[Cc]oquille à trois couches|Coquille à trois couches|Une pellicule organique dehors, puis deux couches minérales. La plus interne est parfois de la nacre.|!Coquille (mollusque)
+chélicères|Chélicères|Première paire d'appendices, devant la bouche, en forme de pinces ou de crochets.|!Chélicère
+mandibules et maxilles|Mandibules et maxilles|Pièces buccales : les mandibules coupent ou broient, les maxilles tiennent et trient la nourriture.|!Mandibule
+[Aa]ntennes|Antennes|Appendices de la tête, sensibles au toucher et aux odeurs.|!Antenne (anatomie des insectes)
+lanterne d'Aristote|Lanterne d'Aristote|Appareil à cinq dents mobiles, qui sert à brouter les algues.|!Lanterne d'Aristote
+squelette réduit|Squelette réduit|Le squelette n'est plus fait que de minuscules pièces dispersées dans la peau.|!Holothurie
+entonnoir ; bec|Entonnoir|Tube souple par lequel l'animal chasse l'eau de sa cavité et se propulse par réaction.|!Cephalopoda
+[Pp]attes marcheuses|Pattes marcheuses|Appendices qui servent au déplacement, à ne pas confondre avec les pinces ou les pièces de la bouche.|!Patte
+Quatre paires de pattes|Quatre paires de pattes|Huit pattes pour marcher. Pinces et crochets situés près de la bouche ne comptent pas.|!Arachnida
+radula|Radula|Langue râpeuse couverte de petites dents, qui sert à racler la nourriture.|!Radula (anatomie)
+Torsion|Torsion|Chez la larve, la masse des viscères tourne jusqu'à 180° : l'anus et les branchies passent au-dessus de la tête.|!en:Torsion (gastropod)
+[Tt]rois paires de pattes|Trois paires de pattes|Six pattes portées par le thorax, la partie du corps située entre la tête et l'abdomen.|!Hexapoda
+trois régions, de cinq|Régions du corps|Tête, thorax et abdomen, avec un nombre fixe de segments dans chacun.|!Tagmatisation
+Pièces buccales externes|Pièces buccales externes|Les pièces de la bouche sont visibles, au lieu d'être cachées dans une poche de la tête.|!Pièces buccales (anatomie des insectes)
+devenues des pièces buccales|Pattes-mâchoires|Appendices du thorax qui ne servent plus à marcher, mais à tenir et à trier la nourriture.|!Maxillipède
+paires d'ailes, portées|Ailes d'insecte|Fines lames renforcées par des nervures, sans muscles à l'intérieur : elles ne sont pas des pattes modifiées comme celles des oiseaux.|!Aile (anatomie des insectes)
+marchent sur le fond|Marcher sur le fond|Mode de vie où l'animal se déplace surtout sur le sol marin, plutôt qu'en nageant.|!Decapoda
+lèvre inférieure projetable|Masque de la larve|Pièce buccale articulée que la larve projette en avant pour saisir une proie.|!Larve
+[Rr]epliables|Ailes repliables|Une articulation à la base de l'aile permet de la ranger à plat sur le dos, à l'abri.|!Neoptera
+[Aa]iles qui ne se replient pas|Ailes non repliables|Au repos, les ailes restent étalées ou dressées, faute d'articulation pour les ranger.|!Odonata
+Pince au bout de l'abdomen|Cerques en pince|Appendices du bout de l'abdomen, les cerques, transformés en pince.|!Cerques
+Rostre|Rostre|Pièces buccales allongées en paille rigide, pour percer et aspirer un liquide.|!Pièces buccales (anatomie des insectes)
+renflées pour le saut|Pattes sauteuses|La cuisse, très grosse, contient les muscles qui détendent la patte d'un coup.|!Orthoptera
+brindille ou de feuille|Camouflage|L'animal imite une partie de plante et échappe ainsi à ses prédateurs.|!Camouflage
+élytres|Élytres|Ailes avant durcies en étui. Elles protègent les ailes arrière, qui servent à voler.|!Élytre
+ravisseuses|Pattes ravisseuses|Pattes avant repliables comme un canif, garnies d'épines pour saisir les proies.|!en:Raptorial
+poils ou d'écailles|Poils et écailles des ailes|Les écailles sont des poils aplatis, produits par le même type de cellules.|!Écaille
+[Aa]iles couvertes d'écailles|Écailles des ailes|Minuscules lamelles qui se détachent comme une poudre et portent les couleurs.|!Lepidoptera
+velues, tenues en toit|Ailes en toit|Au repos, les ailes couvertes de poils forment deux pans inclinés au-dessus du corps.|!Trichoptera
+balanciers|Balanciers|Petites massues qui vibrent pendant le vol et renseignent l'insecte sur ses mouvements.|!Haltère (insecte)
+aplati sur les côtés|Corps aplati sur les côtés|Forme qui permet de se glisser entre les poils d'un animal.|!Siphonaptera
+Vertèbres|Vertèbres|Os ou cartilages en série, qui entourent et protègent la moelle épinière.|!Vertèbre
+crâne$|Crâne|Boîte de cartilage ou d'os qui protège le cerveau et les organes des sens.|!Crâne
+^Mâchoire ;|Mâchoire|Deux pièces articulées qui permettent de mordre, issues d'arcs qui soutenaient les branchies.|!Mâchoire
+ceintures osseuses|Ceintures|Os de l'épaule et du bassin, qui rattachent les membres ou les nageoires au corps.|!Ceinture scapulaire
+canal semi-circulaire|Canal semi-circulaire|Petit tube en arc rempli de liquide, dans l'oreille interne. Il détecte les rotations de la tête et participe à l'équilibre. L'humain en a trois par oreille.|!Canaux semi-circulaires
+mucus|Mucus|Liquide gluant produit par la peau, qui peut étouffer les branchies d'un attaquant.|!Mucus
+poches branchiales|Poches branchiales|Petites cavités qui contiennent les branchies et s'ouvrent chacune par un trou.|!Branchie
+[Ss]quelette cartilagineux|Squelette cartilagineux|Squelette fait de cartilage, plus souple que l'os, comme celui de nos oreilles.|!Cartilage
+[Oo]s enchondral|Os enchondral|Os qui se forme à l'intérieur d'un modèle de cartilage et le remplace peu à peu.|!Ossification endochondrale
+sac aérien|Sac aérien|Poche remplie d'air, issue du tube digestif. Selon les lignées, elle sert de poumon ou de vessie natatoire.|!Vessie natatoire
+soudée au crâne|Mâchoire soudée au crâne|La mâchoire du haut ne peut pas bouger par rapport au crâne, contrairement à celle d'un requin.|!Chimaeriformes
+fentes branchiales|Fentes branchiales|Ouvertures par lesquelles l'eau ressort après être passée sur les branchies.|!Fente branchiale
+acrodine|Acrodine|Matière très dure et transparente, qui coiffe la pointe de la dent.|!Actinopterygii
+monobasale|Articulation monobasale|Un seul os relie le membre au corps, comme notre humérus à l'épaule.|!Sarcopterygii
+émail véritable|Émail|Couche très dure qui recouvre la dent, le tissu le plus minéralisé du corps.|!Émail dentaire
+[Pp]rémaxillaire|Prémaxillaire|Os à l'avant de la mâchoire du haut. Mobile, il avance quand la bouche s'ouvre et aide à aspirer la proie.|!Os incisif
+pourvus d'alvéoles|Alvéoles pulmonaires|Petites loges qui augmentent la surface d'échange entre l'air et le sang.|!Alvéole pulmonaire
+deux atriums|Atrium (oreillette)|Cavité du cœur qui reçoit le sang. Avec deux, le sang venu des poumons est séparé de celui venu du corps.|!Atrium (anatomie)
+[Mm]embre chiridien|Membre chiridien|Membre en trois parties, bras, avant-bras et main, terminé par des doigts.|!Membre chiridien
+; cou$|Cou|La tête n'est plus attachée aux épaules et peut bouger seule.|!Cou
+[Cc]ôtes courtes|Côtes courtes|Trop courtes pour entourer la poitrine : l'animal respire en avalant l'air et par la peau.|!Côte (os)
+protractor lentis|Protractor lentis|Petit muscle qui déplace le cristallin dans l'œil pour faire la mise au point.|!Cristallin
+^Amnios|Amnios|Membrane qui enferme l'embryon dans une poche de liquide, à l'abri du dessèchement.|!Amnios
+axis, pivot|Axis|Deuxième vertèbre du cou : la première tourne autour d'elle quand on fait « non ».|!Axis (os)
+[Vv]raies épines|Épines des nageoires|Rayons durs, pointus et d'un seul tenant, contrairement aux rayons mous et segmentés.|!Nageoire
+corps annelé|Corps annelé|Des plis réguliers de la peau dessinent des anneaux autour du corps.|!Gymnophiona
+petit tentacule|Tentacule sensoriel|Petit organe mobile, propre à ce groupe, qui servirait surtout à capter des odeurs.|!Gymnophiona
+ornithurique|Acide ornithurique|Molécule fabriquée par le corps pour éliminer certains produits, comme l'acide benzoïque.|!en:Ornithine N-benzoyltransferase
+muscles striés dans l'iris|Muscles striés de l'iris|Muscles à commande rapide dans la partie colorée de l'œil. Les nôtres, dits lisses, sont plus lents.|!Iris (anatomie)
+[Pp]as de queue chez l'adulte|Queue absente chez l'adulte|La larve a une queue, qui disparaît pendant la métamorphose.|!Anura
+Queue conservée|Queue conservée|La queue de la larve est toujours là chez l'adulte.|!Urodela
+épiphyses|Épiphyses|Extrémités des os longs. Quand elles se soudent au reste de l'os, la croissance s'arrête.|!Épiphyse (os)
+hémipénis|Hémipénis|Organe reproducteur mâle double, rangé dans la base de la queue. Un seul sert à la fois.|!Hémipénis
+[Cc]râne très mobile|Crâne mobile|Certains os du crâne bougent les uns par rapport aux autres et la bouche s'ouvre davantage.|!en:Cranial kinesis
+antéorbitaire|Fenêtre antéorbitaire|Trou dans le crâne entre l'œil et la narine. Il allège le crâne. Les crocodiles actuels l'ont perdu.|!Fenêtre antéorbitaire
+[Gg]ésier|Gésier|Partie musclée de l'estomac, qui broie la nourriture, souvent avec des petits cailloux avalés.|!Gésier
+[Cc]heville modifiée|Cheville modifiée|La cheville plie entre deux de ses os, l'astragale et le calcanéum : l'un bouge avec la jambe, l'autre avec le pied.|!Crurotarsi
+palais secondaire|Palais secondaire|Plafond osseux qui sépare la bouche du passage de l'air.|!Palais secondaire
+hanche percée|Hanche percée|La cavité du bassin où s'emboîte la cuisse est un trou, et non un simple creux.|!Acétabulum
+prédentaire|Os prédentaire|Os en plus, à la pointe de la mâchoire du bas, qui portait un bec de corne.|!Os prédentaire
+pubis vers l'arrière|Pubis|Un des trois os du bassin. Ici, il est couché vers la queue au lieu de pointer vers l'avant.|!Pubis
+os creux|Os creux|Os contenant des cavités, donc plus légers à taille égale.|!Pneumatisation
+Palais d'un type|Palais paléognathe|Les os du plafond de la bouche sont plus rigides et disposés autrement que chez les autres espèces voisines.|!Palaeognathae
+grattent le sol|Pattes de gratteur|Pattes puissantes à griffes épaisses et émoussées, pour gratter la terre à la recherche de nourriture.|!Galliformes
+[Bb]ec( large)? à lamelles|Lamelles du bec|Rangées de fines lames au bord du bec, qui filtrent l'eau et retiennent la nourriture.|!Anatidae
+palmés|Pieds palmés|Une peau relie les doigts et pousse l'eau pendant la nage.|!Palmure
+Deux doigts vers l'avant|Pied à deux doigts devant, deux derrière|Le doigt externe est tourné vers l'arrière. Cela aide à s'agripper aux branches.|!Zygodactyle
+deux doigts devant|Pied à deux doigts devant, deux derrière|Le doigt externe est tourné vers l'arrière. Cela aide à s'agripper aux branches ou à tenir la nourriture.|!Zygodactyle
+os du bras très court|Aile à main longue|L'humérus est réduit et la main allongée : l'aile bat vite et reste rigide.|!Apodiformes
+se percher|Pied percheur|Trois doigts devant et un derrière se ferment en pince autour de la branche. On dit souvent qu'un tendon les referme tout seul : une étude sur l'étourneau ne le confirme pas.|!Passeriformes
+disque de plumes|Disque facial|Plumes en cercle autour des yeux, qui dirigent les sons vers les oreilles, comme une parabole.|!en:Facial disc
+doigts avant en partie soudés|Doigts soudés|Les doigts tournés vers l'avant sont collés sur une partie de leur longueur.|!Syndactyle
+dans une cavité|Nid en cavité|Nid installé dans un trou, souvent creusé dans un tronc.|!Nid
+(?<![Bb]ouche )sans dents|Bec corné sans dents|Les mâchoires n'ont plus de dents et portent un étui de corne, la même matière que nos ongles.|!Bec
+[Pp]lumes rémiges|Rémiges|Grandes plumes rigides de l'aile, qui portent l'oiseau en vol.|!Rémige
+lactéales|Glandes mammaires (lactéales)|Glandes de la peau qui produisent le lait.|!Glande mammaire
+muscle érecteur|Muscle érecteur du poil|Petit muscle qui redresse le poil : c'est lui qui donne la chair de poule.|!Muscle arrecteur du poil
+glande sébacée|Glande sébacée|Petite glande liée au poil, qui produit un gras protecteur, le sébum.|!Glande sébacée
+Pas de mamelons|Lait sans mamelon|Les glandes s'ouvrent directement sur la peau : les petits lèchent le lait sur les poils.|!Monotremata
+aiguillon sur la patte|Aiguillon|Éperon pointu sur la cheville. Chez l'ornithorynque mâle, il est relié à une glande à venin.|!en:Spur (zoology)
+^Tétons|Téton (mamelon)|Saillie de la peau où débouchent les canaux du lait, et que le petit peut téter.|!Mamelon
+cloaque|Cloaque|Orifice unique pour l'intestin, l'urine et la reproduction.|!Cloaque (anatomie)
+vagin impair|Vagin impair|Un seul conduit vaginal, au milieu, au lieu de deux conduits séparés.|!Vagin
+Testicules restés|Testicules internes|Les testicules restent à l'intérieur du corps au lieu de descendre dans un scrotum.|!Testicule
+clavicule|Clavicule|Os qui relie l'épaule au sternum. Son absence laisse la patte avant se balancer librement.|!Clavicule
+défenses|Défenses|Dents très longues qui dépassent de la bouche et continuent à pousser.|!Défense (dent)
+incisives qui poussent|Incisives à croissance continue|Dents de devant qui poussent sans cesse et s'usent en rongeant.|!Incisive
+incisives en haut, l'une|Incisives doublées|Derrière chaque grande incisive du haut s'en cache une petite.|!Lagomorpha
+Ongles plats|Ongles plats|Lame de kératine plate sur le dessus du doigt, qui laisse libre une pulpe sensible.|!Ongle
+yeux cerclés d'os|Anneau osseux de l'orbite|Une barre d'os ferme le bord extérieur de l'œil.|!en:Postorbital bar
+peigne pour la toilette|Peigne dentaire|Incisives et canines du bas, fines et penchées vers l'avant, qui servent à démêler la fourrure.|!Peigne dentaire
+nez humide|Nez humide (rhinarium)|Peau nue et humide autour des narines, qui aide à capter les odeurs, comme la truffe du chien.|!Rhinarium
+^Nez sec|Nez sec|Le tour des narines est couvert de peau ordinaire, sans truffe humide.|!Haplorrhini
+astragale|Astragale en double poulie|Os de la cheville creusé d'une gorge en haut et d'une autre en bas : le pied plie très bien d'avant en arrière.|!Talus (os)
+Orbite entièrement fermée|Orbite fermée|Une paroi d'os sépare l'œil des muscles de la mâchoire, comme une coupe.|!en:Postorbital bar
+soudés en Y|Os soudés en Y|Les deux os principaux du pied sont soudés en un seul, qui se sépare en bas pour les deux doigts.|!Camelidae
+Doigt central|Doigt central porteur|L'axe de la patte passe par le troisième doigt, le plus grand.|!Perissodactyla
+Cloison osseuse entre|Cloison entre cerveau et cervelet|Repli de l'enveloppe du cerveau, qui le sépare du cervelet placé derrière. Chez ce groupe, il est durci en os.|!Tente du cervelet
+os du poignet soudés|Os du poignet soudés|Deux petits os du poignet, le scaphoïde et le semi-lunaire, n'en forment plus qu'un.|!Os scaphoïde
+Narines rapprochées|Narines vers le bas|Une cloison étroite sépare les narines, ouvertes vers le bas comme les nôtres.|!Catarrhini
+deux prémolaires|Prémolaires|Dents situées entre la canine et les molaires. Comptées par demi-mâchoire : nous en avons deux.|!Prémolaire
+[Éé]cailles de kératine|Écailles de kératine|Plaques de la même matière que les ongles et les cheveux.|!Kératine
+carnassières|Dents carnassières|Deux dents tranchantes qui glissent l'une contre l'autre comme des lames de ciseaux.|!Carnassière
+Molaires à deux crêtes|Molaires à deux crêtes|Les bosses de la dent sont reliées deux par deux en deux barres, efficaces pour couper les feuilles.|!en:Molar (tooth)
+coussinets sur les fesses|Callosités des fesses|Zones de peau épaisse et sans poils, pour rester assis longtemps.|!Callosité
+^Pas de queue\.|Pas de queue|Il n'en reste que quelques vertèbres soudées, le coccyx.|!Coccyx
+Pas d'incisives en haut|Pas d'incisives en haut|À leur place, un bourrelet dur contre lequel les dents du bas coincent l'herbe.|!Ruminantia
+cuboïde et naviculaire|Cuboïde et naviculaire|Deux os de la partie arrière du pied, soudés en un seul.|!Os naviculaire
+[Bb]ulle de l'oreille|Bulle tympanique|Capsule d'os creuse sous le crâne, qui entoure l'oreille moyenne.|!Os tympanal
+\bévents?\b|Évent|Narine placée sur le dessus de la tête, qui permet de respirer en surface sans s'arrêter.|!Évent
+[Rr]umination|Rumination|L'animal avale l'herbe, la fait remonter pour la remâcher, puis la digère dans un estomac à plusieurs poches.|!Rumination (zoologie)
+[Gg]riffes rétractiles|Griffes rétractiles|Au repos, la griffe pivote et se range contre le côté de l'os voisin. Elle ressort quand l'animal s'en sert.|!Griffe (anatomie)
+Fanons|Fanons|Lames de kératine frangées, suspendues à la mâchoire du haut, qui filtrent l'eau et retiennent les petites proies.|!Fanon (cétacés)
+écholocation|Écholocation|L'animal émet des sons et écoute leur écho pour repérer obstacles et proies.|!Écholocalisation
+Ossicônes|Ossicônes|Bosses d'os recouvertes de peau et de poils, présentes toute la vie.|!Ossicône
+spermaceti|Organe à spermaceti|Grande poche de cire liquide dans la tête, qui participe à la production des sons.|!Spermaceti
+Bois en os|Bois|Ramures d'os sans étui de corne, qui tombent et repoussent chaque année.|!Bois (cervidé)
+Cornes permanentes|Cornes|Étui de corne posé sur une cheville d'os. Il grandit toute la vie et ne tombe pas.|!Corne (biologie)
+membres en nageoires|Membres en nageoires|Bras et jambes courts, à doigts réunis par une peau épaisse, pour nager.|!Pinnipedia
+[Dd]ents coniques|Dents coniques|Dents pointues toutes semblables, faites pour attraper et non pour mâcher.|!Odontoceti
+collerette \(choane\)|Cellule à collerette|Cellule dont le flagelle est entouré d'une couronne de petits prolongements, qui retiennent les bactéries à manger.|!Choanocyte
+seul débouché|Tube digestif à une ouverture|La bouche sert à la fois d'entrée et de sortie.|!Plathelminthes
+[Pp]édipalpes|Pédipalpes|Deuxième paire d'appendices, juste après les chélicères. Ils servent à toucher, saisir ou se reproduire.|!Pédipalpe
+telson|Telson|Dernière pièce du corps, tout au bout de l'abdomen.|!Telson
+séricigènes|Glandes séricigènes|Glandes qui fabriquent la soie.|!Soie d'araignée
+opisthosome|Opisthosome|Partie arrière du corps, que l'on appelle couramment l'abdomen.|!Opisthosoma
+os maxillaire|Maxillaire|Os de la mâchoire du haut, qui porte d'ordinaire une bonne partie des dents.|!Maxillaire
+trilobée|Nageoire caudale trilobée|Nageoire de la queue divisée en trois parties, un petit lobe au milieu de deux grands.|!Coelacanthe
+narines sur le dessus|Évent|Narine placée sur le dessus de la tête, qui permet de respirer en surface sans s'arrêter.|!Évent
+^Absence de noyau|Noyau|Compartiment entouré d'une double membrane, qui contient l'ADN.|!Noyau (biologie)
+^Membrane plasmique|Membrane plasmique|Enveloppe fine et souple qui délimite toute cellule.|!Membrane plasmique
+^Noyau$|Noyau|Compartiment entouré d'une double membrane, qui contient l'ADN.|!Noyau (biologie)
+^Mitochondries|Mitochondrie|Petit compartiment qui fournit de l'énergie à la cellule grâce à l'oxygène.|!Mitochondrie
+^Cellules nerveuses|Cellule nerveuse (neurone)|Cellule qui transmet des messages électriques.|!Neurone
+^Cellule à collerette|Cellule à collerette|Cellule dont le flagelle est entouré d'une couronne de petits prolongements, qui retiennent les bactéries à manger.|!Choanocyte
+[Cc]orps segmenté|Corps segmenté|Corps fait d'une suite de morceaux qui se répètent.|!Métamérie
+^Huit yeux|Yeux simples|Petits yeux à une seule lentille, dont le nombre varie.|!Ocelle (œil)
+^Yeux composés|Yeux composés|Yeux faits de nombreuses petites facettes, chacune captant un point de l'image.|!Œil composé
+^Six pattes|Trois paires de pattes|Six pattes portées par le thorax, la partie du corps située entre la tête et l'abdomen.|!Hexapoda
+forme de ver|Forme de ver|Corps long, mou et sans pattes. Cette forme est apparue de nombreuses fois.|!Ver
+^Coquille$|Coquille|Enveloppe dure fabriquée par le manteau, faite surtout de calcaire.|!Coquille (mollusque)
+^Corde dorsale|Notochorde (corde)|Baguette souple qui parcourt le dos de l'embryon et soutient le corps.|!Chorde
+^Mâchoire$|Mâchoire|Deux pièces articulées qui permettent de mordre, issues d'arcs qui soutenaient les branchies.|!Mâchoire
+^Nageoires|Nageoires|Lames qui servent à nager et à se diriger. Paires : une à droite, une à gauche.|!Nageoire
+^Écailles$|Écailles|Petites plaques dures qui couvrent la peau. Il en existe plusieurs types, apparus séparément.|!Écaille
+^Poumons à alvéoles|Alvéoles pulmonaires|Petites loges qui augmentent la surface d'échange entre l'air et le sang.|!Alvéole pulmonaire
+d'amnios$|Amnios|Membrane qui enferme l'embryon dans une poche de liquide, à l'abri du dessèchement.|!Amnios
+^Température interne|Température interne élevée|Le corps produit assez de chaleur pour rester chaud quand il fait froid.|!Homéotherme
+^Poils$|Poils|Filaments de kératine produits par la peau.|!Poil
+β-kératine|β-kératine|Protéine dure des écailles, griffes, becs et plumes. On l'appelle aussi bêta-protéine cornée, car ce n'est pas une kératine au sens strict.|!Kératine
+^Ailes$|Ailes|Surfaces qui portent l'animal en vol. Elles sont apparues plusieurs fois, avec des structures différentes.|!Aile (zoologie)
+Paroi de chitine|Chitine|Matière solide et souple, présente dans la paroi des champignons et la carapace des insectes.|!Chitine
+ventouses|Pieds à ventouses|Petits tubes gonflés d'eau, terminés par un disque collant, pour marcher et s'accrocher.|!Système ambulacraire
+nageoires pectorales|Nageoires pectorales|Paire de nageoires avant, située juste derrière la tête, qui correspond à nos bras.|!Nageoire
+cuticule$|Cuticule des plantes|Pellicule cireuse qui recouvre la plante et limite les pertes d'eau.|!Cuticule
+nervures|Nervures|Fins canaux visibles dans la feuille, qui transportent l'eau et la sève. Parallèles : elles courent côte à côte, sans dessiner de filet.|!Nervure (feuille)
+dents dans des alvéoles|Alvéoles dentaires|Trous de l'os de la mâchoire où sont plantées les dents, au lieu d'être simplement posées sur le bord.|!Os alvéolaire
+deux valves|Valves|Les deux moitiés de la coquille, reliées par une charnière.|!Bivalvia
+fouisseur|Pied fouisseur|Muscle en forme de langue, qui sert à s'enfoncer dans le sable.|!Bivalvia
+trompe enroulée|Trompe|Pièces buccales en long tube souple, enroulé au repos, pour aspirer le nectar.|!Proboscis
+^Test rigide|Test|Coque formée de plaques soudées, sous une fine peau.|!Test (zoologie)
+ventouse, à épines|Bouche en ventouse|Disque qui colle à la peau d'un poisson et la râpe avec de petites pointes de corne.|!Lamproie
+bractées|Bractées|Petites feuilles modifiées, placées sous une fleur ou un groupe de fleurs.|!Bractée
+sans se recouvrir|Pétales bord à bord|Dans le bouton, les pétales se touchent par leurs bords au lieu de se chevaucher comme des tuiles.|!Préfloraison
+cellules ciliées$|Cellules ciliées|Cellules couvertes de petits poils mobiles, les cils, qui déplacent un liquide.|!Cil cellulaire
+vers l'extérieur|Anthères vers l'extérieur|Les sacs à pollen s'ouvrent du côté des pétales, et non vers le centre de la fleur.|!Anthère
+^Photosynthèse qui libère de l'oxygène|Photosynthèse oxygénique|La cellule utilise la lumière pour arracher des électrons à l'eau. Le déchet de l'opération est le dioxygène que nous respirons.|!Photosynthèse
+Gram positif|Coloration de Gram|Un colorant violet reste piégé dans les parois épaisses de peptidoglycane : la bactérie apparaît violette, on la dit « Gram positif ». Une paroi mince se décolore.|!Coloration de Gram
+yphes cloisonnées|Hyphes cloisonnées|Le champignon est fait de filaments, les hyphes. Chez ce groupe, des parois percées d'un pore les divisent en compartiments.|!Hyphe
+fructifications visibles|Fructification|Partie du champignon qui porte les spores. Le reste, le réseau de filaments, vit caché dans le sol ou dans l'aliment.|!Sporophore
+lamelles sous le chapeau|Lamelles|Fines lames rayonnantes sous le chapeau. Elles portent les cellules qui libèrent les spores.|!en:Lamella (mycology)
+[Mm]éduse dominante|Méduse et polype|La méduse nage, bouche vers le bas ; le polype vit fixé, bouche vers le haut. Beaucoup de cnidaires passent de l'un à l'autre au cours de leur vie.|!Méduse (animal)
+méduse dans le cycle|Méduse et polype|La méduse nage, bouche vers le bas ; le polype vit fixé, bouche vers le haut. Beaucoup de cnidaires passent de l'un à l'autre au cours de leur vie.|!Méduse (animal)
+pile d'assiettes|Strobilation|Le polype se découpe en travers, comme une pile d'assiettes. Chaque disque se détache et devient une petite méduse, l'éphyrule.|!Strobilation
+à voile sous l'ombrelle|Voile (velum)|Repli de peau qui rétrécit l'ouverture de l'ombrelle. L'eau en sort plus vite, ce qui aide la méduse à avancer.|!Hydrozoa
+colonies de polypes|Colonie|Des polypes nés par bourgeonnement restent attachés et partagent leur cavité digestive. Chacun peut se spécialiser : manger, défendre, se reproduire.|!Hydrozoa
+Coquille externe cloisonnée|Coquille cloisonnée|L'animal n'habite que la dernière loge. Les autres contiennent du gaz et un peu de liquide, réglés par un tube, le siphon : la coquille sert de flotteur.|!Nautilus pompilius
+Coquille interne, réduite|Coquille interne|Elle est enfermée dans le corps : c'est l'os de la seiche ou la plume du calmar. Chez la plupart des pieuvres, il n'en reste presque rien.|!Coleoidea
+poche à encre|Poche à encre|Sac où une glande verse un liquide sombre. L'animal l'expulse pour gêner un prédateur pendant sa fuite.|!en:Cephalopod ink
+^Huit bras|Bras et tentacules|Un bras porte des ventouses sur toute sa longueur. Un tentacule est plus long et n'en porte en général qu'au bout : il est projeté sur la proie.|!Decapodiformes
+[Pp]ort de palmier|Port de palmier|Un tronc surmonté d'un seul bouquet de grandes feuilles. Cette silhouette est apparue plusieurs fois chez les plantes.|!Cycadophyta
+pieds mâles et femelles séparés|Plante dioïque|Chaque pied porte un seul sexe : il faut un mâle et une femelle à proximité pour obtenir des graines.|!Dioïque
+longue épine à l'arrière|Telson|Longue épine mobile au bout du corps. La limule s'en sert notamment pour se retourner quand elle est sur le dos.|!Telson
+segments semblables qui portent|Segment|Unité répétée le long du corps. Chez le mille-pattes, presque tous les segments du tronc se ressemblent et portent des pattes.|!Métamérie
+Pinces sur les trois premières|Pinces (chélates)|L'avant-dernier article de la patte se prolonge en doigt fixe, et le dernier se referme contre lui. Ici, trois paires de pattes en portent.|!en:Chela (organ)
+Abdomen court, replié|Abdomen du crabe|C'est la « queue » de la crevette, devenue une petite plaque rabattue sous le corps. La femelle y porte ses œufs.|!Crabe
+Métamorphose complète|Métamorphose complète|La larve ne ressemble pas à l'adulte et ne mange souvent pas la même chose. Le corps est reconstruit pendant un stade à part, la nymphe, le plus souvent immobile.|!Holometabola
+petits crochets|Hamuli|Rangée de petits crochets au bord de l'aile arrière. Ils s'agrippent à l'aile avant : les deux ailes battent comme une seule.|!en:Hamulus
+appareil de Weber|Appareil de Weber|Petits os issus des premières vertèbres. Ils transmettent les vibrations de la vessie natatoire à l'oreille interne : le poisson entend mieux.|!Appareil de Weber
+Double rangée de dents en haut|Dents du sphénodon|Quand la gueule se ferme, la rangée du bas glisse entre les deux rangées du haut, comme une scie dans une rainure.|!Sphenodon
+prolongent l'os de la mâchoire|Dents acrodontes|La dent n'est pas plantée dans un trou : elle est soudée au bord de l'os. Quand elle s'use, rien ne la remplace.|!Acrodonte
+Carapace formée des côtes|Carapace de tortue|Les côtes s'élargissent en plaques et se soudent aux vertèbres. Des écailles de kératine recouvrent l'ensemble.|!en:Turtle shell
+fixé à une mamelle|Développement marsupial|Le petit naît à peine formé et rampe jusqu'à une mamelle. Celle-ci gonfle dans sa bouche et le retient pendant des semaines.|!Marsupialia
+Pattes arrière en colonne|Pattes en colonne|Pattes arrière droites et massives, à doigts courts et sans palmure. Les pattes avant sont plus aplaties et couvertes de grosses écailles.|!Testudinidae
+antérieures en longues palettes|Palette natatoire|Les os des doigts sont très allongés et pris dans une même enveloppe. La tortue bat des pattes avant comme un oiseau bat des ailes.|!Tortue marine
+[Cc]inquante dents|Cinquante dents|C'est beaucoup pour un mammifère terrestre : nous en avons trente-deux. Cinq incisives en haut de chaque côté y contribuent.|!Didelphidae
+gros orteil opposable|Gros orteil opposable|Il se place face aux autres orteils, comme un pouce. Le pied peut ainsi saisir une branche.|!Hallux
+Articulation particulière de la cheville|Cheville des australidelphes|Deux os de la cheville, l'astragale et le calcanéus, se touchent par une surface continue. Il faut un squelette pour le voir.|!Australidelphia
+répétition inversée|Répétition inversée|L'ADN du chloroplaste contient d'habitude deux copies d'un long passage, placées en sens opposés. Ici, une copie a disparu.|!ADN chloroplastique
+^Aile portée par un seul doigt|Aile de ptérosaure|Une membrane de peau va du corps jusqu'au bout du quatrième doigt, démesuré. Les trois premiers doigts restent libres et griffus.|!Patagium
+Deux grandes incisives en bas|Diprotodontie|Deux longues incisives pointent vers l'avant à la mâchoire du bas. Elles servent à couper les plantes.|!Diprotodontia
+orteils soudés|Syndactylie|Deux orteils sont pris dans la même peau. Seules leurs griffes restent séparées, et servent de peigne pour la fourrure.|!Syndactyle
+petites incisives en bas|Polyprotodontie|Plusieurs petites incisives en bas, sans grande paire dominante. Beaucoup de marsupiaux qui mangent des animaux ont ce type de dents.|!Dasyuromorphia
+orteils séparés|Orteils séparés|Chaque orteil est libre. Chez les kangourous, au contraire, le deuxième et le troisième sont réunis dans la même peau.|!Dasyuromorphia
+entre les vertèbres lombaires|Articulations xénarthres|Les vertèbres du bas du dos s'emboîtent par des surfaces en plus des surfaces habituelles. La colonne y est plus raide, ce qui aiderait à creuser.|!en:Xenarthra
+^Pas de pattes ; pas de paupières|Œil de serpent|Une écaille transparente, issue de paupières soudées, recouvre l'œil et le protège. Elle part avec le reste de la peau à chaque mue.|!en:Brille
+mâchoires très mobiles|Mâchoires de serpent|Les deux moitiés de la mâchoire du bas ne sont pas soudées au menton. Le serpent peut avaler une proie plus large que sa tête.|!en:Snake skeleton
+^Cou allongé ;|Cou des saurischiens|Les vertèbres du cou s'allongent. Chez les sauropodes, ce trait est poussé à l'extrême.|!Saurischia
+griffe au pouce|Griffe du pouce|Le premier doigt de la main porte la plus grande griffe. Les sauropodes la gardent, alors qu'ils marchent à quatre pattes.|!Saurischia
+s'enroulent autour de leurs œufs|Couvaison des pythons|La mère entoure sa ponte de ses anneaux et la protège. Au moins une espèce la réchauffe en contractant ses muscles.|!Pythonidae
+en forme de feuille|Dents en feuille|Dent aplatie, élargie au milieu et bordée de grosses pointes. On l'associe à un régime de plantes.|!Sauropodomorpha
+^Membres avant en palettes ; pas de membres arrière|Membres des siréniens|Les bras sont devenus des palettes et les pattes arrière ont disparu. La queue aplatie propulse l'animal de haut en bas.|!Sirenia (mammifère)
+petits tubes accolés|Dents en tubes|Chaque dent est un faisceau de fines colonnes de dentine, chacune avec son canal. Du cément l'entoure à la place de l'émail.|!Oryctérope du Cap
+^Aile de peau tendue|Aile de chauve-souris|Quatre doigts très longs servent de baleines de parapluie à une fine membrane de peau. Le pouce reste court et libre.|!Patagium
+Une seule paire d'incisives|Incisives de rongeur|Elles poussent toute la vie. L'avant est plus dur que l'arrière : en s'usant, la dent s'affûte toute seule.|!Rodentia
+[Cc]rochets à venin fixes|Crochets fixes|Le crochet, creux ou creusé d'un sillon, reste dressé en permanence. Il est donc court : sinon la gueule ne fermerait pas.|!Elapidae
+[Yy]eux énormes : chacun|Yeux de tarsier|Ces yeux aident à chasser la nuit. Ils bougent très peu dans leur orbite : l'animal tourne la tête.|!Tarsiidae
+[Uu]n seul doigt par patte|Doigt unique|Le cheval marche sur l'ongle de son troisième doigt : c'est le sabot. Les autres doigts ont presque disparu.|!Equidae
+Marche sur toute la plante|Plantigrade|Le talon touche le sol, comme chez nous. Le chien, lui, marche sur ses doigts.|!Plantigrade
+^Dos en pente|Dos en pente|Les pattes avant, plus longues, relèvent les épaules. La silhouette descend jusqu'à la queue.|!Hyaenidae
+^Couronne de cils à l'avant|Couronne ciliée (corona)|Des cils battent les uns après les autres, ce qui donne l'illusion d'une roue qui tourne. Le courant amène la nourriture à la bouche.|!Rotifera
+portées dans des cônes|Cône femelle|Ensemble d'écailles serrées autour d'un axe. Les graines sont posées sur les écailles, sans être enfermées dans un fruit.|!Cône (botanique)
+à une seule nervure|Aiguilles et écailles|Feuilles étroites, parcourues par une seule nervure. Leur petite surface limite les pertes d'eau.|!Pinophyta
+Dents de corne|Dents cornées|Pointes de kératine, la matière de nos ongles. Elles n'ont ni émail ni dentine, contrairement à de vraies dents.|!Cyclostomata
+branchies en poches|Poches branchiales|Chaque branchie est logée dans une petite poche. L'eau y circule et y laisse son oxygène.|!Cyclostomata
+Poumons en feuillets|Poumons en feuillets|Cavité du ventre où de fines lames sont empilées comme les pages d'un livre. L'air passe entre les pages, le sang dans les pages.|!en:Book lung
+pliées en V ;|Folioles en V|Chaque foliole est pliée vers le haut, comme une gouttière qui retient l'eau. Chez le cocotier, le pli est tourné vers le bas.|!Phoenix (plante)
+de la base changées en épines|Folioles épineuses|Les folioles les plus basses de la feuille sont devenues de longues épines dures.|!Phoenix (plante)
+sur des pieds différents, odeur|Plante dioïque|Chaque pied porte un seul sexe. Chez le houblon, ce sont les fleurs femelles qui servent à la bière.|!Dioïque
+lamelles adhésives|Doigts adhésifs|Sous les doigts, des lamelles portent des poils microscopiques, près de 500 000 par pied chez une espèce étudiée. Ils collent aux surfaces lisses sans aucune colle.|!Gekkota
+pas de paupières mobiles chez la plupart|Lunette du gecko|Chez la plupart des geckos, une membrane transparente recouvre l'œil. L'animal ne peut pas cligner : il se nettoie avec la langue. Le gecko léopard, lui, a des paupières.|!Gekkota
+une seule loge|Loge d'anthère|L'anthère est le sac à pollen de l'étamine. Elle a d'habitude deux moitiés, les loges ; ici, il n'y en a qu'une.|!Anthère
+Calice coupé droit|Calice tronqué|Le calice, à la base du fruit, a un bord droit. De petites pointes peuvent sortir juste en dessous.|!Calice (botanique)
+fentes en long|Ouverture de l'anthère|L'anthère libère son pollen par une fente sur toute sa longueur. Chez beaucoup de morelles, c'est par un petit trou au sommet.|!en:Dehiscence (botany)
+fruit piquant|Capsaïcine|Molécule qui déclenche une sensation de brûlure chez les mammifères. Le poivron n'en contient presque pas.|!Capsaïcine
+en cône jaune|Cône d'anthères|Les étamines se serrent autour du pistil. Chez certaines espèces, un bourdon doit les faire vibrer pour obtenir le pollen.|!Pollinisation vibratile
+^Mâchoires soudées en bec|Bec du poisson-ballon|Chez le poisson-ballon, les dents de l'adulte forment un bec tranchant. Seules quatre dents se renouvellent, en bandes empilées qui construisent ce bec.|!Tetraodontiformes
+Vésicule gonflable sur la tête|Ptilinum|Le jeune adulte gonfle cette poche avec son sang pour faire sauter le bout de la pupe. Elle se rétracte ensuite et laisse une cicatrice.|!Ptilinum
+Capture des proies avec la langue|Capture par la langue|La langue collante attrape la proie et la ramène. Le caméléon pousse ce geste à l'extrême, avec une langue projetée très loin.|!Iguania
+griffes au lieu d'ongles|Griffes de ouistiti|Les ouistitis s'accrochent aux troncs avec des griffes, comme les écureuils. Seul le gros orteil garde un ongle plat.|!Callitrichinae
+le palatin et le ptérygoïde|Palais mobile|Deux os du plafond de la bouche glissent l'un contre l'autre. Chez l'autruche et ses proches, ils sont unis par une suture.|!Neognathae
+Ni canines ni prémolaires|Dents de souris|Derrière les incisives vient un long espace vide, le diastème, puis les molaires.|!Muridae
+^Groin en disque|Groin|Disque de cartilage au bout du museau, soutenu par un petit os. Il sert à fouiller le sol.|!Groin
+canines supérieures recourbées|Défenses de sanglier|Les canines du haut poussent vers l'extérieur et se recourbent. Elles frottent contre celles du bas et les aiguisent.|!Suidae
+cornes de kératine|Corne de rhinocéros|Un bloc de fibres de kératine serrées, sans os à l'intérieur. Elle repose sur une zone rugueuse de l'os du nez.|!Rhinocerotidae
+trois rangées de bosses|Molaires de muriné|Les bosses, ou cuspides, forment trois rangées dans la longueur de la dent. La première molaire du haut en porte au moins huit chez la souris, et six chez le hamster.|!Murinae
+Pas de callosités|Callosités fessières|Coussinets de peau dure sur lesquels s'assoient les singes de l'Ancien Monde.|!Callosité
+quatre doigts à l'arrière|Pied de canidé|Le chien marche sur ses doigts, talon levé. Il a le plus souvent cinq doigts à l'avant et quatre à l'arrière.|!Digitigrade
+Glandes odorantes près de l'anus|Glande à civette|Elle produit une pâte à l'odeur forte, qui marque le territoire. Les parfumeurs l'ont longtemps utilisée.|!en:Civet (perfumery)
+pattes courtes ; glandes odorantes|Glandes anales|Deux glandes proches de l'anus produisent une odeur forte. Elle marque le territoire et sert à la défense.|!Glande anale
+Pas de nageoire sur le dos|Dos sans nageoire|Le béluga et le narval vivent parmi les glaces. L'absence d'aileron pourrait les aider à nager sous la banquise.|!Monodontidae
+dent sur le bec|Dent tomiale|Pointe sur le bord du bec, soutenue par l'os. Le faucon s'en sert pour briser le cou de sa proie.|!en:Beak
+crochets à venin repliables|Crochets repliables|L'os qui porte le crochet pivote : le crochet se couche contre le palais, puis se dresse quand la gueule s'ouvre. Il peut donc être très long.|!Viperidae
+Bouche sans dents|Dents pharyngiennes|Les mâchoires n'ont aucune dent. Celles du fond de la gorge broient la nourriture contre un coussinet corné, à la base du crâne.|!Dent pharyngienne
+enroulées en crosse|Crosse|La jeune feuille est enroulée en spirale et se déroule en grandissant. La pointe fragile reste protégée au centre.|!Fronde (botanique)
+Feuilles en éventail|Feuille de ginkgo|Le limbe s'élargit en éventail, souvent fendu en deux lobes. C'est le sens de « biloba ».|!Ginkgo biloba
+Antennes terminées en lamelles|Antennes lamellées|Les derniers articles s'aplatissent en feuillets que l'insecte ouvre et ferme. Cette grande surface capte mieux les odeurs.|!Scarabaeoidea
+^Chlorophylles a et b|Chlorophylles a et b, amidon dans le chloroplaste|Les algues vertes et les plantes captent la lumière avec deux chlorophylles, a et b. Elles mettent leurs sucres en réserve sous forme d'amidon, à l'intérieur même du chloroplaste.|!Viridiplantae
+^Cils sur la cellule|Cils et deux types de noyaux|La cellule porte des cils, de courts prolongements qui battent. Elle a un grand noyau, qui assure la vie courante, et un ou plusieurs petits noyaux, qui servent à la reproduction sexuée.|!Ciliophora
+fucoxanthine|Fucoxanthine|Pigment brun qui aide à capter la lumière. Il masque le vert de la chlorophylle et donne leur couleur aux algues brunes.|!Fucoxanthine
+phialides|Phialides|Petites cellules en forme de bouteille. Elles produisent des spores asexuées l'une après l'autre, ce qui forme de longues chaînes.|!Phialide
+^Yeux au bout de tentacules|Tentacules rétractiles|Les escargots et limaces terrestres ont deux paires de tentacules qui rentrent dans la tête. Les yeux sont au bout de la paire du haut.|!Stylommatophora
+plaques broyeuses|Plaques dentaires|Au lieu de dents séparées, ces poissons ont de larges plaques dures qui écrasent la nourriture.|!Dipneuste
+nageoire adipeuse|Nageoire adipeuse|Petite nageoire molle, sans rayons, placée sur le dos entre la nageoire dorsale et la queue.|!Nageoire adipeuse
+poils vésiculeux|Poils vésiculeux|Poils gonflés comme de petites ampoules. Ils donnent aux jeunes feuilles un aspect poudré, comme saupoudré de farine.|!Chenopodium
+^Œufs pondus dans une coque, l'oothèque|Oothèque|Étui qui enveloppe un groupe d'œufs. On le trouve chez les mantes et les blattes.|!en:Ootheca
+^Souvent des feuilles à trois folioles et des tiges|Feuille à trois folioles et tige volubile|Chaque feuille est divisée en trois petites feuilles, les folioles. La tige volubile grimpe en s'enroulant autour d'un support, sans vrille.|!Haricot
+corbeille à pollen|Corbeille à pollen|Partie lisse et creuse de la patte arrière, bordée de poils raides. L'abeille y tasse une boule de pollen pour la rapporter au nid.|!Corbeille à pollen
+^Queue très réduite ; poche|Poche ouverte vers l'arrière|La poche où grandit le petit s'ouvre vers l'arrière du corps de la mère. Chez le wombat, qui creuse, la terre n'y entre pas.|!en:Pouch (marsupial)
+^Museau long et pointu, dents pointues|Cæcum|Poche en cul-de-sac au début du gros intestin. Hérissons, taupes et musaraignes n'en ont pas.|!Cæcum
+poignet en demi-lune|Os semi-lunaire du poignet|Os du poignet en forme de demi-lune. Il laisse la main pivoter sur le côté et se replier contre l'avant-bras, comme l'aile d'un oiseau.|!Maniraptora
+^Bosse de graisse|Bosse|Réserve de graisse placée sur le dos : une chez le dromadaire, deux chez le chameau de Bactriane. Elle ne contient pas d'eau.|!Camelus
+^Camélidés sans bosse|Camélidés sans bosse|Les camélidés sont la famille des chameaux. Les espèces d'Amérique du Sud, lama, alpaga, guanaco et vigogne, n'ont pas de bosse.|!Lama (genre)
+^Bras extrêmement longs|Brachiation|Déplacement de branche en branche, suspendu par les bras. Les gibbons ont des bras bien plus longs que les jambes.|!Brachiation
+^Pelage roux ; disques|Disques de peau des joues|Bourrelets de graisse et de peau qui encadrent la face des grands mâles orangs-outans.|!Orang-outan
+ergot sur la patte|Ergot|Pointe dure qui pousse à l'arrière de la patte, surtout chez les mâles. Elle sert au combat.|!Ergot (oiseau)
+permet de rugir|Rugissement|Cri très grave et puissant. Lion, tigre, jaguar et léopard rugissent. Chez eux, l'os hyoïde, qui soutient le larynx, est relié au crâne par un ligament élastique.|!Rugissement
+^Lait de jabot|Lait de jabot|Bouillie nourrissante produite par le jabot, une poche de l'œsophage. Les deux parents la donnent aux petits.|!Lait de jabot
+^Cellules, ADN et code|Homologies universelles|Tous les êtres vivants sont faits de cellules et lisent leur ADN avec le même code génétique, à quelques variantes près. L'explication la plus simple est un ancêtre commun.|!Dernier ancêtre commun universel
+qui digèrent la nourriture au-dehors|Nutrition des champignons|Les hyphes sont des filaments ramifiés. Ils libèrent des enzymes qui digèrent la nourriture à l'extérieur, puis absorbent le résultat.|!Hyphe
+^Abdomen réduit ou replié|Abdomen des crabes et des pagures|Chez les vrais crabes, l'abdomen est court et replié sous le corps. Chez beaucoup de pagures, il est mou ou réduit, et abrité dans une coquille.|!Anomura
+^Cheville qui plie|Cheville en charnière|Chez les dinosaures et les ptérosaures, la cheville plie dans un seul plan, ce qui garde les pattes presque verticales. Les crocodiles ont une autre cheville, qui permet aussi une posture écartée.|!Ornithodira
+^Long cou ; mâle|Plumage des oies et des cygnes|Mâle et femelle portent le même plumage. Dans la sous-famille du colvert, il diffère en général entre les sexes.|!Anserinae
+^Bec crochu et serres|Bec et serres de rapace|Les serres pointues saisissent la proie ; le bec crochu la déchire.|!Rapace
+^Des poils et pas de carapace|Poils des pilosiens|Pilosa veut dire « poilu ». Les paresseux ont de longs poils rêches et des dents toutes semblables ; les fourmiliers n'ont pas de dents du tout.|!Pilosa
+^Canines en défenses|Canines des cochons et des pécaris|Celles du haut deviennent des défenses : tournées vers le côté ou le haut chez les cochons, vers le bas chez les pécaris.|!Suina
+^Cornes épaisses à la base|Cornes du buffle d'eau|Elles sont striées et leur coupe forme un triangle. Leurs bases sont écartées sur le front, alors qu'elles se touchent presque chez le buffle d'Afrique.|!Buffle d'Asie
+^Longue queue touffue, museau|Allure de renard|Crâne aplati, museau pointu, oreilles dressées et longue queue touffue. Les renards sont plus petits que la plupart des autres canidés.|!Vulpes
+^Petits, très allongés|Corps en tube|Petite tête aplatie, long cou souple et pattes courtes : la belette se glisse dans les terriers de ses proies.|!Mustela
+alves du pénis|Valves du pénis|Pièces dures des organes génitaux du mâle. Chez les apidés, le pont qui les relie sur le dessus est soudé et se prolonge vers l'arrière (Porto et Almeida, 2026).|!en:Aedeagus
+Groin|Groin|Bout du museau aplati en disque, sans poils, tourné vers l'avant. Des muscles spéciaux le font bouger, et l'animal s'en sert pour fouir.|!Groin
+corps de Woronin|Corps de Woronin|Petits grains denses placés près des pores des cloisons. Quand un filament est blessé, ils bouchent le pore et évitent que la cellule se vide.|!en:Woronin body
+cône transparent fait de quatre|Cône à quatre cellules|Petit bloc transparent placé sous la lentille de chaque facette. Il guide la lumière vers les cellules sensibles.|!en:Ommatidium
+coussinets d'accrochage|Coussinets des pattes|Pelotes souples sous les articles du pied (les tarses). Elles permettent de marcher sur des surfaces lisses.|!en:Arthropod leg
+^Ailes avant durcies|Ailes avant durcies|Les ailes de devant sont plus épaisses que celles de derrière et les protègent au repos. Chez le criquet et la blatte, on les appelle des tegmina.|!en:Tegmen
+Blattabacterium|Blattabacterium|Bactéries qui recyclent les déchets azotés de l'insecte et lui fabriquent des acides aminés. La mère les transmet par ses œufs.|!en:Blattabacterium
+Tubes excréteurs accolés|Tubes de Malpighi accolés|Ces tubes filtrent les déchets, comme nos reins. Leur extrémité est plaquée contre la fin de l'intestin et reprend l'eau : l'insecte supporte mieux la sécheresse.|!en:Malpighian tubule system
+antennes très courtes|Antennes des larves|Une chenille ou un asticot a des antennes minuscules, à un ou deux articles. L'adulte, lui, peut en avoir de longues.|!en:Panorpida
+lever et abaisser dans leur orbite|Yeux qui montent et descendent|Des muscles font saillir l'œil ou le rentrent dans la tête. La grenouille s'en sert même pour pousser sa proie dans la gorge.|!en:Batrachia
+artère carotide droite|Carotide droite|Les carotides amènent le sang à la tête. Dans un corps aussi étroit que celui d'un serpent, une seule suffit ici.|!en:Colubroides
+Dents de remplacement qui poussent en arrière|Remplacement des dents|Chez beaucoup de lézards, la nouvelle dent pousse à la base de l'ancienne. Ici, elle se forme derrière elle, puis avance.|!en:Anguimorpha
+prolongée en arrière de son articulation|Processus rétroarticulaire|Pointe d'os derrière l'articulation de la mâchoire. Des muscles s'y attachent et aident à ouvrir le bec.|!en:Galloanserae
+couche crayeuse|Couche crayeuse des œufs|Fine couche blanche déposée sur la coquille. Chez les grèbes et les flamants, elle est faite de phosphate de calcium.|!en:Mirandornithes
+c-Myc|Insertion dans c-Myc|Trois lettres d'ADN ont été ajoutées dans un gène, ce qui ajoute un acide aminé à la protéine. Un tel ajout au même endroit a peu de chances de se produire deux fois.|!Myc
+Jeunes au plumage tacheté|Plumage des jeunes|Un jeune rouge-gorge est brun et moucheté, sans rouge. Il prend la couleur des adultes à sa première mue.|!Rougegorge familier
+percent tard|Dents tardives|Chez la plupart des mammifères, les dents définitives sont en place avant l'âge adulte. Chez l'éléphant ou le tenrec, il en perce encore longtemps après.|!Afrotheria
+interpariétal|Os interpariétal|Os impair situé au sommet du crâne, vers l'arrière, entre les deux pariétaux.|!en:Interparietal bone
+métacarpiens latéraux, il ne reste|Métacarpiens latéraux|Les métacarpiens sont les os de la paume. Un cerf marche sur les doigts 3 et 4 : les os des doigts 2 et 5 ont presque disparu, et chaque sous-famille en a gardé un bout différent.|!Métacarpe
+Ronronnent|Ronronnement|Vibration grave et continue, produite en inspirant et en expirant. L'os hyoïde de ces chats est entièrement durci, alors que celui du lion a une partie souple.|!Ronronnement
+Anus au fond d'une poche|Poche anale|Repli de peau autour de l'anus. L'animal le frotte sur le sol ou les pierres pour marquer son territoire.|!en:Mongoose
+plafond du conduit de l'oreille|Fosse suprameatale|Creux dans l'os du crâne, juste au-dessus de l'entrée du conduit auditif. On ne le voit que sur un crâne.|!en:Arctoidea
+morceau manque dans deux protéines|Délétion|Perte d'un bout d'ADN. La même perte, au même endroit, a peu de chances d'arriver deux fois : c'est un bon indice de parenté.|!Délétion
+prion|Protéine du prion|Protéine normale du cerveau. Mal repliée, elle peut provoquer des maladies comme celle de la vache folle.|!Prion (protéine)
+Muscle de la mâchoire avancé|Masséter des rats et des souris|Le masséter ferme la mâchoire et la tire vers l'avant. Attaché plus loin sur le museau, il ronge et mâche avec plus de force.|!Masséter
+Sinus frontaux|Sinus frontaux|Cavités reliées au nez, au-dessus des yeux. Ce sont elles qui font mal lors d'une sinusite. L'orang-outan et le gibbon n'en ont pas.|!en:Frontal sinus
+Complexe apical|Complexe apical|Petit cône et poches de sécrétion à l'avant de la cellule. Plasmodium s'en sert pour entrer dans un globule rouge ; ses cousins libres, pour aspirer le contenu de leur proie.|!en:Apicomplexa
+phytomélane|Phytomélane|Pigment noir et cassant qui recouvre la graine. On le voit sur les graines d'oignon ou d'ail.|!en:Asparagales
+non soudées à l'avant|Mandibules libres|Les deux moitiés de la mâchoire du bas s'écartent l'une de l'autre : le serpent avale des proies plus larges que sa tête.|!Serpentes
+Glande répulsive|Glande répulsive|Glande de défense : elle libère un liquide qui repousse les prédateurs.|!Phasmatodea
+Lèvre supérieure devenue immobile|Labre|Plaque qui ferme la bouche des insectes vers le haut et l'avant. Chez la plupart, des muscles la font bouger.|!en:Insect mouthparts
+gamètes produits par méiose|Méiose|Division qui donne des cellules à un seul jeu de chromosomes : les gamètes. La fécondation rétablit ensuite les deux jeux.|Méiose
+acrosome des spermatozoïdes|Acrosome|Petite poche à l'avant du spermatozoïde. Ses enzymes l'aident à traverser l'enveloppe de l'ovule.|Acrosome
+différenciation cellulaire poussée|Différenciation cellulaire|Les cellules se spécialisent : certaines transmettent des messages, d'autres captent des signaux, d'autres se contractent.|Différenciation cellulaire
+cnidocytes|Cnidocyte|Cellule urticante. Au contact, elle projette un filament qui peut injecter du venin. C'est elle qui pique chez la méduse.|Cnidocyte
+synapses toutes unidirectionnelles|Synapse unidirectionnelle|Point de contact entre deux cellules nerveuses où le message ne passe que dans un sens.|Synapse
+gènes Hox organisés|Gènes Hox|Gènes qui donnent leur identité aux régions du corps, de l'avant vers l'arrière. Ici, ils sont rangés côte à côte sur le chromosome.|Gène Hox
+cavité palléale|Cavité palléale|Espace situé entre le manteau et le corps du mollusque. Il abrite en général les branchies.|Cavité palléale
+cténidies|Cténidie|Branchie de mollusque, formée de lamelles alignées comme les dents d'un peigne.|Cténidie
+régulation nerveuse du cœur|Régulation nerveuse du cœur|Des nerfs accélèrent ou ralentissent le cœur selon les besoins du corps.|Système nerveux autonome
+musculature extrinsèque de l'œil|Muscles extrinsèques de l'œil|Muscles attachés à l'extérieur du globe oculaire : ils font bouger l'œil.|Muscles oculomoteurs
+rate et pancréas individualisés|Rate et pancréas|Deux organes bien séparés du tube digestif. La rate filtre le sang ; le pancréas produit des enzymes digestives et de l'insuline.|Pancréas
+épines creuses sur la nageoire dorsale|Épines creuses|Les rayons de la nageoire dorsale sont creux. Le nom du groupe le dit : cœlacanthe signifie « épine creuse ».|Cœlacanthe
+atlas, première vertèbre|Atlas|Première vertèbre du cou, en forme d'anneau. Elle porte le crâne et permet le mouvement du « oui ».|Atlas (anatomie)
+trois osselets|Osselets de l'oreille|Marteau, enclume et étrier. Ils transmettent les vibrations du tympan à l'oreille interne.|Osselets
+corps calleux|Corps calleux|Large faisceau de fibres nerveuses qui relie les deux moitiés du cerveau.|Corps calleux
