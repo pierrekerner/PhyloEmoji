@@ -1,0 +1,57 @@
+Prunus armeniaca|Prunus avium
+Prunus dulcis|Prunus avium
+Volvox globator|Volvox carteri
+Pediculus humanus|Pediculus humanus capitis
+Vipera aspis|Vipera latastei
+Sulfolobus solfataricus|Saccharolobus solfataricus
+Pagurus bernhardus|Pagurus pubescens
+Pecari tajacu|Dicotyles tajacu
+Lynx lynx|Lynx pardinus
+Morchella esculenta|Morchella americana
+Dianthus caryophyllus|Dianthus hyssopifolius
+Selaginella spp.|Selaginella kraussiana
+Chiton spp.|Polyplacophora
+Actinomma spp.|Actinomma trinacria
+Helicobacter pylori|Helicobacter
+Euphausia superba|Euphausia pacifica
+Hippocampus hippocampus|Hippocampus
+Adansonia digitata|Adansonia grandidieri
+Manis javanica|Manis culionensis
+Brachionus spp.|Brachionus plicatilis
+Sphagnum spp.|Sphagnum fallax
+Aspergillus niger|Aspergillus nidulans
+Drosophila melanogaster|Drosophila melanogaster
+Ctenocephalides felis|Ctenocephalides canis
+Piper nigrum|Piper
+Glycine max|Glycine
+Streptococcus pyogenes|Streptococcus
+Ceratium spp.|Ceratium hirundinella
+Tilia europaea|Tilia tomentosa
+Chinchilla lanigera|Chinchilla chinchilla
+Limnephilus rhombicus|Limnephilus lunatus
+Equisetum arvense|Equisetum arvense × fluviatile
+Taenia solium|Taenia saginata
+Iris germanica|Iris pseudacorus
+Pistacia vera|Pistacia lentiscus
+Luscinia megarhynchos|Luscinia svecica
+Methanobacterium spp.|Methanobacterium formicicum
+Antedon mediterranea|Antedon bifida
+Bugula neritina|Bugula flabellata
+Pteropus vampyrus|Pteropus poliocephalus
+Cladonia rangiferina|Cladonia
+Rupicapra rupicapra|Rupicapra pyrenaica
+Acipenser sturio|Acipenser oxyrhynchus
+Balanus balanoides|Balanus
+Cacatua galerita|Cacatua sulphurea
+Lingula spp.|Lingula
+Bos grunniens|Bos etruscus
+Papio hamadryas|Papio cynocephalus
+Vicugna pacos|Lama pacos
+Tapirus terrestris|Tapirus pinchaque
+Dugong dugon|Metaxytherium
+Cantharellus cibarius|Cantharellus californicus
+Ophiura ophiura|Ophiura albida
+Mycobacterium tuberculosis|Mycolicibacterium smegmatis
+Mustela putorius furo|Mustela putorius
+Paramecium caudatum|Paramecium tetraurelia
+Phoenix dactylifera var. medjool|Phoenix dactylifera
