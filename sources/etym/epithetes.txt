@@ -1,0 +1,366 @@
+acephala|a céphalo|sans tête
+aculeatus|=|muni d'aiguillons
+aestivum|aestivus|d'été
+afer|afro|africain
+africana|@|d'Afrique
+africanus|@|d'Afrique
+alba|albus|blanc
+altithorax|altus thorax|thorax haut
+americana|@|d'Amérique
+americanus|@|d'Amérique
+amphibius|amphi bio|qui a deux vies, sur terre et dans l'eau
+amygdalus|amygdal|amande
+ananassa|?ananas|ananas
+anatinus|anas|de canard
+angustifolia|angustus folium|à feuilles étroites
+annuum|annuus|annuel
+annuus|=|annuel
+anthracis|anthrac|du charbon, la maladie aux croûtes noires
+aphroditois|aphrodite|comme Aphrodite
+araneus|aranea|araignée
+ararauna|?ararauna|grand perroquet sombre, en tupi
+arborea|arboreus|des arbres
+arctos|arcto|ours
+aries|=|bélier
+armeniaca|@|d'Arménie
+arvense|arvum|des champs
+asinus|=|âne
+aspersum|asperg|tacheté, comme aspergé
+aspis|aspis|aspic
+atthis|?atthis|Atthis, un beau jeune Indien de la mythologie
+aureus|=|doré
+auricularia|auricula|de l'oreille
+aurita|auritus|à oreilles
+australis|=|du sud
+avellana|avellana|d'Avella, ville d'Italie connue pour ses noisettes
+avium|avis|des oiseaux
+bactrianus|@|de Bactriane, en Asie centrale
+balanoides|balane oïde|en forme de gland
+batatas|?batata|mot taïno
+bernhardus|?bernard|du français « bernard-l'ermite »
+bichir|?bichir|mot arabe
+bicolor|=|de deux couleurs
+biloba|bi lobe|à deux lobes
+birostris|bi rostre|à deux becs
+bisporus|bi spore|à deux spores
+bruennichi|?brunnich|d'après Morten Brünnich
+bubalis|bubal|buffle
+bulloides|bulla oïde|en forme de bulle
+caballus|=|cheval
+cacao|?cacao|mot nahuatl
+caeruleus|=|bleu
+calva|calvus|chauve
+camelopardalis|camelus pardalis|chameau-panthère
+campestris|campester|des plaines, des champs
+candidum|candidus|blanc éclatant
+canorus|=|mélodieux
+carbo|=|charbon
+carcharias|carcharo|aux dents pointues : nom grec d'un requin
+carica|@|de Carie, en Asie Mineure
+carota|=|carotte
+carpio|?carpio|carpe
+caryophyllus|caryophyllon|clou de girofle
+catta|chatte|chatte
+catus|catus|chat
+caudatum|cauda|à queue
+cepa|=|oignon
+cereale|cereales|de Cérès, déesse des moissons
+cerevisiae|cerevisia|de la bière
+cervus|cervus|cerf
+chalumnae|@|de la Chalumna, un fleuve d'Afrique du Sud
+chinensis|@|de Chine
+chrysaetos|chryso aetos|aigle d'or
+chrysogenum|chryso géno|qui produit de l'or, de la couleur jaune
+cibarius|=|bon à manger
+cinerea|cinereus|cendré
+cinereus|=|cendré
+cingulata|cingulum|à ceinture
+civetta|?civette|civette
+clavatum|clavi|en massue
+coli|colum|du côlon
+colubris|?colibri|colibri, en espagnol ; origine plus lointaine obscure
+commune|communis|commun
+communis|=|commun
+comosus|=|chevelu
+coriacea|corium|de cuir
+corymbosum|corymbus|en grappes
+crassa|crassus|épais
+crispum|crispus|frisé
+crispus|=|frisé
+cristatus|=|à crête
+cucullatus|cucullus|à capuchon
+culinaris|culina|de cuisine
+cuniculus|=|lapin, galerie souterraine
+dactylifera|dactyle fère|porteur de dattes, « doigts »
+dama|=|daim
+decemlineata|decem linea|à dix lignes
+deliciosa|deliciosus|délicieux
+delphis|delphin|dauphin
+dendriticum|dendro|de l'arbre, ramifié
+diadematus|diadème|à diadème
+digitata|digitus|à doigts
+discoideum|disque oïde|en forme de disque
+domestica|domesticus|de la maison
+domesticus|=|de la maison
+dorotocephala|dorato céphalo|tête en lance
+dromedarius|dromas|coureur
+dugon|?dugong|dugong
+dujardini|?dujardin|d'après Félix Dujardin
+ecaudatus|ex cauda|sans queue
+edulis|=|comestible
+elaphus|élaph|cerf
+elegans|=|élégant
+enterica|entéro|de l'intestin
+equina|equus|de cheval
+erminea|?hermine|hermine
+esculenta|esculentus|bon à manger
+europaea|@|d'Europe
+europaeus|@|d'Europe
+exulans|exsul|exilé
+fabae|faba|de la fève
+faber|=|artisan, forgeron
+falciparum|falx pario|qui engendre des faux
+familiaris|=|de la famille
+felis|felis|du chat
+fiber|=|castor
+flavipes|flavus pes|pattes jaunes
+flexa|flexa|courbé
+fluviatilis|=|de rivière
+forsteri|?forster|d'après William Forster
+forsteri@Aptenodytes|?forsterjr|d'après Johann Reinhold Forster et son fils Georg, compagnons de Cook
+fragilis|=|fragile
+frugilegus|frux lego|qui ramasse des grains
+fulvus|=|fauve
+furo|?furo|furet
+galerita|galerus|coiffé d'un bonnet, huppé
+gallopavo|gallus pavo|coq-paon
+gambiae|@|de Gambie
+gangeticus|@|du Gange
+geniculata|geniculum|à petits genoux, coudé
+germanica|@|d'Allemagne
+giganteum|gigas|géant
+gigas|gigas|géant
+gladius|=|glaive
+glama|?glama|lama
+glanis|=|silure
+globator|globus|qui forme une boule
+glutinosa|gluten|gluant
+glutinosus|gluten|gluant
+graminis|gramen|de l'herbe
+grunniens|grunnio|qui grogne
+hamadryas|hamadryade|Hamadryade, nymphe des arbres
+hannah|?hannah|origine discutée
+harrisii|?harris|d'après George Harris
+hircus|=|bouc
+hirsutum|hirsutus|hérissé, poilu
+horridus|=|hérissé, terrible
+hypogaea|hypo gé|sous la terre
+hystrix|=|porc-épic
+ichneumon|ichneumon|celui qui suit à la trace
+idaeus|@|du mont Ida
+imperator|=|empereur, général
+indica|@|de l'Inde
+intestinalis|intestinum|de l'intestin
+italica|@|d'Italie
+jacchus|iacchus|Iacchos, un nom de Bacchus
+javanica|@|de Java
+johnstoni|?johnston|d'après Harry Johnston
+jubatus|=|à crinière
+kaempferi|?kaempfer|d'après Engelbert Kaempfer
+komodoensis|@|de Komodo
+lagopus|lago pode|patte de lièvre
+lanatus|=|laineux
+lanceolatum|lanceola|en petite lance
+lar|=|Lare, dieu protecteur du foyer
+lectularius|lectulus|du lit
+leo|=|lion
+leucas|leuco|blanc
+limon|?limon|citron
+littorea|littor|du rivage
+livia|?livia|pigeon biset, sans doute « bleuâtre »
+lividus|=|bleuâtre
+longa|longi|long
+longiceps|longi ceps|longue tête
+lotor|lavo|laveur
+lucius|=|brochet
+lumbricoides|lumbric oïde|semblable à un ver de terre
+lupulus|lupus|petit loup
+lupus|=|loup
+lycopersicum|lyco persic|pêche de loup
+macrocephalus|macro céphalo|grande tête
+macromphalus|macro omphalo|grand nombril
+majalis|maius|de mai
+manatus|?manati|mamelle, dans une langue des Caraïbes
+mansoni|?manson|d'après Patrick Manson
+marinus|=|marin
+maritimus|=|maritime
+max|?max|haricot mungo, nom que Linné a donné au soja
+maximus|=|le plus grand
+mays|?mahiz|mot taïno
+medicinalis|=|médicinal
+mediterranea|@|de la Méditerranée
+megarhynchos|méga rhyncho|grand bec
+melanogaster|melano gastéro|ventre noir
+melanoleuca|melano leuco|noir et blanc
+melanosporum|melano spore|spores noires
+mellifera|mel fère|porteuse de miel
+melo|=|melon
+melongena|?melongena|aubergine
+menadoensis|@|de Manado, en Indonésie
+mexicanum|@|du Mexique
+migratoria|migro|migrateur
+miliaceum|milium|semblable au millet
+mississippiensis|@|du Mississippi
+mokarran|?mokarran|nom arabe de ce requin
+mongoliensis|@|de Mongolie
+monoceros|mono cère|une seule corne
+monodon|mono odon|une seule dent
+monstrosa|monstrosus|monstrueux
+morhua|?morhua|morue
+mori|morus|du mûrier
+morosus|=|morose, difficile
+mucedo|=|moisissure, mucus
+muralis|=|des murs
+muscaria|musc|des mouches
+muscipula|=|piège à souris
+musculus|=|petite souris
+mydas|?mydas|origine discutée : le roi Midas, ou le grec mydos, « humidité »
+namibiensis|@|de Namibie
+nattereri|?natterer|d'après Johann Natterer
+niger|=|noir
+niloticus|@|du Nil
+noctiluca|nox luceo|qui brille la nuit
+norvegicus|@|de Norvège
+novemcinctus|novem cingo|à neuf ceintures
+nucifera|nux fère|porteur de noix
+ocellaris|ocellus|à petits yeux, à ocelles
+officinale|officina|de l'officine, vendu en pharmacie
+officinalis|officina|de l'officine, vendu en pharmacie
+officinarum|officina|des officines, vendu en pharmacie
+oleracea|olus|de potager
+onocrotalus|onos crotale|pélican, « qui brait comme un âne »
+orbicularis|orbiculus|circulaire
+orca|=|orque
+orientalis|=|d'Orient
+orni|ornus|du frêne à fleurs
+osseus|=|osseux
+pachyptila|pachy ptilo|à plumes épaisses
+pacos|?paco|mot quechua
+pagurus|pagure|crabe
+pallidum|pallidus|pâle
+paniscus|pan2|petit Pan
+pardus|=|léopard
+pendula|pendulus|pendant
+pepo|=|grosse courge
+peregrinus|=|étranger, voyageur
+perennis|=|qui dure toute l'année, vivace
+perlatum|?perlatum|répandu
+persica|@|de Perse
+pictus|=|peint
+piperita|piper|poivré
+planifolia|planus folium|à feuilles plates
+platyrhynchos|platy rhyncho|bec plat
+plexippus|plesso hippo|dompteur de chevaux : Plexippe, héros grec
+polycephalum|poly céphalo|plusieurs têtes
+polylepis|poly lépido|nombreuses écailles
+polymorpha|poly morph|plusieurs formes
+polyphemus|polyphème|Polyphème, le cyclope
+pomatia|poma|à couvercle
+pompilius|pompil|nom grec d'un poisson qui escorte les navires
+primigenius|=|premier-né, originel
+proteus|protée|Protée, le dieu qui change de forme
+punctata|punctum|ponctué
+punctatus|punctum|ponctué
+purpurea|purpureus|pourpre
+putorius|puteo|qui pue
+pyogenes|pyo géno|qui produit du pus
+pyrifera|pirus fère|porteur de poires
+quagga|?quagga|mot khoïkhoï qui imite le cri
+quinoa|?quinoa|mot quechua
+rangiferina|?rangifer|du renne
+reinhardtii|?reinhardt|d'après Ludwig Reinhardt
+religiosa|religiosus|religieux
+rerio|?rerio|sans doute un nom local
+reticulata|rete|en réseau
+reticulatus|rete|en réseau
+revoluta|revolvo|enroulé vers l'arrière
+rex|rex|roi
+rhombicus|rhombe|en losange
+ricinus|=|tique
+robur|=|chêne rouvre, force
+rosa-sinensis|rosa ?chine|rose de Chine
+roseicollis|roseus collum|cou rose
+roseus|=|rose
+rosmarus|?rosmarus|morse, mot scandinave
+rubecula|ruber|petite rouge
+rubens|rubeo|rougissant
+rubrum|ruber|rouge
+rufa|rufus|roux
+rufus|=|roux
+rustica|rusticus|de la campagne
+saccharum|saccharo|sucre
+sacer|=|sacré
+salar|=|truite ou saumon
+salinarum|salinae|des salines
+sapiens|=|sage, qui sait
+sativa|sativus|cultivé, semé
+sativum|sativus|cultivé, semé
+sativus|=|cultivé, semé
+scolopendrium|scolopendre|semblable à la scolopendre
+scolymus|scolym|sorte de chardon
+scrofa|=|truie
+sculpturatus|sculptura|sculpté
+septempunctata|septem punctum|à sept points
+serval|?serval|sans doute du portugais cerval, « qui ressemble au cerf » ou « farouche »
+setosum|saeta|à soies
+simum|simum|au nez plat
+solfataricus|@|des solfatares, sources soufrées nommées d'après la Solfatare de Naples
+solium|?solium|origine discutée
+sphinx|sphinx|le Sphinx
+sturio|?sturio|esturgeon, mot d'origine germanique
+suricatta|?suricate|suricate
+sylvatica|silva|des forêts
+tabacum|?tabac|tabac, mot taïno
+tajacu|?tajacu|mot tupi
+tarandus|tarandrus|renne
+tarsier|?tarsier|tarsier, à cause de son long tarse
+taurinus|taurus|de taureau
+taurus|=|taureau
+temporaria|temporarius|temporaire
+terrestris|terra|de la terre
+thomsonii|?thomson|d'après Joseph Thomson
+thynnus|thon|thon
+tigris|=|tigre
+toco|?toco|toucan, d'un nom guarani
+tridactyla|tri dactyle|trois doigts
+troglodytes|troglodyte|qui habite les cavernes
+trutta|?trutta|truite
+tuberosum|tuberosus|à tubercules
+uncia|?once|once : du bas latin luncea, déformation de « lynx »
+unguiculatus|unguiculus|à petits ongles
+ursinus|ursus|d'ours
+vampyrus|?vampire|vampire
+variegatus|variego|de couleurs variées
+vera|verus|vrai
+vesiculosus|vesicula|à petites vessies
+vinifera|vinum fère|porteur de vin
+virginiana|@|de Virginie
+viridiglaucescens|viridis glauque|vert qui tire sur le bleu-vert
+viridis|=|vert
+viridissima|viridis|très vert
+vitulina|vitulus|de veau
+vulgare|vulgaris|commun
+vulgaris|=|commun
+gecko|?gecko|imite sans doute le cri de l'animal
+camelus|camelus|chameau : « l'oiseau-chameau »
+chamaeleon|chamai léon|lion à terre
+physalis|physa|vessie
+helix|hélix|spirale
+formicicum|formica|de l'acide formique, nommé d'après la fourmi
+syntrophicum|sun trophe|qui se nourrit avec d'autres
+clathrus|clathri|treillis
+novaezealandiae|@|de Nouvelle-Zélande
+forficatus|forfex|en forme de ciseaux
+cincta|cingo|ceinte, à ceinture
+tubulosa|tubul|en forme de tube
+lithographica|litho grapho|de la pierre lithographique

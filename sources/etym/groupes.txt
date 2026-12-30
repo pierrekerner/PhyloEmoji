@@ -1,0 +1,448 @@
+Tout le vivant|-|
+Eubactéries|eu bacter|vraies bactéries, « petits bâtons »
+Terrabactéries|terra bacter|bactéries de la terre
+Cyanobactéries|cyano bacter|bactéries bleues
+Firmicutes|firm cute|peau solide
+Gracilicutes|gracil cute|peau mince
+Spirochètes|spiro chaete|chevelure en spirale
+Protéobactéries|protée bacter|bactéries changeantes comme le dieu Protée
+Archées|arché|les anciennes
+Methanobacteriati|méthyl bacter|du genre Methanobacterium, « petit bâton du méthane »
+Thermoproteota|thermo protée|du genre Thermoproteus, « Protée de la chaleur »
+Eucaryotes|eu caryo|vrai noyau
+Amorphea|a morph|sans forme
+Amœbozoaires|amibe zoaire|êtres vivants changeants
+Opisthocontes|opistho conte|perche à l'arrière : le flagelle est placé derrière
+Eumycètes|eu mycète|vrais champignons
+Mucoromycètes|mucor mycète|champignons du genre Mucor, « moisissure »
+Dicaryomycètes|di caryo mycète|champignons à deux noyaux
+Basidiomycètes|baside mycète|champignons à petits socles, les basides
+Agaricomycètes|agaric mycète|champignons du genre Agaricus
+Agaricales|agaric|ordre du genre Agaricus
+Agaricacées|agaric|famille du genre Agaricus
+Ascomycètes|asco mycète|champignons à sacs, les asques
+Pézizomycotina|pezize mycète|champignons du genre Peziza
+Pézizales|pezize|ordre du genre Peziza
+Aspergillacées|asperg|famille du genre Aspergillus, « goupillon »
+Métazoaires|méta zoaire|animaux « d'après »
+Porifères|pori fère|porteurs de pores
+Eumétazoaires|eu méta zoaire|vrais métazoaires
+Cnidaires|cnid|les urticants
+Anthozoaires|antho zoaire|animaux-fleurs
+Médusozoaires|méduse zoaire|animaux-méduses
+Scyphozoaires|scypho zoaire|animaux en forme de coupe
+Hydrozoaires|hydro zoaire|animaux de l'eau
+Bilatériens|bi latér|à deux côtés
+Protostomiens|proto stome|la bouche en premier
+Spiraliens|spira|en spirale, comme leurs premières divisions cellulaires
+Rotifères|roti fère|porteurs de roues
+Mollusques|moll|les mous
+Polyplacophores|poly placo phore|porteurs de plusieurs plaques
+Conchifères|conch fère|porteurs de coquille
+Céphalopodes|céphalo pode|pieds sur la tête
+Nautiles|nautile oïde|semblables au nautile, « marin »
+Coléoïdes|coléo oïde|en forme de fourreau
+Décapodiformes|déca pode forme|en forme de dix pieds
+Octopodes|octo pode|huit pieds
+Bivalves|bi valve|deux battants
+Gastéropodes|gastéro pode|le ventre comme pied
+Stylommatophores|stylo ommato phore|porteurs d'yeux sur des colonnes
+Annélides|annél|les petits anneaux
+Ecdysozoaires|ecdyso zoaire|animaux qui muent
+Nématodes|némato oïde|en forme de fil
+Panarthropodes|pan arthro pode|tous les arthropodes au sens large
+Tardigrades|tardi grade|marcheurs lents
+Euarthropodes|eu arthro pode|vraies pattes articulées
+Chélicérates|chéli cère|cornes en pinces
+Arachnides|arachn|les araignées
+Arachnopulmonés|arachn pulmo|arachnides à poumons
+Xiphosures|xipho oure|queue en épée
+Antennates|antenn|à antennes
+Myriapodes|myria pode|pattes innombrables
+Pancrustacés|pan crust|tous les crustacés au sens large
+Multicrustacés|multi crust|nombreux crustacés
+Malacostracés|malaco ostraco|coquille molle
+Décapodes|déca pode|dix pattes
+Reptantia|rept|les rampants
+Astacidés|astac|groupe du genre Astacus, « écrevisse »
+Meiura|mei oure|queue réduite
+Brachyoures|brachy oure|queue courte
+Hexapodes|hexa pode|six pattes
+Insectes|insect|corps entaillé, en segments
+Ptérygotes|ptéryg|ailés
+Odonates|odon|dentés
+Néoptères|néo ptère|ailes nouvelles
+Polynéoptères|poly néo ptère|nombreux néoptères
+Dermaptères|derma ptère|ailes de peau
+Orthoptères|ortho ptère|ailes droites
+Phasmes|phasme|les fantômes
+Dictyoptères|dictyo ptère|ailes en filet
+Mantes|mante|les devineresses
+Blattes et termites|blatte|groupe de la blatte
+Hémiptères|hémi ptère|demi-ailes
+Holométaboles|holo métabole|métamorphose complète
+Hyménoptères|hyméno ptère|ailes en membrane
+Apidés|apis|famille de l'abeille
+Coléoptères|coléo ptère|ailes sous un étui
+Scarabéoïdes|scarabée oïde|semblables au scarabée
+Cucujiformes|?cucujus forme|en forme de Cucujus, un genre de coléoptères
+Panorpides|?panorpa|groupe du genre Panorpa
+Amphiesménoptères|amphiesm ptère|ailes habillées
+Lépidoptères|lépido ptère|ailes à écailles
+Trichoptères|tricho ptère|ailes à poils
+Antliophores|antlia phore|porteurs de pompe
+Diptères|di ptère|deux ailes
+Schizophores|schizo phore|porteurs d'une fente
+Siphonaptères|siphon aptère|tube sans ailes
+Deutérostomiens|deutéro stome|la bouche en second
+Échinodermes|échino derma|peau de hérisson
+Crinoïdes|crino oïde|en forme de lis
+Éleuthérozoaires|éleuthéro zoaire|animaux libres
+Astérozoaires|aster zoaire|animaux-étoiles
+Astéroïdes|aster oïde|en forme d'étoile
+Ophiuroïdes|ophi oure oïde|en forme de queue de serpent
+Échinozoaires|échino zoaire|animaux-oursins
+Échinoïdes|échino oïde|en forme de hérisson
+Holothuroïdes|holothurie oïde|semblables à l'holothurie
+Chordés|chorde|à corde
+Céphalocordés|céphalo chorde|corde jusque dans la tête
+Olfactoriens|olfact|ceux qui sentent les odeurs
+Urochordés|uro chorde|corde dans la queue
+Vertébrés|vertèbre|à vertèbres
+Cyclostomes|cyclo stome|bouche ronde
+Myxinoïdes|myxine oïde|semblables à la myxine, l'animal au mucus
+Lamproies|pétro myzo|suceuses de pierres
+Gnathostomes|gnatho stome|bouche à mâchoires
+Chondrichthyens|chondro ichthy|poissons à cartilage
+Holocéphales|holo céphalo|tête entière, d'un seul bloc
+Élasmobranches|élasmo branche|branchies en lames
+Sélaciens|sélac|poissons à cartilage, en grec ancien
+Raies|bat oïde|semblables à une raie
+Ostéichthyens|ostéo ichthy|poissons à os
+Actinoptérygiens|actino ptéryg|nageoires à rayons
+Téléostéens|téléo ostéo|os achevés
+Clupéocéphales|clupe céphalo|tête de hareng
+Ostariophyses|ostario physe|petits os reliés à la vessie
+Cypriniformes|cyprin forme|en forme de carpe
+Eutéléostéens|eu téléo ostéo|vrais téléostéens
+Salmoniformes|salmo forme|en forme de saumon
+Acanthomorphes|acantho morph|forme épineuse
+Acanthoptérygiens|acantho ptéryg|nageoires épineuses
+Carangaires|?caranx|groupe du genre Caranx
+Eupercaires|eu perca|vraies perches
+Tétraodontiformes|tétra odonto forme|en forme de Tetraodon, « quatre dents »
+Sarcoptérygiens|sarco ptéryg|nageoires charnues
+Rhipidistiens|rhipid|de l'éventail
+Dipneustes|di pnée|deux respirations
+Tétrapodes|tétra pode|quatre pattes
+Lissamphibiens|lisso amphi bio|amphibiens lisses
+Gymnophiones|gymno ophi|serpents nus
+Batraciens|batrac|les grenouilles
+Anoures|a oure|sans queue
+Hyloïdes|?hyla oïde|semblables à la rainette, Hyla
+Urodèles|oure délo|queue visible
+Salamandridés|salamandre|famille de la salamandre
+Amniotes|amnio|à amnios
+Sauropsidés|sauro opsi|aspect de lézard
+Lépidosaures|lépido sauro|lézards à écailles
+Rhynchocéphales|rhyncho céphalo|tête à bec
+Squamates|squam|les écailleux
+Geckos|?gecko|groupe du gecko
+Lacertoïdes|lacerta oïde|semblables au lézard
+Toxicofères|toxico fère|porteurs de poison
+Serpents|serp|les rampants
+Pythonidés|python|famille du python
+Colubroïdes|coluber oïde|semblables à la couleuvre
+Élapidés|?elaps|famille du genre Elaps
+Vipéridés|vipère|famille de la vipère
+Iguaniens|?iguana|groupe de l'iguane
+Anguimorphes|anguis morph|en forme de serpent
+Archélosaures|?archelo sauro|nom formé sur archosaures et chéloniens
+Chéloniens|chélon|les tortues
+Testudinidés|testud|famille de la tortue
+Tortues marines|chélon oïde|semblables à la tortue
+Archosaures|archo sauro|lézards dominants, « chefs »
+Crocodiliens|crocodile|les crocodiles
+Longirostres|longi rostre|long museau
+Ornithodires|ornitho dire|cou d'oiseau
+Ptérosaures|ptère sauro|lézards ailés
+Dinosaures|dino sauro|terribles lézards
+Ornithischiens|ornitho ischio|hanches d'oiseau
+Saurischiens|sauro ischio|hanches de lézard
+Sauropodomorphes|sauro pode morph|en forme de pieds de lézard
+Théropodes|théro pode|pieds de bête sauvage
+Maniraptoriens|mani rapt|mains voleuses
+Oiseaux|avis|les oiseaux
+Paléognathes|paléo gnatho|mâchoires anciennes
+Néognathes|néo gnatho|mâchoires nouvelles
+Galloansérés|gallus anser|coqs et oies
+Galliformes|gallus forme|en forme de coq
+Phasianidés|faisan|famille du faisan
+Ansériformes|anser forme|en forme d'oie
+Anatidés|anas|famille du canard
+Ansérinés|anser|sous-famille de l'oie
+Néoaves|néo avis|oiseaux nouveaux
+Mirandornithes|mirand ornitho|oiseaux merveilleux
+Columbaves|columba avis|oiseaux du pigeon
+Cuculiformes|cuculus forme|en forme de coucou
+Columbiformes|columba forme|en forme de pigeon
+Telluraves|tellus avis|oiseaux de la terre
+Australaves|austral avis|oiseaux du sud
+Falconiformes|falco forme|en forme de faucon
+Psittaciformes|psittac forme|en forme de perroquet
+Passériformes|passer forme|en forme de moineau
+Passérides|passer|groupe du moineau
+Sylviides|silva|groupe du genre Sylvia, « de la forêt »
+Muscicapidés|musc capio|preneurs de mouches
+Afroaves|afro avis|oiseaux d'Afrique
+Strigiformes|strix forme|en forme de hibou
+Accipitriformes|accipiter forme|en forme d'oiseau de proie
+Coraciiformes|corac forme|en forme de rollier, Coracias, « semblable au corbeau »
+Piciformes|picus forme|en forme de pic
+Élémentaves|element avis|oiseaux des éléments
+Aequornithes|aequor ornitho|oiseaux de l'étendue d'eau
+Pélécaniformes|pélican forme|en forme de pélican
+Apodiformes|apus forme|en forme de martinet, Apus, « sans pieds »
+Mammifères|mamma fère|porteurs de mamelles
+Monotrèmes|mono trème|un seul trou
+Thériens|thérion|les bêtes sauvages
+Marsupiaux|marsup|à bourse
+Didelphimorphes|di delphys morph|en forme d'opossum, Didelphis, « deux utérus »
+Australidelphes|austral delphys|marsupiaux du sud
+Diprotodontes|di proto odonto|deux dents en avant
+Vombatiformes|?vombat forme|en forme de wombat
+Dasyuromorphes|dasy oure morph|en forme de Dasyurus, « queue touffue »
+Euthériens|eu thérion|vraies bêtes sauvages
+Atlantogénates|atlanto genat|nés autour de l'Atlantique
+Afrothériens|afro thérion|bêtes sauvages d'Afrique
+Pénongulés|paene ongul|presque à sabots
+Proboscidiens|proboscis|à trompe
+Siréniens|sirène|les sirènes
+Tubulidentés|tubul dent|dents en petits tubes
+Afrosoricides|afro sorex|musaraignes d'Afrique
+Xénarthres|xéno arthro|articulations étranges
+Pilosiens|pilos|les poilus
+Boréoeuthériens|boréo eu thérion|euthériens du nord
+Laurasiathériens|?laurasia thérion|bêtes sauvages de Laurasie, un ancien continent
+Eulipotyphles|eu lipo typhlo|vrais « sans cæcum »
+Scrotifères|scrot fère|porteurs de scrotum
+Chiroptères|chiro ptère|mains-ailes
+Féréongulés|fera ongul|bêtes sauvages et animaux à sabots
+Cétartiodactyles|cétus artio dactyle|baleines et animaux à doigts pairs
+Camélidés|camelus|famille du chameau
+Camelus (chameaux)|camelus|chameau
+Lama (lamas et alpagas)|?lama|nom d'origine quechua
+Artiofabules|?artiofabula|la fable parfaite
+Suiformes|sus|groupe du porc
+Suidés|sus|famille du porc
+Cétruminants|cétus rumin|baleines et ruminants
+Cétancodontes|?cetancodonta|baleines et hippopotames
+Cétacés|cétus|grands animaux marins
+Mysticètes|mystax cétus|origine discutée : « baleines à moustache », ou nom né d'une erreur de copie dans Aristote
+Odontocètes|odonto cétus|baleines à dents
+Physétéroïdes|physéter oïde|semblables au souffleur, le cachalot
+Delphinides|delphin|groupe du dauphin
+Monodontidés|mono odonto|famille du narval, Monodon, « une seule dent »
+Delphinidés|delphin|famille du dauphin
+Ruminants|rumin|ceux qui ruminent
+Pécores|pecus|le bétail
+Giraffidés|?giraffa|famille de la girafe
+Cervidés|cervus|famille du cerf
+Cervinés|cervus|sous-famille du cerf
+Capréolinés|capreolus|sous-famille du chevreuil
+Bovidés|bos|famille du bœuf
+Bovinés|bos|sous-famille du bœuf
+Bubalines|bubal|groupe du buffle
+Bovines|bos|groupe du bœuf
+Antilopinés|?antilope|sous-famille de l'antilope
+Caprinés|capra|sous-famille de la chèvre
+Zooamata|?zooamata|animaux amis
+Périssodactyles|périsso dactyle|doigts impairs
+Équidés|equus|famille du cheval
+Equus (chevaux)|equus|cheval
+Cératomorphes|cère morph|forme à corne
+Rhinocérotidés|rhino cère|famille du rhinocéros, « corne sur le nez »
+Ferae|fera|bêtes sauvages
+Pholidotes|pholid|à écailles
+Carnivores|carni vore|dévoreurs de chair
+Féliformes|felis forme|en forme de chat
+Félidés|felis|famille du chat
+Panthérinés|panthère|sous-famille de la panthère
+Félinés|felis|sous-famille du chat
+Felis (chats)|felis|chat
+Viverridés|viverra|famille du genre Viverra, « furet » en latin
+Hyénidés|hyène|famille de la hyène, nommée d'après le porc à cause de sa crinière hérissée
+Herpestidés|herpestes|famille du genre Herpestes, « rampant »
+Caniformes|canis forme|en forme de chien
+Canidés|canis|famille du chien
+Canis (loups)|canis|chien
+Vulpes (renards)|vulpes|renard
+Arctoïdes|arcto oïde|semblables à l'ours
+Ursidés|ursus|famille de l'ours
+Ursus (ours)|ursus|ours
+Pinnipèdes|pinni pes|pieds en nageoires
+Mustéloïdes|mustela oïde|semblables à la belette
+Mustélidés|mustela|famille de la belette
+Mustela (belettes)|mustela|belette
+Euarchontoglires|eu archo glis|vrais archontes et rongeurs
+Glires|glis|les loirs
+Lagomorphes|lago morph|en forme de lièvre
+Rongeurs|rod|ceux qui rongent
+Sciuromorphes|sciuro morph|en forme d'écureuil
+Supramyomorphes|supra myo morph|au-dessus des formes de souris
+Myomorphes|myo morph|en forme de souris
+Muridés|mus|famille de la souris
+Murinés|mus|sous-famille de la souris
+Primates|primas|ceux du premier rang
+Lémuridés|lemures|famille des lémurs, les esprits des morts
+Haplorhiniens|haplo rhino|nez simple
+Tarsiidés|tarse|famille du tarsier, nommé d'après son long tarse
+Simiens|simia forme|en forme de singe
+Callitrichidés|calli tricho|famille du ouistiti, « beaux poils »
+Catarhiniens|cata rhino|nez vers le bas
+Cercopithécidés|cerco pithèque|famille des singes à queue
+Hominoïdes|homo oïde|semblables à l'être humain
+Hylobatidés|hylo bate|ceux qui marchent dans la forêt
+Hominidés|homo|famille de l'être humain
+Ponginés|?pongo|sous-famille de l'orang-outan
+Homininés|homo|sous-famille de l'être humain
+Hominines|homo|groupe de l'être humain
+Pan (chimpanzés)|pan2|Pan, le dieu des bergers
+Diaphorétiques|diaphor|les différents, les divers
+SAR|=|sigle : Straménopiles, Alvéolés, Rhizariens
+Rhizariens|rhizo|à racines : leurs pseudopodes sont en filaments
+Foraminifères|foramen fère|porteurs de trous
+Radiolaires|radiol|à petits rayons
+Halvaria|=|contraction d'Heterokonta et d'Alveolata
+Alvéolés|alvéol|à petites cavités
+Ciliés|cili phore|porteurs de cils
+Myzozoaires|myzo zoaire|êtres vivants qui sucent
+Apicomplexés|apex complex|structure complexe à la pointe
+Dinoflagellés|dinos flagell|fouets tourbillonnants
+Straménopiles|stramen pilus|poils en paille
+Diatomées|diatom|coupées en deux
+Algues brunes|phéo phyc|algues brunes
+Archéplastides|arché plast|plastes anciens
+Algues rouges|rhodo phyte|plantes roses
+Chlorobiontes|chloro bio|êtres vivants verts
+Chlorophytes|chloro phyte|plantes vertes
+Embryophytes|embryo phyte|plantes à embryon
+Trachéophytes|trachée phyte|plantes à trachées, des conduits rugueux
+Lycophytes|lyco phyte|plantes-loups
+Euphyllophytes|eu phylle phyte|plantes à vraies feuilles
+Spermatophytes|sperma phyte|plantes à graines
+Gymnospermes|gymno sperma|graines nues
+Cycadales|?cycas|ordre du cycas
+Ginkgoales|?ginkgo|ordre du ginkgo
+Conifères|conus fère|porteurs de cônes
+Cupressales|cupressus|ordre du cyprès
+Angiospermes|angio sperma|graines dans un récipient
+Nymphéales|nymphaea|ordre du nénuphar
+Mésangiospermes|méso angio sperma|angiospermes du milieu
+Magnoliidées|?magnol|groupe du magnolia
+Laurales|laurus|ordre du laurier
+Monocotylédones|mono cotyl|un seul cotylédon
+Liliales|lilium|ordre du lis
+Liliacées|lilium|famille du lis
+Asparagales|asparagus|ordre de l'asperge
+Orchidacées|orchis|famille de l'orchis, « testicule », à cause des tubercules
+Iridacées|iris|famille de l'iris, « arc-en-ciel »
+Asphodélacées|asphodelus|famille de l'asphodèle
+Allium (aulx)|allium|ail
+Asparagacées|asparagus|famille de l'asperge
+Commélinidées|?commelin|groupe du genre Commelina
+Arécales|?areca|ordre du genre Areca
+Arécacées|?areca|famille du genre Areca
+Phoenix (dattiers)|phénix|palmier dattier
+Zingibérales|zingiber|ordre du gingembre
+Zingibéracées|zingiber|famille du gingembre
+Poales|poa|ordre du genre Poa, « herbe »
+Broméliacées|?bromel|famille du genre Bromelia
+Poacées|poa|famille du genre Poa, « herbe »
+Panicoïdées|panicum oïde|sous-famille du millet
+Andropogonées|andro pogon|groupe du genre Andropogon, « barbe d'homme »
+Clade BOP|=|sigle : Bambusoïdées, Oryzoïdées, Pooïdées
+Pooidées|poa oïde|sous-famille du genre Poa, « herbe »
+Triticées|triticum|groupe du blé
+Eudicotylédones|eu di cotyl|vrais deux cotylédons
+Protéales|protée|ordre du genre Protea, d'après le dieu Protée
+Pentapétales|penta pétale|cinq pétales
+Rosidées|rosa|groupe de la rose
+Vitales|vitis|ordre de la vigne
+Fabidées|faba|groupe de la fève
+Fabales|faba|ordre de la fève
+Fabacées|faba|famille de la fève
+Papilionoïdées|papilio oïde|en forme de papillon
+Phaséolées|phaseolus|groupe du haricot
+Clade IRLC|=|sigle anglais : lignée sans répétition inversée, une portion de l'ADN des chloroplastes
+Fabées|faba|groupe de la fève
+Rosales|rosa|ordre de la rose
+Rosacées|rosa|famille de la rose
+Rosoïdées|rosa oïde|sous-famille de la rose
+Amygdaloïdées|amygdal oïde|sous-famille de l'amandier
+Malées|malus|groupe du pommier
+Amygdalées|amygdal|groupe de l'amandier
+Cannabacées|cannabis|famille du chanvre
+Moracées|morus|famille du mûrier
+Fagales|fagus|ordre du hêtre
+Fagacées|fagus|famille du hêtre
+Bétulacées|betula|famille du bouleau
+Cucurbitales|cucurbita|ordre de la courge
+Cucurbitacées|cucurbita|famille de la courge
+Bénincasées|?benincasa|groupe du genre Benincasa
+Cucumis|cucumis|concombre
+Malvidées|malva|groupe de la mauve
+Sapindales|sapo indus|ordre du genre Sapindus, « savon d'Inde »
+Sapindacées|sapo indus|famille du genre Sapindus, « savon d'Inde »
+Anacardiacées|ana cardia|famille de l'anacardier, « semblable à un cœur »
+Rutacées|ruta|famille de la rue, une plante aromatique
+Brassicales|brassica|ordre du chou
+Brassicacées|brassica|famille du chou
+Brassica (choux)|brassica|chou
+Malvales|malva|ordre de la mauve
+Malvacées|malva|famille de la mauve
+Malvathèques|malva thèque|mauves à boîtes : allusion aux loges des étamines
+Malvoïdées|malva oïde|sous-famille de la mauve
+Superastéridées|super aster|au-dessus des astéridées
+Astéridées|aster|groupe de l'aster, « étoile »
+Éricales|erica|ordre de la bruyère
+Lamiidées|lamium|groupe du lamier
+Lamiales|lamium|ordre du lamier
+Lamiacées|lamium|famille du lamier
+Oléacées|olea|famille de l'olivier
+Solanales|solanum|ordre de la morelle
+Convolvulacées|convolv|famille du liseron
+Solanacées|solanum|famille de la morelle
+Capsicum (piments)|?capsicum|boîte
+Solanum (morelles)|solanum|morelle
+Campanulidées|campana|groupe de la campanule, « petite cloche »
+Apiales|apium|ordre du céleri
+Araliacées|?aralia|famille du genre Aralia
+Apiacées|apium|famille du céleri
+Astérales|aster|ordre de l'aster, « étoile »
+Astéracées|aster|famille de l'aster, « étoile »
+Cichorioïdées|cichorium oïde|sous-famille de la chicorée
+Caryophyllales|caryophyllon|ordre de l'œillet, dont l'odeur rappelle le clou de girofle
+Droséracées|drosera|famille du droséra, « couvert de rosée »
+Amaranthacées|amarante|famille de l'amarante, « qui ne se flétrit pas »
+Chénopodioïdées|chéno pode oïde|sous-famille du chénopode, « patte d'oie »
+Caryophyllacées|caryophyllon|famille de l'œillet
+Monilophytes|monile phyte|plantes en collier
+Prêles|equus saeta|crins de cheval
+Fougères|poly pode|groupe du polypode, « nombreux pieds »
+Sétaphytes|saeta phyte|plantes à soie
+Hépatiques|hépat|plantes en forme de foie
+Mousses|bryo phyte|plantes-mousses
+LUCA|=|sigle anglais : Last Universal Common Ancestor, dernier ancêtre commun universel
+Archées d'Asgard|?asgard|archées nommées d'après Asgard, le séjour des dieux nordiques
+Myxomycètes|myxine mycète|champignons à mucus
+Choano-organismes|choano|organismes à entonnoir
+Choanoflagellés|choano flagell|fouet dans un entonnoir
+Onychophores|onycho phore|porteurs de griffes
+Scorpionides|scorpion|groupe du scorpion
+Aranéides|aranea|groupe de l'araignée
+Plathelminthes|platy helminthe|vers plats
+Errantia|erro|les errants
+Sedentaria|sedeo|les sédentaires
+Cœlacanthes|cœlo acantho|épines creuses
+Crocodiles|crocodile|les crocodiles

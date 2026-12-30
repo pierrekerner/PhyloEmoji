@@ -1,0 +1,445 @@
+Anabaena|ana bate|« qui monte et avance »
+Staphylococcus|staphylo coque|grains en grappe
+Streptococcus|strepto coque|grains en chaînette
+Treponema|trép némato|fil tordu
+Escherichia|?escherich|d'après Theodor Escherich
+Salmonella|?salmon|d'après Daniel Salmon
+Methanobacterium|méthyl bacter|petit bâton du méthane
+Halobacterium|halo bacter|petit bâton du sel
+Saccharolobus|saccharo lobe|lobe du sucre
+Amoeba|amibe|changement
+Mucor|mucor|moisissure
+Puccinia|?puccini|d'après Tommaso Puccini
+Cantharellus|canthar|petite coupe
+Boletus|bolet|champignon
+Amanita|amanite|champignon
+Agaricus|agaric|sorte de champignon
+Lycoperdon|lyco perdo|pet de loup
+Saccharomyces|saccharo mycète|champignon du sucre
+Tuber|=|bosse, truffe
+Morchella|?morchel|morille
+Claviceps|clavi ceps|tête en massue
+Cladonia|clado|branche
+Penicillium|pénicill|pinceau
+Aspergillus|asperg|goupillon
+Spongia|spongia|éponge
+Corallium|corail|corail
+Actinia|actino|rayon
+Aurelia|?aurelia|dorée
+Hydra|=|hydre, le serpent d'eau
+Physalia|physa|vessie
+Brachionus|brachion|bras
+Chiton|chiton|tunique
+Nautilus|nautile|marin
+Loligo|=|calmar
+Sepia|=|seiche
+Octopus|octo pode|huit pieds
+Magallana|?magellan|d'après Magellan
+Mytilus|=|moule
+Conus|conus|cône
+Helix|hélix|spirale
+Limax|=|limace, escargot
+Lumbricus|=|ver intestinal, ver de terre
+Hirudo|=|sangsue
+Caenorhabditis|caeno rhabd|baguette récente
+Ascaris|ascaris|ver intestinal
+Hypsibius|hypsi bio|vie en hauteur
+Ixodes|ixo oïde|qui ressemble à la glu
+Araneus|aranea|araignée
+Centruroides|centr oure oïde|semblable à Centrurus, « queue à aiguillon »
+Limulus|=|un peu oblique, qui regarde de côté
+Scolopendra|=|mille-pattes
+Julus|iule|nom ancien d'un mille-pattes
+Semibalanus|semi balane|demi-balane, « gland »
+Armadillidium|?armadillo|petit tatou
+Penaeus|?penaeus|du Pénée, fleuve de Thessalie et dieu grec
+Homarus|?homard|homard
+Astacus|astac|homard, écrevisse
+Pagurus|=|crabe
+Cancer|=|crabe
+Macrocheira|macro cheira|longue main
+Anax|anax|seigneur
+Forficula|=|petits ciseaux
+Gryllus|gryllus|grillon
+Tettigonia|tettix|petite cigale
+Carausius|?carausius|d'après Carausius
+Mantis|mante|devin
+Blatta|blatte|insecte qui fuit la lumière
+Reticulitermes|rete termes|termite au réseau
+Aphis|?aphis|origine discutée
+Cimex|=|punaise
+Cicada|=|cigale
+Vespula|vespa|petite guêpe
+Formica|=|fourmi
+Apis|apis|abeille
+Bombus|=|bourdonnement
+Lampyris|lampyris|qui brille
+Scarabaeus|scarabée|scarabée
+Lucanus|lucanie|de Lucanie, région d'Italie
+Coccinella|coccin|petite écarlate
+Leptinotarsa|lepto tarsos|tarse fin
+Danaus|=|Danaos, roi mythique d'Argos
+Bombyx|bombyx|ver à soie
+Limnephilus|limne philo|qui aime les étangs
+Anopheles|anophèle|inutile, nuisible
+Musca|musc|mouche
+Drosophila|droso philo|qui aime la rosée
+Ctenocephalides|cténo céphalo oïde|tête à peigne
+Antedon|?antedon|origine discutée : une abeille, une nèfle ou un nom mythologique
+Asterias|aster|étoilé
+Ophiura|ophi oure|queue de serpent
+Paracentrotus|para centr|proche des « piquants »
+Diadema|diadème|diadème
+Holothuria|holothurie|animal marin nommé par Aristote
+Branchiostoma|branche stome|bouche à branchies
+Ciona|?ciona|colonne
+Myxine|myxine|mucus
+Petromyzon|pétro myzo|suceur de pierre
+Chimaera|=|la Chimère, monstre composé de plusieurs animaux
+Carcharodon|carcharo odon|dents pointues
+Sphyrna|sphyra|marteau
+Mobula|?mobula|origine discutée : un nom de pêcheurs, ou « mobile »
+Acipenser|=|esturgeon
+Anguilla|=|anguille
+Cyprinus|cyprin|carpe
+Danio|?danio|dhani, nom bengali de ces petits poissons
+Pygocentrus|pygo centr|aiguillon au derrière
+Silurus|=|silure
+Esox|=|grand poisson du Rhin cité par Pline : sorte de brochet ou saumon, selon les dictionnaires
+Salmo|salmo|saumon
+Gadus|gadus|nom grec de poisson
+Hippocampus|hippo kampos|cheval, plus un mot d'origine peu claire, rapproché de « chenille » ou de « courber »
+Thunnus|=|thon
+Amphiprion|amphi prion|scie des deux côtés
+Solea|=|sandale, sole
+Xiphias|xipho|porteur d'épée
+Perca|perca|perche
+Pomacanthus|poma acantho|couvercle à épine
+Diodon|di odon|deux dents
+Mola|=|meule
+Latimeria|?latimer|d'après Marjorie Courtenay-Latimer
+Neoceratodus|néo cère odon|nouvelle « dent en corne »
+Ichthyophis|ichthy ophi|poisson-serpent
+Rana|=|grenouille
+Bufo|=|crapaud
+Hyla|?hyla|d'après Hylas, compagnon d'Héraclès
+Ambystoma|?ambystoma|origine discutée : « fourrer dans la bouche » ; l'explication « bouche émoussée » est jugée fausse
+Salamandra|salamandre|salamandre
+Triturus|triton oure|Triton à queue
+Sphenodon|sphén odon|dent en coin
+Gekko|?gecko|imite sans doute le cri de l'animal
+Podarcis|podarc|au pied rapide
+Malayopython|?malais python|python de Malaisie
+Ophiophagus|ophi phage|mangeur de serpents
+Dendroaspis|dendro aspis|aspic des arbres
+Vipera|vipère|vipère
+Chamaeleo|chamai léon|lion à terre
+Iguana|?iguana|mot des langues arawak
+Varanus|?varan|mot arabe désignant un grand lézard
+Anguis|anguis|serpent
+Testudo|testud|tortue
+Chelonia|chélon|tortue
+Dermochelys|derma chélon|tortue de peau
+Alligator|?alligator|de l'espagnol « el lagarto », le lézard
+Crocodylus|crocodile|lézard, crocodile
+Gavialis|?gavial|mot hindi
+Pteranodon|ptère a odon|aile sans dent
+Triceratops|tri kératos ops|visage à trois cornes
+Brachiosaurus|brachion sauro|lézard à bras
+Tyrannosaurus|tyran sauro|lézard tyran
+Velociraptor|véloc rapt|voleur rapide
+Struthio|struthio|autruche
+Apteryx|a ptéryg|sans ailes
+Gallus|gallus|coq
+Pavo|=|paon
+Meleagris|=|pintade
+Chrysolophus|chryso lophe|huppe d'or
+Anas|anas|canard
+Cygnus|cycnus|cygne
+Anser|anser|oie
+Phoenicopterus|phénix ptère|ailes pourpres
+Podiceps|podex pes|pattes au derrière
+Cuculus|cuculus|coucou
+Columba|columba|pigeon
+Raphus|?raphus|sans doute une outarde, par erreur de lecture
+Falco|falco|faucon
+Cacatua|?cacatoes|mot malais
+Agapornis|agape ornis|oiseau de l'affection
+Ara|?ara|mot tupi
+Corvus|=|corbeau
+Hirundo|=|hirondelle
+Cyanistes|cyano|bleu sombre
+Passer|passer|moineau
+Luscinia|=|rossignol
+Erithacus|=|petit oiseau, sans doute le rouge-gorge
+Bubo|=|grand-duc
+Aquila|=|aigle
+Gyps|gyps|vautour
+Alcedo|=|martin-pêcheur
+Ramphastos|rhamph|bec
+Picus|picus|pic
+Ciconia|=|cigogne
+Phalacrocorax|phalacro corac|corbeau chauve
+Ardea|=|héron
+Pelecanus|pélican|pélican
+Aptenodytes|apten dyte|plongeur sans ailes
+Diomedea|diomède|Diomède
+Archilochus|archiloque|Archiloque, un poète grec
+Ornithorhynchus|ornitho rhyncho|bec d'oiseau
+Tachyglossus|tachy glosse|langue rapide
+Didelphis|di delphys|deux utérus
+Macropus|macro pode|grand pied
+Phascolarctos|phascol arcto|ours à poche
+Vombatus|?vombat|mot d'une langue aborigène d'Australie
+Sarcophilus|sarco philo|qui aime la chair
+Loxodonta|loxo odonto|dents obliques
+Mammuthus|?mammouth|mot venu du russe
+Elephas|éléphas|éléphant
+Trichechus|tricho échein|qui a des poils
+Dugong|?dugong|mot malais
+Orycteropus|oryct pode|pieds fouisseurs
+Tenrec|?tenrec|mot malgache
+Dasypus|dasy pode|patte poilue
+Bradypus|brady pode|pied lent
+Myrmecophaga|myrméco phage|mangeur de fourmis
+Talpa|=|taupe
+Erinaceus|érinac|hérisson
+Sorex|sorex|musaraigne
+Myotis|myo otis|oreille de souris
+Pteropus|ptère pode|pied ailé
+Camelus|camelus|chameau
+Lama|?lama|mot quechua
+Vicugna|?vigogne|vigogne, mot quechua
+Pecari|?pecari|mot d'une langue caraïbe
+Phacochoerus|phaco choiros|porc à verrues
+Sus|sus|porc
+Hippopotamus|hippo potamo|cheval du fleuve
+Balaenoptera|balaena ptère|baleine à aile
+Physeter|physéter|souffleur
+Monodon|mono odon|une seule dent
+Delphinapterus|delphin aptère|dauphin sans nageoire dorsale
+Delphinus|delphin|dauphin
+Orcinus|orcinus|orque
+Giraffa|?giraffa|mot arabe
+Okapia|?okapi|mot d'une langue d'Afrique centrale
+Cervus|cervus|cerf
+Dama|=|daim, antilope
+Alces|=|élan
+Rangifer|?rangifer|renne
+Bubalus|bubal|buffle
+Bos|bos|bœuf, vache
+Bison|=|bison
+Eudorcas|eu dorcas|vraie gazelle
+Connochaetes|conno chaete|crinière à barbe
+Ovis|=|mouton
+Capra|capra|chèvre
+Equus|equus|cheval
+Tapirus|?tapir|mot tupi
+Ceratotherium|cère thérion|bête à corne
+Manis|manes|esprit d'un mort
+Panthera|panthère|panthère
+Leptailurus|lepto ailuro|chat mince
+Acinonyx|a acin onyx|griffe qui ne bouge pas, ou « griffe en épine » selon Palmer (1904)
+Felis|felis|chat
+Civettictis|?civette ictis|belette-civette
+Crocuta|=|animal d'Éthiopie, sans doute la hyène
+Suricata|?suricate|mot d'une langue d'Afrique du Sud
+Herpestes|herpestes|rampant
+Canis|canis|chien
+Vulpes|vulpes|renard
+Ailuropoda|ailuro pode|pieds de chat, ou plutôt de petit panda (Ailurus, « chat »)
+Ursus|ursus|ours
+Phoca|=|phoque
+Odobenus|odonto odobène|qui marche avec ses dents
+Mephitis|mephitis|exhalaison puante
+Procyon|procyon|avant le chien ; ou « proche du chien », selon Walter et Avenas
+Meles|=|blaireau ou martre
+Lutra|=|loutre
+Mustela|mustela|belette
+Oryctolagus|oryct lago|lièvre qui creuse
+Sciurus|sciuro|écureuil
+Castor|castor|castor
+Cricetinae|?cricetus|sous-famille du hamster, Cricetus
+Meriones|mérion|origine discutée : Mérion, guerrier crétois, ou le grec mêros, « cuisse », selon Agassiz
+Rattus|?rattus|rat
+Mus|mus|souris
+Lemur|lemures|esprit d'un mort
+Tarsius|tarse|tarse
+Callithrix|calli tricho|beaux poils
+Macaca|?macaca|mot d'une langue bantoue
+Papio|?papio|babouin, d'après le mouvement des lèvres
+Mandrillus|?mandrill|origine discutée : anglais « man » et « drill », selon Buffon, ou nom d'Afrique de l'Ouest
+Hylobates|hylo bate|qui marche dans la forêt
+Pongo|?pongo|ancien nom de l'orang-outan
+Gorilla|?gorille|nom rapporté par le navigateur carthaginois Hannon
+Homo|homo|être humain
+Pan|pan2|Pan, le dieu des bergers
+Globigerina|globus gero|porteuse de boules
+Actinomma|actino ommato|œil à rayons
+Paramecium|paramec|oblong
+Plasmodium|plasma oïde|chose façonnée
+Ceratium|ceratium|petite corne
+Navicula|navicula|petit bateau
+Fucus|fucus|algue, teinture rouge
+Macrocystis|macro cyst|grande vessie
+Chondrus|chondrus|cartilage
+Chlamydomonas|chlamyde monade|unité à manteau
+Volvox|volvo|qui roule
+Lycopodium|lyco pode|pied de loup
+Selaginella|selago|petite sélagine, une plante citée par Pline
+Cycas|?cycas|nom grec d'un palmier
+Ginkgo|?ginkgo|abricot d'argent, d'après une transcription fautive du japonais
+Pinus|=|pin
+Sequoiadendron|?sequoia dendro|arbre de Sequoyah
+Nymphaea|nymphaea|nénuphar
+Persea|persea|arbre d'Égypte
+Tulipa|?tulipe|turban, par le turc
+Lilium|lilium|lis
+Vanilla|?vanille|petite gousse, en espagnol
+Iris|iris|arc-en-ciel
+Crocus|crocus|safran
+Aloe|=|aloès
+Allium|allium|ail
+Convallaria|convallis|vallée
+Hyacinthus|hyakinthos|jacinthe
+Agave|agavé|noble, admirable
+Cocos|?coco|noix de coco, en portugais
+Phoenix|phénix|palmier dattier
+Musa|?musa|banane, en arabe
+Zingiber|zingiber|gingembre
+Curcuma|?curcuma|mot arabe
+Ananas|?ananas|mot tupi-guarani
+Panicum|panicum|sorte de millet
+Zea|zéa|sorte de blé
+Saccharum|saccharo|sucre
+Sorghum|?sorgho|sorgho
+Oryza|oryza|riz
+Phyllostachys|phylle stachys|épi de feuilles
+Avena|=|avoine
+Hordeum|=|orge
+Triticum|triticum|blé
+Secale|=|seigle
+Nelumbo|?nelumbo|mot cingalais
+Vitis|vitis|vigne
+Acacia|=|acacia
+Arachis|arachis|gesse, une légumineuse
+Phaseolus|phaseolus|haricot
+Glycine|glyc|doux, sucré
+Trifolium|tri folium|trois feuilles
+Pisum|=|pois
+Lens|=|lentille
+Rubus|rubus|ronce
+Rosa|rosa|rose
+Fragaria|fragum|fraise
+Malus|malus|pommier
+Pyrus|pirus|poirier
+Prunus|prunus|prunier
+Cannabis|cannabis|chanvre
+Humulus|?houblon|houblon
+Ficus|ficus|figue, figuier
+Fagus|fagus|hêtre
+Castanea|=|châtaigne
+Quercus|quercus|chêne
+Betula|betula|bouleau
+Corylus|=|noisetier
+Cucurbita|cucurbita|courge
+Citrullus|citrus|petit citronnier ou cédratier
+Cucumis|cucumis|concombre
+Acer|=|érable
+Litchi|?litchi|mot chinois
+Mangifera|?mangue fère|porteur de mangues
+Pistacia|=|pistachier
+Citrus|=|citronnier, cédratier
+Raphanus|=|radis, raifort
+Brassica|brassica|chou
+Theobroma|théo broma|nourriture des dieux
+Tilia|=|tilleul
+Adansonia|?adanson|d'après Michel Adanson
+Hibiscus|hibiscus|guimauve
+Gossypium|?gossypium|cotonnier
+Actinidia|actinid|petit rayon
+Vaccinium|=|plante à baies citée par Virgile
+Lavandula|?lavande|de « laver »
+Mentha|mentha|menthe
+Olea|olea|olive, olivier
+Jasminum|?jasmin|mot persan
+Ipomoea|ips homoios|semblable à un ver
+Nicotiana|?nicot|d'après Jean Nicot
+Capsicum|?capsicum|boîte
+Solanum|solanum|morelle
+Hedera|=|lierre
+Daucus|daucus|plante de la famille de la carotte
+Petroselinum|pétro sélin|persil des rochers
+Cynara|cinara|artichaut
+Lactuca|=|laitue, de « lac », le lait
+Taraxacum|?taraxacum|pissenlit, mot venu de l’arabe
+Helianthus|hélio antho|fleur-soleil
+Bellis|bellis|pâquerette
+Dionaea|dionée|Dioné
+Cactaceae|cactus|famille du cactus, un chardon en grec ancien
+Beta|beta|bette, poirée
+Spinacia|?epinard|mot persan
+Chenopodium|chéno pode|patte d'oie
+Dianthus|zeus antho|fleur de Zeus
+Equisetum|equus saeta|crin de cheval
+Asplenium|asplen|doradille, une fougère
+Marchantia|?marchant|d'après Nicolas Marchant
+Polytrichum|poly tricho|nombreux poils
+Sphagnum|sphagn|sorte de mousse
+Bacillus|bacillum|petit bâton
+Thiomargarita|thio margarit|perle de soufre
+Asgardarchaeota|?asgard arché|archées d'Asgard
+Dictyostelium|dictyo stèle|filet et colonne
+Physarum|physa|petite vessie
+Neurospora|neuro spore|spore à nervures
+Choanoeca|choano oikos|maison en entonnoir
+Olynthus|olynthe|figue sauvage
+Obelia|?obelia|broche
+Tardigrada|tardi grade|marcheur lent
+Onychophora|onycho phore|porteur de griffes
+Scorpiones|scorpion|scorpion
+Argiope|?argiope|« visage d'argent », nom de la mythologie grecque
+Lithobius|litho bio|qui vit sous les pierres
+Nephrops|nephros ops|yeux en forme de rein
+Collembola|colla embole|cheville collante
+Locusta|=|sauterelle, langouste
+Girardia|?girard|d'après Charles Girard
+Taenia|taenia|bandelette
+Dicrocoelium|dicro cœlo|cavité fourchue
+Schistosoma|schisto soma|corps fendu
+Eunice|?eunice|Eunice, une néréide
+Riftia|?rift|du rift océanique
+Pecten|pecten|peigne
+Littorina|littor|petite du rivage
+Cornu|=|corne
+Aplysia|aplys|qu'on ne peut laver
+Crinoidea|crino oïde|en forme de lis
+Asteroidea|aster oïde|en forme d'étoile
+Ophiuroidea|ophi oure oïde|en forme de queue de serpent
+Holothuroidea|holothurie oïde|semblable à l'holothurie
+Echinoidea|échino oïde|en forme de hérisson
+Ascidiacea|asco|petite outre
+Holocephali|holo céphalo|tête entière
+Selachimorpha|sélac morph|en forme de sélacien
+Batoidea|bat oïde|semblable à une raie
+Polypterus|poly ptère|nombreuses nageoires
+Huso|?huso|mot germanique
+Lepisosteus|lépis ostéo|écailles d'os
+Amia|amia|nom grec d'un poisson longtemps pris pour un thon
+Zeus|?zaeus|saint-pierre : le lien avec le dieu Zeus n'est pas prouvé
+Dipnoi|di pnée|deux respirations
+Gymnophiona|gymno ophi|serpent nu
+Anura|a oure|sans queue
+Tachyglossidae|tachy glosse|famille à langue rapide
+Didelphidae|di delphys|famille aux deux utérus
+Macropodidae|macro pode|famille aux grands pieds
+Chiroptera|chiro ptère|mains-ailes
+Cetacea|cétus|grands animaux marins
+Emys|emys|tortue d'eau douce
+Lacertidae|lacerta|famille du lézard
+Serpentes|serp|les rampants
+Archaeopteryx|arché ptéryg|aile ancienne
+Promethearchaeum|promethee arché|archée de Prométhée
+Clathrina|clathri|en forme de treillis
+Peripatoides|peripate oïde|semblable au péripate, le « promeneur »
+Orchesella|?orchesella|origine discutée
