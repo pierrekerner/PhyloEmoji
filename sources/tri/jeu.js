@@ -28,6 +28,8 @@ const racine = (() => {
 /* ── Outils ── */
 const auHasard = a => a[Math.floor(Math.random() * a.length)], melange = a => a.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
 const commun = (...l) => { const p = l.map(o => chemins[o.latin]); let i = 0; while (p[0][i] && p.every(q => q[i] === p[0][i])) i++; return i - 1; };   // rang du dernier ancêtre commun
+/* Rappel du modèle, dès que la correction passe par le groupe des archées (de l'ancêtre des trois à celui de la paire) */
+const DEUX = "Modèle à deux domaines\u00a0: le vivant se partage entre eubactéries et archées, et les eucaryotes descendent d'archées.", rappel = (a, b, c) => chemins[a.latin].slice(commun(a, b, c), commun(a, b) + 1).some(n => n.nom === 'Archées') ? `<p class="deux">🧬 ${DEUX}</p>` : '';
 const groupeDe = (...l) => chemins[l[0].latin][commun(...l)];
 const ma = a => a.toLocaleString('fr') + '\u00a0Ma', s = n => n > 1 ? 's' : '';
 const lien = (t, texte = 'Wikipédia') => t === '-' ? '' : ` <a class="wk" href="https://${t.startsWith('en:') ? 'en' : 'fr'}.wikipedia.org/wiki/${encodeURIComponent(t.replace(/^en:/, '').replace(/ /g, '_'))}" target="_blank" rel="noopener">${texte}</a>`;
@@ -260,7 +262,7 @@ function corriger(paire) {                           // sans paire : temps écou
     const nom = o => `<strong>${o.emoji} ${avecArticle(o)}</strong>`, fait = o => `<details class="fait esp"><summary><span>${image(o, 34)}</span><div><strong>${o.name}</strong> <i>${o.latin}</i></div></summary><p>${o.desc}${lien(o.wiki)}</p></details>`;
     const f = $('feedback'); f.className = 'feedback show ' + (juste ? 'correct' : 'incorrect');
     f.innerHTML = `<p class="feedback-title">${paire ? auHasard(juste ? BRAVO : RATE) : '⏰ Temps écoulé !'}</p><p>${juste ? `${majNom(nom(a))} et ${nom(b)} sont bien les plus proches parents.` : `Les deux plus proches parents sont ${nom(a)} et ${nom(b)}.`}</p>`;
-    $('infos').hidden = false; $('infos').innerHTML = `<ul class="time-info"><li>🌿 Groupe de la paire : <strong>${q.P.nom}</strong>${q.P.age ? `, ancêtre commun il y a environ ${ma(q.P.age)}` : ''}</li><li>🌍 Groupe des trois : <strong>${q.T.nom}</strong>${q.T.age ? `, ancêtre commun il y a environ ${ma(q.T.age)}` : ''}</li></ul>
+    $('infos').hidden = false; $('infos').innerHTML = `<ul class="time-info"><li>🌿 Groupe de la paire : <strong>${q.P.nom}</strong>${q.P.age ? `, ancêtre commun il y a environ ${ma(q.P.age)}` : ''}</li><li>🌍 Groupe des trois : <strong>${q.T.nom}</strong>${q.T.age ? `, ancêtre commun il y a environ ${ma(q.T.age)}` : ''}</li></ul>${rappel(a, b, c)}
 ${q.P.desc ? `<p><strong>${q.P.nom}</strong>${q.P.latin && q.P.latin !== q.P.nom ? ` <i>(${q.P.latin})</i>` : ''} : ${q.P.desc[0].toLowerCase() + q.P.desc.slice(1)}${lien(q.P.wiki)}</p>` : ''}${fait(a)}${fait(b)}${fait(c)}`;
     apresReponse(juste); sauverPartie(); showFeedbackTree(a, b, c);
     const esp = q.organisms.map(o => [o.name, o.latin]), un = $('infos').querySelector('.fait.esp');
@@ -329,7 +331,7 @@ function faireCarte(expert) {
     $('expert').onchange = e => { CARTE = faireCarte(e.target.checked); $('expert').focus(); };
     return CARTE = creerMAP({
         $, TINT, all, WIDE: ['Archées', 'Eucaryotes', 'Chlorobiontes'], R: Math.max(1500, nb * 17), dark: ()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme:dark)').matches},
-        depart: all.filter(n => n === root || ['Archées et eucaryotes', 'Eucaryotes', 'Amorphea', 'Diaphorétiques', 'Archéplastides'].includes(n.name)), seul: true,
+        depart: all.filter(n => n === root || ['Archées', 'Thermoproteota et eucaryotes', 'Eucaryotes', 'Amorphea', 'Diaphorétiques', 'Archéplastides'].includes(n.name)), seul: true,
         pic: (n, c = 'em') => n.em ? `<span class="${c}">${n.em}</span>` : vignette(n.sil, c, n.latin),
         fiche: n => `<p><i>${n.latin}</i>${lien(n.o.wiki)}</p><p>${n.o.desc}</p>`,
         corps: n => `<p class="pg">${[n.o.latin && `<i>${n.o.latin}</i>`, n.o.age && `dernier ancêtre commun il y a environ ${ma(n.o.age)}`].filter(Boolean).join(', ')}</p>${n.o.desc ? `<p>${n.o.desc}</p>` : ''}${n.un ? "<p>Ce regroupement n'a pas de nom français courant.</p>" : `<p>${lien(n.o.wiki)}</p>`}`

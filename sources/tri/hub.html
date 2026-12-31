@@ -55,7 +55,7 @@ summary{cursor:pointer;padding:10px 0;font-weight:700}
 .boite h2{padding-right:50px}.boite form{display:grid;gap:14px;margin-top:12px}.boite p{margin:4px 0}.ferme{position:absolute;right:12px;top:12px;width:46px;padding:0}
 #types{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}#types label,#joint{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--line);border-radius:12px;padding:9px 12px;cursor:pointer}#types label:has(:checked){border-color:light-dark(#4a3391,#ffd23f);font-weight:800}
 .boite input[type=radio],#joindre{width:20px;height:20px;margin:3px 0 0;flex:none;accent-color:#6a4bc9}.boite textarea,#contact{width:100%;font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:6px}.boite textarea{min-height:130px;resize:vertical}.boite small{display:block;color:var(--soft);font-size:14px}
-.boite :focus-visible{outline-color:light-dark(#4a3391,#ffd23f)}#etat{padding:12px 14px;border-radius:12px;font-weight:700}#etat.oui{background:light-dark(#d5f2da,#1f5130)}#etat.non{background:light-dark(#ffdcd8,#6a2a2a)}.piege{position:absolute;left:-9999px}
+.boite :focus-visible{outline-color:light-dark(#4a3391,#ffd23f)}#etat{padding:12px 14px;border-radius:12px;font-weight:700}#etat.oui{background:light-dark(#d5f2da,#1f5130)}#etat.non{background:light-dark(#ffdcd8,#6a2a2a)}#merci{position:fixed;z-index:60;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);margin:0;padding:14px 20px;border-radius:14px;background:#1f5130;color:#fff;font-weight:700;box-shadow:0 6px 24px #0006;visibility:hidden}#merci.vu{visibility:visible}.piege{position:absolute;left:-9999px}
 #coffre h3{font-size:19px;margin:20px 0 6px}#coffre ul{margin:6px 0;padding-left:20px}#coffre .duo{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}#coffre .duo button{flex:1 1 190px}#coffre label{font-weight:700}#coffre textarea{min-height:76px;font-size:16px;overflow-wrap:anywhere}#coffre .dit{padding:12px 14px;border-radius:12px;font-weight:700;background:light-dark(#d5f2da,#1f5130)}#coffre .dit.non{background:light-dark(#ffdcd8,#6a2a2a)}
 @media(prefers-reduced-motion:reduce){.art .a{animation:none!important}.t1,.m1,.lo{opacity:0}}
 </style>
@@ -86,6 +86,7 @@ summary{cursor:pointer;padding:10px 0;font-weight:700}
 <div><label for="contact"><strong>E-mail</strong> (facultatif)</label><input type="email" id="contact" name="contact" maxlength="150" autocomplete="email"><small>Seulement si tu veux une réponse. L'adresse est enregistrée avec ton message, à l'usage de l'auteur du jeu, et ne sert à rien d'autre.</small></div>
 <div class="piege" aria-hidden="true"><label>Ne pas remplir <input name="site" tabindex="-1" autocomplete="off"></label></div>
 <p id="etat" role="status" hidden></p><button class="go" id="envoi">Envoyer</button></form></dialog>
+<p id="merci" role="status"></p>
 <dialog id="coffre" class="boite" aria-labelledby="titreCoffre"><button class="ferme" id="fermeC" aria-label="Fermer">✕</button><h2 id="titreCoffre">Ma progression</h2>
 <div id="cA"><div id="cBilan"></div>
 <div id="cGarder"><h3>Sauvegarder</h3><p>Garde ce lien ou ce fichier. Il contient ta progression dans les cinq jeux au moment où tu le crées : refais-le de temps en temps.</p><div class="duo"><button class="go" id="cLien">Copier mon lien</button><button id="cFichier">Télécharger un fichier</button></div><textarea id="cTexte" readonly hidden aria-label="Lien de sauvegarde"></textarea><p><small id="cNote">Les parties en cours ne sont pas incluses. Le lien n'envoie rien : tes données sont dans l'adresse elle-même.</small></p></div>
@@ -122,13 +123,15 @@ function avis(type){const k=cle();let q='';if(!k.endsWith('/t')){dire(k,'pause')
   page=(k?$('#nom').textContent:"Page d'accueil")+(q?' — '+q:'');$('#qtxt').textContent=page;$('#joindre').checked=true;if(type)$(`[value=${type}]`).checked=true;$('#etat').hidden=true;ouvert=Date.now();$('#boite').showModal();$('#message').focus()}
 document.addEventListener('click',e=>{if(e.target.closest('[data-avis]'))avis()});
 $('#ferme').onclick=()=>$('#boite').close();$('#boite').onclose=()=>{const k=cle();if(!k.endsWith('/t'))dire(k,'reprise')};
+/* message envoyé : la fenêtre se ferme, un remerciement reste quelques secondes */
+let fMerci;const merci=t=>{const e=$('#merci');e.textContent=t;e.className='vu';clearTimeout(fMerci);fMerci=setTimeout(()=>{e.className='';e.textContent=''},5000)};
 const etat=(ok,t)=>{const e=$('#etat');e.hidden=false;e.className=ok?'oui':'non';e.textContent=t;e.scrollIntoView({block:'nearest'})};
 $('#form').onsubmit=async e=>{e.preventDefault();const m=$('#message'),c=$('#contact'),b=$('#envoi');
   if(!m.value.trim()){etat(false,"Écris un message avant d'envoyer.");return m.focus()}
   if(!c.checkValidity()){etat(false,"Vérifie l'adresse e-mail, ou laisse le champ vide.");return c.focus()}
   const d=new URLSearchParams(new FormData(e.target));d.set('question',$('#joindre').checked?page.slice(0,790):'');b.disabled=true;b.textContent='Envoi…';
   await new Promise(r=>setTimeout(r,Math.max(0,3200-Date.now()+ouvert)));d.set('duree',Math.floor((Date.now()-ouvert)/1000));
-  try{const r=await fetch('phyloemoji-avis.php',{method:'POST',body:d}),j=await r.json();etat(j.ok,j.message);if(j.ok)m.value=c.value=''}
+  try{const r=await fetch('phyloemoji-avis.php',{method:'POST',body:d}),j=await r.json();if(j.ok){m.value=c.value='';$('#boite').close();merci(j.message)}else etat(false,j.message)}
   catch(x){etat(false,'Envoi impossible pour le moment. Ton message est toujours dans le formulaire : réessaie plus tard.')}
   b.disabled=false;b.textContent='Envoyer'};
 addEventListener('message',e=>{const k=Object.keys(F).find(x=>F[x].contentWindow===e.source);if(k&&e.data?.avis)return avis('erreur');if(!k?.endsWith('/t'))return;const j=k.slice(0,-2);
