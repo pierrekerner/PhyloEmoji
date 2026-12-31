@@ -44,7 +44,7 @@ Hirudo|=|sangsue
 Caenorhabditis|caeno rhabd|baguette récente
 Ascaris|ascaris|ver intestinal
 Hypsibius|hypsi bio|vie en hauteur
-Ixodes|ixo oïde|qui ressemble à la glu
+Ixodes|ixo oïde|semblable au gui ou au gluau
 Araneus|aranea|araignée
 Centruroides|centr oure oïde|semblable à Centrurus, « queue à aiguillon »
 Limulus|=|un peu oblique, qui regarde de côté

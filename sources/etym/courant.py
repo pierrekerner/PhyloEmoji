@@ -70,6 +70,7 @@ C={
 'Peripatoides novaezealandiae':f"<b>Péripate</b> : du grec {g('περίπατος','peripatos')}, « promenade ». On le retrouve dans « péripatéticien ».",
 'Petromyzon marinus':f"<b>Lamproie</b> : du bas latin {l('lampreda')}. On l'a souvent expliqué par {l('lambere')}, « lécher », et {l('petra')}, « pierre ».",
 'Lamproies':f"<b>Lamproie</b> : du bas latin {l('lampreda')}, qui désignait déjà cet animal. On l'a souvent expliqué par {l('lambere')}, « lécher », et {l('petra')}, « pierre ».",
+'Ixodes ricinus':"Un gluau est une petite branche enduite de glu, pour piéger les oiseaux. Cette glu se tirait notamment du gui. La tique s'accroche à son hôte tout aussi bien.",
 'Hypsibius dujardini':"Le créateur du nom <i>Hypsibius</i> ne l'a pas expliqué. Il pourrait évoquer les griffes, dont une branche est très haute (Gąsiorek et collègues, 2018).",
 'Mysticètes':"L'erreur de copie est l'explication retenue par le dictionnaire historique de l'Académie royale espagnole : <i>ho mys to kêtos</i>, « la souris, la baleine en question », a été lu <i>mystikêtos</i>.",
 }

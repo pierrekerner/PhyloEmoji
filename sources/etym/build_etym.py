@@ -11,6 +11,8 @@ def rac(i,w,s):
 for l in open('racines.txt'):
     l=l.strip()
     if '=' in l:i,r=l.split('=',1);w,s=r.split(':',1);rac(i,w,s)
+# en composition, ces mots ont une forme propre : c'est elle qu'on reconnaît dans les noms
+for i,w,u in(('tétra','τετρα-','t%C3%A9tra-'),('tri','τρι-','tri-'),('hémi','ἡμι-','h%C3%A9mi-')):R[i]=[w,R[i][1],'https://www.cnrtl.fr/definition/'+u,'grec ancien']
 for l in open('autres.txt'):
     if l.strip():i,lg,w,s,src=l.rstrip('\n').split('|');R['?'+i]=[w,s,{'G':'W'}.get(src,src),lg]
 def ids(x,mot,sens):
@@ -79,5 +81,5 @@ if __name__=='__main__':
     for k,v in R.items():
         c=C.get(k) if v[2] in('G','L') else M.get(k[1:]) if v[2]=='W' else None
         if c and v[2] and v[2] in 'GLW':v[4:]=[c]
-    print('notes absentes',[k for k in EC if k not in g and k not in e]);json.dump({'i':im,'f':N['s'],'r':R,'g':g,'e':e,'z':{k:[v[1],TI.get(v[0],v[0])] for k,v in li.items()},'h':H,'n':EN,'q':{k:v for k,v in EQ.items() if k in R},'c':EC,'p':[[[i for i in a if i in R],t] for a,t in EP]},open('etym.json','w'),ensure_ascii=False,separators=(',',':'))
+    print('notes absentes',[k for k in EC if k not in g and k not in e]);json.dump({'i':im,'f':{**N['s'],**{c[1]:c[0][1:] for c in (l.strip().split('|') for l in open('../tri/arbre.txt')) if c[0][0]=='*' and c[1] in N['s']}},'r':R,'g':g,'e':e,'z':{k:[v[1],TI.get(v[0],v[0])] for k,v in li.items()},'h':H,'n':EN,'q':{k:v for k,v in EQ.items() if k in R},'c':EC,'p':[[[i for i in a if i in R],t] for a,t in EP]},open('etym.json','w'),ensure_ascii=False,separators=(',',':'))
     import os;print(os.path.getsize('etym.json'))
