@@ -3,10 +3,10 @@
 ## Choix scientifiques
 
 - **Deux arbres.** Le jeu d'origine suit un arbre de 413 espèces, établi à partir de publications récentes. Le jeu DEOV suit le polycopié du cours, même là où les deux diffèrent.
-- **Archées et eucaryotes.** DEOV et l'Atelier suivent le modèle à deux domaines, où les eucaryotes sont nichés dans les archées. Le jeu d'origine garde les deux groupes séparés.
+- **Archées et eucaryotes.** Tous les jeux suivent le modèle à deux domaines, où les eucaryotes sont nichés dans les archées ([Williams et al., 2020](https://doi.org/10.1038/s41559-019-1040-x)). Un rappel s'affiche dans les corrections. Les dates viennent de TimeTree, qui place les deux groupes côte à côte : à cet endroit de l'arbre, elles sont approximatives.
 - **Pas de question sans réponse claire.** Les arbres sont dichotomiques, sauf deux multifurcations assumées (tardigrade, avocat), dont le jeu ne fait pas une question de parenté.
 - **Synapomorphie ou simple aide.** Un caractère n'est présenté comme une nouveauté du groupe que si une source le soutient. Sinon, il est annoncé comme une aide pour reconnaître le groupe.
-- **Pas de caractère plutôt qu'un caractère douteux.** 64 fiches sur 486 n'en ont pas : beaucoup de ces groupes sont surtout établis par l'ADN.
+- **Pas de caractère plutôt qu'un caractère douteux.** 65 fiches sur 486 n'en ont pas : beaucoup de ces groupes sont surtout établis par l'ADN.
 
 ## Choix pédagogiques
 

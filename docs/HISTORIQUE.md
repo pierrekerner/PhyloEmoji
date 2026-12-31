@@ -14,7 +14,7 @@ Premier jeu en HTML, généré avec Claude Sonnet 4.5 (`testPhyloEmoji.html`). T
 
 **Arbres**
 - Arbre navigable, avec zoom, recherche et ancêtre commun : rectangles emboîtés ou éventail qui se déplie peu à peu.
-- Dans DEOV et l'Atelier, les eucaryotes sont placés parmi les archées, près des archées d'Asgard. Le jeu d'origine garde les deux groupes séparés.
+- Dans DEOV et l'Atelier, les eucaryotes sont placés parmi les archées, près des archées d'Asgard. Le jeu d'origine a gardé les deux groupes séparés jusqu'au 31 décembre.
 - Multifurcations résolues ou retirées, sauf deux assumées : le tardigrade et l'avocat.
 
 **Images et contenu**
@@ -65,3 +65,11 @@ Premier jeu en HTML, généré avec Claude Sonnet 4.5 (`testPhyloEmoji.html`). T
 - Arbre allégé sur téléphone : seuls les trois organismes et leurs ancêtres communs s'affichent, le reste s'ouvre à la demande. Le rechargement de la page sur iPhone a disparu.
 - Essais sur de vrais téléphones : iPhone 13 et iPhone 16 Pro, Galaxy S10e.
 - Sauvegarde de la progression des cinq jeux, par lien ou fichier, depuis l'accueil.
+
+## 31 décembre 2026 : retours de joueurs
+
+- Modèle à deux domaines dans tous les jeux : les eucaryotes sont placés parmi les archées. Un rappel s'affiche dès qu'une correction passe par ce groupe.
+- 51 espèces du jeu d'origine portent un nom plus précis, par exemple Tréponème pâle au lieu de Spirochète, ou Colibacille au lieu de Bactérie.
+- « Tout le vivant » : une vraie question, sur ce que tous les êtres vivants partagent.
+- Étymologies : tétra-, tri- et hémi- sont donnés sous leur forme grecque de composition ; Ixodes est relié au gui et au gluau, comme dans le post Étymozoo.
+- La fenêtre d'avis se ferme après l'envoi.
