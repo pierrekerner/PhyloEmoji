@@ -3,9 +3,9 @@ Eubactéries|Eubacteria|Organismes unicellulaires sans noyau, présents dans tou
 Terrabactéries|Terrabacteria|Grande lignée réunissant notamment cyanobactéries et firmicutes.|Cyanobactérie, Staphylocoque doré, Streptocoque
 Cyanobactéries|Cyanobacteria|Bactéries réalisant la photosynthèse oxygénique, à l'origine de l'oxygène atmosphérique.|Cyanobactérie
 Firmicutes||Bactéries à paroi le plus souvent épaisse (Gram positif) : lactobacilles, staphylocoques, clostridies. Aussi nommées Bacillota.|Staphylocoque doré, Streptocoque
-Gracilicutes||Grande lignée de bactéries le plus souvent entourées de deux membranes, comme les spirochètes et les protéobactéries.|Spirochète, Bactérie, Salmonelle
+Gracilicutes||Grande lignée de bactéries le plus souvent entourées de deux membranes, comme les spirochètes et les protéobactéries.|Spirochète, Colibacille, Salmonelle
 Spirochètes|Spirochaetes|Bactéries spiralées et mobiles, dont les agents de la syphilis et de la maladie de Lyme.|Spirochète
-Protéobactéries|Proteobacteria|Vaste groupe de bactéries à Gram négatif : E. coli, salmonelles, et des rhizobiums fixateurs d'azote. Aussi nommées Pseudomonadota.|Bactérie, Salmonelle
+Protéobactéries|Proteobacteria|Vaste groupe de bactéries à Gram négatif : E. coli, salmonelles, et des rhizobiums fixateurs d'azote. Aussi nommées Pseudomonadota.|Colibacille, Salmonelle
 Archées|Archaea|Micro-organismes sans noyau, distincts des eubactéries. Beaucoup vivent dans les sols et les océans, certains dans des milieux extrêmes.|Archée méthanogène, Archée halophile, Archée thermophile
 Methanobacteriati|Methanobacteriati|Archées comprenant les méthanogènes et les halophiles des milieux très salés.|Archée méthanogène, Archée halophile
 Thermoproteota|Thermoproteota|Archées dont beaucoup vivent dans des sources chaudes et acides.|Archée thermophile
