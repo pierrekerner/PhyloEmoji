@@ -11,7 +11,7 @@ npm install -g terser esbuild
 bash fabriquer.sh
 ```
 
-Le résultat est dans `jeu4/`. Le 30 décembre 2026, cette commande redonnait exactement le fichier en ligne ; une autre version des outils peut changer quelques octets.
+Le résultat est dans `jeu4/`. Le 31 décembre 2026, cette commande redonnait exactement le fichier `phyloemoji.html` du dépôt ; une autre version des outils peut changer quelques octets.
 
 ## Où se trouve quoi
 

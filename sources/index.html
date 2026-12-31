@@ -538,7 +538,7 @@ function choose(i){if(done||!Q.opts[i])return;const o=Q.opts[i];
   [...$('answers').children].forEach((b,j)=>b.classList.toggle('sel',sel.includes(Q.opts[j])));
   if(sel.length===Q.good.length)grade()}
 function why(q){
-  if(q.k==='trio')return`<p>${ico(q.good[0])} et ${ico(q.good[1])} partagent un ancêtre commun plus récent que celui qu'elles partagent avec ${ico(q.odd)}.</p>${mini(q)}${fiche(q.P)}`;
+  if(q.k==='trio')return`<p>${ico(q.good[0])} et ${ico(q.good[1])} partagent un ancêtre commun plus récent que celui qu'elles partagent avec ${ico(q.odd)}.</p>${deux(q)}${mini(q)}${fiche(q.P)}`;
   if(q.k==='esp'){const w=sel[0];return(w&&w!==q.g&&has(w,q.e)?`<p>${w.name} contient bien cette espèce, mais ${q.g.name} est plus restreint.</p>`:'')+`<p>${ico(q.e)} (<i>${q.e.latin}</i>) : ${path(q.e).filter(n=>groups.includes(n)).map(n=>n===q.g?`<strong>${n.name}</strong>`:n.name).join(' › ')}</p>${fiche(q.g)}`}
   const w=sel[0];let m='';
   if(w&&!q.good.includes(w)){const x=q.k==='grp'?w.g:w;m=q.k==='grp'?`<p>« ${cap(w.t).replace(/«\s?/g,'“').replace(/\s?»/g,'”')} » est une synapomorphie du groupe ${x.name}${has(x,q.g)?`, qui contient ${q.g.name} : le caractère est hérité d'un ancêtre plus ancien`:''}.</p>`:has(x,q.g)?`<p>${x.name} est un groupe plus large, qui contient ${q.g.name}.</p>`:has(q.g,x)?`<p>${x.name} est un sous-groupe de ${q.g.name} : le caractère est apparu avant.</p>`:''}
@@ -564,6 +564,8 @@ function revoirErreurs(){const r=shuf(memo.err.map(relire).filter(Boolean)).slic
 function majAccueil(){if(TUTO)return;const p=memo.p,e=memo.err.length;$('suites').hidden=!p&&!e&&!memo.n;$('rePartie').hidden=!p;$('reErreurs').hidden=!e;
   if(p)$('rePartie').textContent=`Reprendre (question ${p.i+1} sur ${p.r[3]})`;$('reErreurs').textContent=`Revoir mes erreurs (${e})`;
   $('bilanTotal').hidden=!memo.n;$('bilanTotal').textContent=`Depuis le début : ${memo.bons} bonne${memo.bons>1?'s':''} réponse${memo.bons>1?'s':''} sur ${memo.n}.`}
+/* rappel du modèle à deux domaines, dès que la correction passe par les archées */
+const deux=q=>{for(let x=q.P;x;x=x.up){if(x.name==='Archées')return`<p>🧬 Modèle à deux domaines (p. 19)\u00a0: le vivant se partage entre eubactéries et archées, et les eucaryotes descendent d'archées.</p>`;if(x===q.T)break}return''};
 const groupesRates=()=>[...new Set(S.miss.map(q=>{let g=q.k==='trio'?q.P:q.g;while(g.un&&g.up)g=g.up;return g}))].filter(g=>g!==root);
 function finish(){Q=null;memo.p=null;garder();show('end');const p=S.i?Math.round(100*S.pts/S.i):0,m=S.miss.length;
   $('score').textContent=`${p>=90?'🏆':p>=75?'🌟':p>=60?'👍':p>=40?'📚':'💪'} ${p} %`;
@@ -818,7 +820,7 @@ function creerMAP({$,TINT,all,WIDE,R,dark,depart,seul,pic,fiche,corps}){
   night.addEventListener('change',draw);new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});document.fonts?.ready.then(()=>{if(els.size)build();draw()});start();
   return{lca,par:o=>species.find(s=>s.latin===o.latin),pick:pickNode,trio(q){ // montre une question : paire en vert, espèce éloignée en jaune
       fresh=false;duo=null;S.see=q.opts;sel=q.P;marks=new Map;for(const s of q.opts)for(const p of path(s))if(p.d>q.T.d)marks.set(p,q.good.includes(s)||has(p,q.good[0])?'#5fd68a':'#ffd23f');
-      info(`<h3>${q.opts.map(ico).join(', ')}</h3><p>Groupe de la paire : <strong>${q.P.name}</strong><br>Groupe des trois : <strong>${q.T===root?'tout le vivant (ancêtre commun : LUCA)':q.T.name}</strong></p>${body(q.P)}`);requestAnimationFrame(()=>requestAnimationFrame(()=>{reveal(q.opts,1);lean=true;redo();fit([q.T,...q.opts])}))},
+      info(`<h3>${q.opts.map(ico).join(', ')}</h3><p>Groupe de la paire : <strong>${q.P.name}</strong><br>Groupe des trois : <strong>${q.T===root?'tout le vivant (ancêtre commun : LUCA)':q.T.name}</strong></p>${deux(q)}${body(q.P)}`);requestAnimationFrame(()=>requestAnimationFrame(()=>{reveal(q.opts,1);lean=true;redo();fit([q.T,...q.opts])}))},
     show(n){fresh=false;requestAnimationFrame(()=>requestAnimationFrame(()=>pickNode(n)))},hit,at:n=>[X(n.x),Y(n.y)],K:()=>K,opened,shown:()=>shown,view:()=>({...V,W,H,labels:labels.length})}}
 /*FIN CARTE*/
 const TINT={'Eubactéries':'#8d99ae','Archées':'#a9743f','Eucaryotes':'#6a6fd8','Amœbozoaires':'#e07a5f','Eumycètes':'#c98a2b','Choanoflagellés':'#4d9f9a','Porifères':'#d9a400','Cnidaires':'#e05a8a','Ecdysozoaires':'#d9642c','Spiraliens':'#8a5bd6','Échinodermes':'#d6456b','Céphalocordés':'#3f8fb5','Urochordés':'#3f8fb5','Cyclostomes':'#5679c9','Chondrichthyens':'#4664b8','Actinoptérygiens':'#1f8fd1','Cœlacanthes':'#1c8c95','Dipneustes':'#1c8c95','Lissamphibiens':'#2f9e57','Mammifères':'#b5552f','Sauropsidés':'#6d9a1f'};
