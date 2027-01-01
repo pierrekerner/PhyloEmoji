@@ -48,7 +48,7 @@ Tout le vivant||4200||Vie
           ~Ergot, lichen et aspergillacées||353
            *Ergot du seigle|Claviceps purpurea||mx|Champignon parasite des céréales. Ses alcaloïdes causaient l'ergotisme, ou feu de saint Antoine.
            ~Lichen et aspergillacées||299
-            *Lichen des rennes|Cladonia rangiferina||mx|Lichen buissonnant des régions froides, à croissance lente, brouté par les rennes. Un lichen associe un champignon et des algues.|Cladonia rangiferina
+            *Lichen des rennes|Cladonia rangiferina||mx|Lichen buissonnant des régions froides, à croissance lente, brouté par les rennes. Un lichen associe un champignon à des algues ou à des cyanobactéries. Son nom scientifique désigne le champignon, ici un ascomycète.|Cladonia rangiferina
             Aspergillacées|Aspergillaceae|122|Famille des Aspergillus et des Penicillium.|Aspergillaceae
              *Penicillium|Penicillium chrysogenum||mx|Moisissure utilisée pour produire la pénicilline. La souche étudiée par Fleming en 1928 est aujourd'hui attribuée à P. rubens.|Penicillium chrysogenum
              *Aspergillus|Aspergillus niger||mx|Moisissure noire très commune, utilisée pour produire de l'acide citrique.|Aspergillus niger
@@ -660,7 +660,7 @@ Tout le vivant||4200||Vie
         Ciliés|Ciliophora||Unicellulaires couverts de cils, à deux types de noyaux : paramécies, stentors, vorticelles.|Ciliophora
          *Paramécie|Paramecium caudatum||fx|Cellule d'eau douce couverte de cils. Elle possède un gros et un petit noyau.
         Myzozoaires|Myzozoa|936|Groupe réunissant les apicomplexés, tous parasites ou presque, et les dinoflagellés.|Myzozoa
-         Apicomplexés|Apicomplexa||Unicellulaires parasites, dont les agents du paludisme et de la toxoplasmose.|Apicomplexa
+         Apicomplexés|Apicomplexa||Unicellulaires parasites, dont les agents du paludisme et de la toxoplasmose. On écrit aussi « apicomplexes ».|Apicomplexa
           *Plasmodium|Plasmodium falciparum||mx|Parasite responsable de la forme la plus grave du paludisme, transmis par des moustiques anophèles.|Plasmodium falciparum
          Dinoflagellés|Dinoflagellata||Unicellulaires à deux flagelles. Certains vivent en symbiose avec les coraux, d'autres provoquent des marées rouges.|Dinoflagellata
           *Dinoflagellé Ceratium|Ceratium spp.||mx|Cellules à deux flagelles et à longues cornes, du plancton d'eau douce.|Dinophyta
