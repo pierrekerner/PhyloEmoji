@@ -73,3 +73,8 @@ Premier jeu en HTML, généré avec Claude Sonnet 4.5 (`testPhyloEmoji.html`). T
 - « Tout le vivant » : une vraie question, sur ce que tous les êtres vivants partagent.
 - Étymologies : tétra-, tri- et hémi- sont donnés sous leur forme grecque de composition ; Ixodes est relié au gui et au gluau, comme dans le post Étymozoo.
 - La fenêtre d'avis se ferme après l'envoi.
+
+## 1er janvier 2027 : lichens et apicomplexés
+
+- Le complexe apical n'est plus le caractère des apicomplexés : d'autres myzozoaires l'ont aussi. Il est remplacé par l'apicoplaste, avec ses limites.
+- La fiche du lichen précise que son nom scientifique désigne le champignon de l'association, ici un ascomycète.
