@@ -78,3 +78,4 @@ Premier jeu en HTML, généré avec Claude Sonnet 4.5 (`testPhyloEmoji.html`). T
 
 - Le complexe apical n'est plus le caractère des apicomplexés : d'autres myzozoaires l'ont aussi. Il est remplacé par l'apicoplaste, avec ses limites.
 - La fiche du lichen précise que son nom scientifique désigne le champignon de l'association, ici un ascomycète.
+- Mémos accordés au caractère montré dans la question : 58 réécrits. Quand un mémo porte sur le nom du groupe ou sur ses membres, le jeu le dit.
