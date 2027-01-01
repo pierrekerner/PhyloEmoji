@@ -98,6 +98,7 @@ for n in larg(T):
         w,k,y,m=D[n][1:];add('d',n,'DEOV (cours)',poly(n,1),'S',G[n][1] or cap(w)+' : '+y[0].lower()+y[1:],m,'poly DEOV',[cap(w),y])
 for z in F:      # relecture du 28/12 : exception au critère du poly
     if z['n']=='Sauropsidés':z['p']+=" L'acide ornithurique a ses exceptions : le pigeon fabrique surtout de l'acide hippurique.";z['s']+=' ; Bridges et al. (1970)'
+    if z['id']=='o:Ascomycètes':z['p']+=" Un lichen est une association : son nom scientifique désigne le champignon, ici un ascomycète. C'est le cas de la plupart des lichens, mais quelques-uns ont pour champignon un basidiomycète.";z['s']+=' ; Kukwa et al. (2020)'
     if z['id']=='o:Archées':z['s']+=' ; modèle à deux domaines : Williams et al. (2020)'
 jeux=['Botanique','Microbes et champignons','Invertébrés','Vertébrés','Mammifères','DEOV (cours)']
 from collections import Counter;print(Counter(z['j'] for z in F),len(F),Counter(z['t'] for z in F))

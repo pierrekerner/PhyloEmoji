@@ -128,7 +128,7 @@ alvéoles\) sous|Alvéoles corticales|Petits sacs plats rangés sous la membrane
 [Pp]oils en trois parties|Poils en trois parties|Poils microscopiques faits d'une base, d'un tube et de fins filaments, qui changent la façon dont le flagelle tire la cellule.|!Mastigonème
 Basides|Baside|Cellule en massue qui porte ses spores à l'extérieur, au bout de petites pointes.|!Baside
 Asques|Asque|Cellule en forme de sac qui contient ses spores, le plus souvent huit.|!Asque (cellule)
-Complexe apical|Complexe apical|Ensemble de structures à la pointe de la cellule, qui lui permet d'entrer dans une cellule hôte.|!Apicomplexa
+Apicoplaste|Apicoplaste|Petit organite hérité d'une algue, comme un chloroplaste qui aurait perdu la photosynthèse. Le parasite en dépend encore pour fabriquer des molécules indispensables.|!en:Apicoplast
 deux sillons|Sillons des flagelles|Deux rainures creusées dans la cellule, l'une en ceinture, l'autre en longueur. Chacune loge un flagelle.|!Dinoflagellata
 toujours condensés|Chromosomes condensés|Dans la plupart des cellules, les chromosomes ne se resserrent que pendant la division. Ici, ils le restent en permanence.|!Chromosome
 Collagène|Collagène|Protéine en forme de corde, qui donne sa solidité aux tissus comme la peau et les tendons.|!Collagène
