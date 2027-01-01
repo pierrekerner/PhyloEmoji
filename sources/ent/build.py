@@ -141,9 +141,21 @@ _b=[k for k in LN if k.split(':')[-1] not in _n or k.split(':')[-1] not in _G];a
 for z in F:
     v=LN.get(z['id'],LN.get(z['n']))
     if v:z['l']=v
+# un mémo doit porter sur le caractère montré ; sinon, on dit ce qu'il aide à retenir (b : n = le nom, m = les membres)
+MU=dict(l.rstrip('\n').split('|') for l in open('memos.txt') if l.strip() and l[0]!='#')
+MN='Cyanobactéries,Anthozoaires,Tardigrades,Cyclostomes,Protéales,Dipneustes,Lépidosaures,Chénopodioïdées,Australidelphes,Périssodactyles,Ferae,Myomorphes,Néognathes,Afrosoricides,Galloansérés,Hylobatidés,Galliformes,Mirandornithes,Arctoïdes,Vulpes (renards),Proboscidiens'.split(',')
+MM='Algues brunes,Pézizales,Pézizomycotina,Mésangiospermes,Polynéoptères,Pancrustacés,Laurales,Asparagales,Astacidés,Batraciens,Pooidées,Sapindales,Sapindacées,Antliophores,Pénongulés,Paléognathes,Cannabacées,Brassica (choux),Panorpides,Bénincasées,Blattes et termites,Euarchontoglires,Cucumis,Cucujiformes,Colubroïdes,Anguimorphes,Néoaves,Murinés,Homininés,Columbiformes,Delphinides,Herpestidés,Monodontidés,Cervinés,Capréolinés,Bubalines,Accipitriformes,Passérides,Mustela (belettes),Muscicapidés'.split(',')
+_o={z['n']:z for z in F if z['a']=='o'};_b=[k for k in [*MU,*MN,*MM] if k not in _o or not _o[k]['c']];assert not _b,_b
+assert not [k for k in MU if 'u' not in _o[k]];assert not set(MU)&set(MN+MM)
+for k,v in MU.items():
+    z=_o[k]
+    if z.get('l')!=1:z['k']=z['m']
+    z['m']=v
+for k in MN:_o[k]['b']='n'
+for k in MM:_o[k]['b']='m'
 print('mémo et nom :',sum(z.get('l')==1 for z in F),'mémos qui sont le nom,',sum(type(z.get('l'))==str for z in F),'phrases')
 for z in F:
-    for k in('c','p','m','u'):
+    for k in('c','p','m','u','k'):
         if k in z:z[k]=nb2(z[k])
     if 'x' in z:z['x']=[nb2(q) for q in z['x']]
 js=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')

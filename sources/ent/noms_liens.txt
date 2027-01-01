@@ -27,7 +27,7 @@ Mantes|il vient du grec pour « devin ». Avec ses pattes jointes, elle a l'air 
 Serpents|il vient du latin pour « ramper ».
 Dinosaures|il veut dire « terribles lézards ». Pourtant, ce ne sont pas des lézards.
 Ornithischiens|il veut dire « hanches d'oiseau ». C'est un piège : les oiseaux sont des Saurischiens.
-Saurischiens|il veut dire « hanches de lézard ». Les oiseaux en font pourtant partie, d'où le colibri.
+Saurischiens|il veut dire « hanches de lézard ». Les oiseaux en font pourtant partie.
 Rongeurs|ils rongent, avec ces deux paires d'incisives.
 Cétartiodactyles|il réunit les cétacés et les animaux « à doigts pairs », comme la vache.
 Carnivores|il veut dire « dévoreurs de chair ». Les ciseaux du mémo servent à la couper.

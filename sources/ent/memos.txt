@@ -1,0 +1,59 @@
+# Mémo du caractère montré dans la question, quand celui de la fiche portait sur autre chose : groupe|mémo
+Spirochètes|Des flagelles sous l'enveloppe : toute la cellule se visse.
+Cnidaires|La planula : une petite larve ciliée, qui nage avant de se fixer.
+Scyphozoaires|Les petites méduses se détachent une à une, comme les assiettes d'une pile.
+Hydrozoaires|Une petite méduse voilée.
+Échinodermes|L'étoile de mer marche à l'eau : des canaux gonflent ses pieds.
+Crinoïdes|Un bouquet de bras, tendu comme un filet à plancton.
+Euarthropodes|Une armure en plaques articulées.
+Échinoïdes|L'oursin : une boule dure, hérissée de piquants qui bougent.
+Hépatiques|Des gouttes d'huile dans les cellules.
+Lycophytes|Une petite feuille, une seule nervure : la lycophylle.
+Magnoliidées|Le magnolia : feuille lisse au bord, fleur bourrée d'étamines.
+Myxinoïdes|Six tentacules, comme des moustaches autour de la bouche.
+Lamproies|La lamproie : une ventouse pleine d'épines.
+Liliacées|Un bulbe qui ne fait pas pleurer : le lis, pas l'oignon.
+Caryophyllales|Les ovules tiennent à une colonne, au milieu de l'ovaire.
+Zingibérales|Le compte n'y est pas : il manque une étamine.
+Odonates|La larve de libellule lance son masque pour attraper sa proie.
+Sauropsidés|Ornith-urique : « urine d'oiseau », mais aussi de lézard.
+Solanales|Une corolle plissée comme un parapluie.
+Apiales|Froisse une feuille de persil : l'odeur vient de ses canaux.
+Poacées|Pas de pétales : l'herbe fleurit en épillets.
+Monotrèmes|Ni tétine ni téton : le petit lèche le lait sur la peau.
+Malvacées|Le nectar perle au bout de petits poils.
+Convolvulacées|Le liseron : un entonnoir à cinq plis.
+Rhynchocéphales|Deux rangées en haut, une en bas : les dents du bas se glissent entre les deux.
+Squamates|Hémi- = demi, mais le mâle en a deux, un de chaque côté.
+Euthériens|Plus de cloaque : chaque chose a sa sortie.
+Moracées|Une mûre, une figue : plein de petits fruits réunis en un seul.
+Cucurbitacées|Un nœud, une vrille : la courge s'accroche à chaque étage.
+Phasmes|Démasqué, le phasme repousse l'ennemi avec sa glande.
+Ornithodires|La cheville s'ouvre et se ferme comme une porte.
+Didelphimorphes|L'opossum sourit de ses cinquante dents.
+Capsicum (piments)|Le chapeau vert du piment a le bord coupé net.
+Cichorioïdées|Le pissenlit : rien que des languettes, pas de cœur rond.
+Dasyuromorphes|Le kangourou a deux grandes dents en bas ; eux, toute une rangée de petites.
+Afrothériens|Chez l'éléphant et ses cousins, les dents prennent leur temps.
+Siphonaptères|La puce est plate comme une feuille debout : elle file entre les poils.
+Tétraodontiformes|Le poisson-globe respire par une boutonnière.
+Serpents|Les deux moitiés de sa mâchoire s'écartent : le serpent avale plus gros que sa tête.
+Saurischiens|Un cou plein d'air pèse moins lourd.
+Vombatiformes|Le wombat creuse : ouverte vers l'arrière, sa poche ne se remplit pas de terre.
+Pilosiens|Fourmilier sans dents, paresseux sans dents de devant.
+Sauropodomorphes|Des dents en feuille, pour manger des feuilles.
+Siréniens|Le lamantin nage avec deux pagaies à l'avant.
+Tarsiidés|Un œil aussi gros que le cerveau.
+Camélidés|Y comme le pied du chameau : une tige, deux doigts.
+Muridés|Des incisives, un grand vide, puis les molaires.
+Cercopithécidés|Deux crêtes par molaire, comme deux petites montagnes.
+Suidés|Un groin : un disque pour fouiller la terre.
+Cétancodontes|Le petit hippopotame tète sous l'eau, comme le baleineau.
+Cétacés|La baleine a le nez sur le dessus de la tête.
+Pécores|Quatre poches pour digérer l'herbe.
+Canidés|Le loup, coureur de fond : de longues pattes, quatre doigts à l'arrière.
+Ponginés|Le grand mâle orang-outan a le visage dans une assiette.
+Anatidés|Le canard : un bec large, bordé de peignes.
+Cuculiformes|Deux doigts devant, deux derrière : le pied du coucou fait un X.
+Apodiformes|Le martinet vole avec les mains.
+Delphinidés|Des dents pointues comme des cônes.
